@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T21:43:54.101788+00:00",
+  "generated": "2026-11-28T20:39:22.431065+00:00",
   "count": 60,
   "signals": [
     {
@@ -31,6 +31,48 @@
       "added": "2026-11-12T20:32:06.756610+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmioafbvv95cuxnclroc0s4z2j6oelmt3v6uw9ynffymm0ttfryx2vwukxzuza3mzbbn3nloevlu2lhzw5fav9uzny5se1oekx1re5vlwt4z2t4smltytdrmzznu2xnnkzly3q5rjdkyuztenz0dxrhdeziovdtzxppewzxvkrlegzem3loui0zvufhog5tadzymzz5mjb2v2xmz3zebdjwy2n0",
+      "headline": "From fitness to entertainment: Gyms embrace immersive experiences",
+      "source": "Australasian Leisure Management Magazine",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclRoc0s4Z2J6OElMT3V6UW9YNFFyMm0tTFRYX2VWUkxzUzA3MzBBN3NlOEVlU2lHZW5faV9UZnY5SE1oekx1RE5VLWt4Z2t4SmltYTdRMzZNU2xNNkZLY3Q5RjdKYUZTenZ0dXRhdEZIOVdtZXpPeWZxVkRLeGZEM3loUi0zVUFHOG5TaDZyMzZ5MjB2V2xmZ3ZEbDJWY2N0?oc=5",
+      "take": "From fitness to entertainment: Gyms embrace immersive experiences Australasian Leisure Management Magazine",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.385,
+      "published": "2026-11-28T15:02:26+00:00",
+      "added": "2026-11-28T20:39:22.431065+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmi2afbvv95cuxndwftahrtzu1wmuzwtzr5xzrpcxrdrevzsnbyltdxttjttg5cdnp4luvveu05ddlgqmdwckhtwmrfaufsckw4ag5qynnlstexmjext0jibvnttjyxlxh3u0xqwtlsuje5dnzpr1rfmerxdxdxejdfatb0smltcvpgnml5alu2q1d1ul9kymleyusynfc3ndduelb5ukxcy09bvexfymdkcnvtcvm5anfzyjdtse1qcfdeddjcr0pmvk9bmw1tredicvvgxzj0qzdjtzm0dxbxuhk",
+      "headline": "Mumbai To Host World Hindu Congress 2026, Expected To Draw 4,500 Delegates From 60 Countries",
+      "source": "Everything Experiential",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdWFtaHRTZU1WMUZWTzR5XzRpcXRDREVZSnBYLTdxTTJTTG5Cdnp4LUVVeU05dDlGQmdwckhTWmRFaUFSckw4aG5qYnNLSTExMjExT0JibVNTTjYxLXh3U0xQWTlsUjE5dnZpR1RFMERXdXdxejdFaTB0SmltcVpGNml5alU2Q1d1Ul9KYmlEYUsyNFc3NDduelB5UkxCY09BVExfYmdKcnVtcVM5anFZYjdtSE1qcFdEdDJCR0pMVk9BMW1TREdIcVVGXzJ0QzdJTzM0dXBxUHk?oc=5",
+      "take": "Mumbai To Host World Hindu Congress 2026, Expected To Draw 4,500 Delegates From 60 Countries Everything Experiential",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.342,
+      "published": "2026-11-28T09:12:54+00:00",
+      "added": "2026-11-28T20:39:22.431065+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmi2afbvv95cuxpuxduc09puelsdnhmagd4mnznb1c1ovf3ytfvslhztzvwtxrxs1cysgq0du1bdgjyelzjq2zxdmu4c1faq0l6czc4suxhb04wsjvrwnhvc1iyrgrhr3hsnwhczxe4sgvsvwd2wddneg9fnhjnc0nab0e3zzzstlcxm2fztklmcm02uwnvmxdjdjfznmvleuxtrzjhqvlieu5nutbtrfritknewhfmem9kbtz3nvnyb2owmfuzs2j0zlhwd0dfd0tlshpzludqt3faekfwzedqme4",
+      "headline": "Vodafone Turns London Waterloo Into An Interactive TV Remote With Experiential OOH Campaign",
+      "source": "Everything Experiential",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUXdUc09pUElSdnhmaGd4MnZnb1c1OVF3YTFvSlhzTzVwTXRxS1cySGQ0dU1BdGJYelZjQ2ZXdmU4c1FaQ0l6czc4SUxHb04wSjVrWnhvc1IyRGRhR3hsNWhCZXE4SGVSVWd2WDdneG9FNHJnc0Nab0E3ZzZsTlcxM2FzTklmcm02UWNVMXdjdjFzNmVLeUxTRzJhQVlieU5nUTBtRFRITkNEWHFMem9kbTZ3NVNYb2owMFUzS2J0Zlhwd0dFd0tLSHpZLUdQT3FaekFwZEdQME4?oc=5",
+      "take": "Vodafone Turns London Waterloo Into An Interactive TV Remote With Experiential OOH Campaign Everything Experiential",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.496,
+      "published": "2026-11-28T08:52:50+00:00",
+      "added": "2026-11-28T20:39:22.431065+00:00"
+    },
+    {
       "key": "https://www.theartnewspaper.com/2026/11/27/after-nearly-two-decades-the-old-acropolis-museum-in-athens-re-opens",
       "headline": "After nearly two decades, the Old Acropolis Museum in Athens re-opens",
       "source": "The Art Newspaper",
@@ -59,6 +101,20 @@
       "added": "2026-11-27T21:43:54.101788+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmic0fvx3lxte1hseowamt6q1n1qtzvrddjs0vnbgh4nehxvfptv2pmt2htdfbpotfyvjqtvkjmbmz6ykn4qnjcv0xmymdtvec1mvbeemg4uu1cr1lpwepeuettbwhlwg5hmu5yt05koezzyl82adfrqmjmwdq",
+      "headline": "Apple Brings Its iPhone Broadcasting to Formula 1 at the Las Vegas Grand Prix",
+      "source": "CNET",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hSEowamt6Q1N1QTZVRDdjS0VNbGh4NEhXVFptV2pMT2hTdFBpOTFYVjQtVkJMbmZ6YkN4QnJCV0xmYmdTVEc1MVBEemg4UU1CR1lPWEpEUEttbWhLWG5HMU5yT05KOEZZYl82aDFRQmJMWDQ?oc=5",
+      "take": "Apple Brings Its iPhone Broadcasting to Formula 1 at the Las Vegas Grand Prix CNET",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.325,
+      "published": "2026-11-27T16:00:06+00:00",
+      "added": "2026-11-28T20:39:22.431065+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmipwfbvv95cuxosxzfexi5m2noy0zrwfvgwnj5z1rjnlvmqmiztehsazjqmersbgnxv3h4rl9ad244tvuwzvlwclewbgx6y285wk9cotfznlrxadlrn1zpwwmtvws0wu45exhjmkvpa3pfqlntqvzxlvdpuzjxu0gychbxtjlga2rydtvswtricmvkcjrrwdfvwxo1y2jucuhxu3bqc1hnm2ffnm5qowvkqq",
       "headline": "IFTA Future Films: From ‘Wednesday’s’ Thing to building worlds on LED stages",
       "source": "IFTN",
@@ -73,6 +129,20 @@
       "added": "2026-11-27T21:43:54.101788+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmimafbvv95cuxprjndv3jllwp3yndns1nonmfzmlpjdvawwfrsa1bvvus3bduxzgtmdknxwvngy3j0ykpxmeoytvotstqwylvju3d1cfhrakfznvzioxn6n0zbbkpxythswvlbrmdcb1psb3fustm5n2mwywsym2htowtwql9bdzy3bevmsi0yq1bywwzfvc1fvxdwttvoc1rtca",
+      "headline": "ALO Shanghai: the brand's largest pop-up store opens",
+      "source": "nss magazine",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjNDV3JLLWp3YndNS1NONmFZMlpjdVAwWFRsa1BvVUs3bDUxZGtMdkNXWVNGY3J0YkpxMEoyTVotSTQwYlVjU3d1cFhrakFzNVZiOXN6N0ZBbkpxYThSWVlBRmdCb1psb3FuSTM5N2MwYWsyM2htOWtWQl9BdzY3bEVmSi0yQ1BYWWZFVC1fVXdWTTVOc1RTcA?oc=5",
+      "take": "ALO Shanghai: the brand's largest pop-up store opens nss magazine",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.403,
+      "published": "2026-11-27T15:11:00+00:00",
+      "added": "2026-11-28T20:39:22.431065+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmi4afbvv95cuxqmndmv3jjckeytkvwqxdna3zlqzg1wexfyulunwmxq24wrgfwbs05qw42rgtkbvpsr2iynuxvlvlssxnzz0ptm0trs19oodrjuhv1zvnzc0jcsvvksxbzlw9td2dcn3bpsgu1otnocnbtsutjuhlpthhjdwc4n2r6x1lis3l5mjnjq2nuwndztjj4zlhwbu5xdvj4ofbxq0uyc1bcnutgzed1bkxcyke5a1jxcf9id0xwuw44yu9ms2nib2rxsnmtr08yv0hpeepboelfmzyysnrvoejbehu3qg",
       "headline": "Liverpool Echo News. . Incredible transformation at Liverpool Cathedral 🤩 💫 The Cathedral has been immersed with projections, soundscapes and stories through Christmases past. Noël will make its world premiere at the city cathedral, promising a magical e",
       "source": "Facebook",
@@ -85,6 +155,20 @@
       "score": 0.368,
       "published": "2026-11-27T11:50:40+00:00",
       "added": "2026-11-27T21:43:54.101788+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmizwfbvv95cuxpb3nvqk9xnjbhouhjulz3x01zmdrjqljbexfwbkvlaktdt090u041znj1mmdrek1bt21jzeu3efjjc2femlrmnlv1mgk5rgvdx1l4tvj5b0vhr0pzr1r0uhy2bxfkeejnq1rzowg3wdvhv2hwwlhqsjrkc0naufktafritnfrmwjuuvzgs1darmkxsudex3pxu3foumvrz0hqos1zmklkrwlitljwcv95tllybtnbznbjudhmblk2u0fzrfngumpochi3a3hoc0e",
+      "headline": "Mumbai’s Waterfront Advertising Plans Face Scrutiny Over Environmental & Visual Impact",
+      "source": "Everything Experiential",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3NVQk9xNjBhOUhjUlZ3X01zMDRjQlJBeXFwbkVLaktDT090U041ZnJ1Mmdrek1BT21JZEU3eFJjc2FEMlRmNlV1MGk5RGVDX1l4TVJ5b0VhR0pzR1R0UHY2bXFKeEJNQ1RZOWg3WDVHV2hwWlhqSjRKc0NaUFktaFRiTnFrMWJUUVZGS1daRmkxSUdEX3pXU3FoUmVRZ0hqOS1ZMklKRWlITlJWcV95TllybTNBZnBJUDhmblk2U0FZRFNGUmpOcHI3a3hoc0E?oc=5",
+      "take": "Mumbai’s Waterfront Advertising Plans Face Scrutiny Over Environmental & Visual Impact Everything Experiential",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.37,
+      "published": "2026-11-27T09:27:15+00:00",
+      "added": "2026-11-28T20:39:22.431065+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmi2gfbvv95cuxnt3mzvgtuvuq1mxz4adrvwjfyu3k5tzhctlbaeuvvqtdiquvizujumwnbxzvfddq2duj6n1q3wjk1y2fsnvl5x0tuywetufnrew1joxhqctzhsmjowun5ovlizvuxwgdivc1zsgd6r05nshfttzi0qww2x1jutxngullhujhredfld1rns29dcxlktfrmthrgb2djclpscnfdneldnujnzhzsmwz1qm45dfbrbfzvntmwyu55repvmwext1zxvgztulvxzejqt3r5qwluy0hgnljfuq",
@@ -113,6 +197,20 @@
       "score": 0.384,
       "published": "2026-11-26T14:30:38+00:00",
       "added": "2026-11-26T22:00:56.238866+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmiygfbvv95cuxozkvhtdjly1dzovbxngfrd0hevnznz3m2zercrnmxdwtxy05snmjbog1eu01nu2y5v0lrwjlhexzlltg2vwnxekfyrc1ic2rjslmxcmjmtkzwcflfuhpzekvhdnrirxu4am51uxjqvw9bdxa0tu5bsgytbktimnzpvnniqjbcmhvkmk84wvddt3rir1fhbgrrx0wzu29nnwnyn3pxb04xmhnbvusysfboedhrzxvgzezjd1l6ntewqw45xzgydjhqbxj3",
+      "headline": "Maharashtra FDA Requires Seven-day Advance Notice For Weddings & Large Food Events",
+      "source": "Everything Experiential",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZkVhTDJLY1dzOVBxNGFrd0hEVnZNZ3M2ZERCRnMxdWtxY05SNmJBOG1EU01NU2Y5V0lrWjlHeXZLLTg2VWNxekFyRC1Ic2RJSlMxcmJMTkZWcFlFUHpZekVHdnRiRXU4am51UXJqVW9BdXA0TU5BSGYtbktIMnZPVnNIQjBCMHVkMk84WVdDT3RiR1FhbGRrX0wzU29NNWNYN3pXb04xMHNBVUsySFBoeDhRZXVGZEZJd1l6NTEwQW45XzgydjhQbXJ3?oc=5",
+      "take": "Maharashtra FDA Requires Seven-day Advance Notice For Weddings & Large Food Events Everything Experiential",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.388,
+      "published": "2026-11-26T10:10:24+00:00",
+      "added": "2026-11-28T20:39:22.431065+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmipgfbvv95cuxos3phoxbynxdrmejnotzequhfuerjlveyovb0bumzqko0cvczzhftcjbkckl1rzhtxzdis2fywevtekteb2dtnnnfcwfmyzbvqwxqvvnhyunta3pptzjjagvbstjyoghkyvf1q1nunkwxqzrctl9brdzrqvlwd0ptnkxrvurqrmc5x2howldfwffjngrlnnbontrlmvlwaxhwujhqywr3",
@@ -337,6 +435,20 @@
       "score": 0.379,
       "published": "2026-11-25T04:14:04+00:00",
       "added": "2026-11-25T22:02:46.162758+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmijwfbvv95cuxnmvvlsjh0buleltlfynvotei0cwvjswfetxlpmzjbtjbwc3a0yvpbdhfxv1zxm0ztrelpaenocmzxu2dkd1z0am1fy2rkuxbbuwrglwxmew9yvgffnzfgbllemmlnbfbwy3lgtwxxdfb0b1jgevv5cetav05yvlzpdv9lwuktzklwu2rjmvbhoa",
+      "headline": "Eagles Add Six Fall 2026 Sphere Shows in Las Vegas",
+      "source": "TicketNews",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMVVlSjh0bUlELTlFYnVoTEI0cWVjSWFETXlpMzJBTjBwc3A0YVpBdHFxV1ZXM0ZTRElPaENOcmZXU2dKd1Z0am1FY2RKUXBBUWRGLWxmeW9yVGFFNzFGbllEMmlnbFBwY3lGTWxXdFB0b1JGeVV5cEtaV05YVlZpdV9LWUktZklwU2RJMVBhOA?oc=5",
+      "take": "Eagles Add Six Fall 2026 Sphere Shows in Las Vegas TicketNews",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.365,
+      "published": "2026-11-25T00:29:17+00:00",
+      "added": "2026-11-28T20:39:22.431065+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmiqgfbvv95cuxnotjav1uybnbnck44cllicxhumnnnwvp6rvu3ymzgbe5qzk9ezk9mddlzn2dawddtqu1svkzntwg5qmv4y3rkrla0x1r3rmg2umjndnhsuguxn3llszbhefy1yzlaoevlauzpvxrjqv9vbkc1ne5hbewzmwhhmfk5rnctam5hsldmsfgwuxl0sf9cakvzdkzmdglpzkrpq0frdhjstmpuv1jmudibvgfbvv95cuxqamg4qnzuou15ai1bvw9qzzlkbjllwudfwfphtxn6tnhcbnndq1p6dunhotqzrdjia09jag10wxbpuw1szfa3yl9zafhxqjbbzkthqwswwku5ukxnslrpsjhon1j4wezou19lvk9uvlvzt3pab2tyrk1ycupkcdfkzc1uedgyekh5wndmyuw5ckf3wdy4b0didv92u1zpalv4bhr1qvg5vnhclwtndm1mvestq3j4nunwog9qou5r",
@@ -717,130 +829,18 @@
       "added": "2026-11-24T00:28:13.795529+00:00"
     },
     {
-      "key": "https://news.google.com/rss/articles/cbmiswfbvv95cuxqv2dhmwvmsedpze8zsgd5qw5nrwp1meitstnbdlzjnezjvwnux2jsylvtdhndqzbtvlbazw9lzwzxbm82bw5jm1nooddodkzlmexovezhou5vlw96emhidm5sckjqsddhrtzvmdjmblptruo2smetnw5btzdin25dqmthvgd5skvyvhpyoupvowxfzk1lm1z2uutcafhsrwlvthlomc1nredtmjjmofk3rvzeuq",
-      "headline": "Norcross eyes entertainment venue as bold as The Sphere for Trump Plaza site in Atlantic City",
-      "source": "Press of Atlantic City",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2dhMWVMSEdPZE8zSGd5QW5nRWp1MEItSTNBdlZjNEZjVWNUX2JSYlVtdHNDQzBTVlBaZW9lZWZxbm82bW5jM1NOODdOdkZLMExoVEZHOU5vLW96emhIdm5sckJQSDdHRTZVMDJMblpTRUo2SmEtNW5BTzdiN25DQmthVGd5SkVYVHpyOUpvOWxfZk1LM1Z2UUtCaFhsRWlvTHlOMC1NREdTMjJMOFk3RVZEUQ?oc=5",
-      "take": "Norcross eyes entertainment venue as bold as The Sphere for Trump Plaza site in Atlantic City Press of Atlantic City",
+      "key": "https://news.google.com/rss/articles/cbmiowfbvv95cuxqmggxmmzhdzu3r2xyuxjzwurewfvoc0y5dgc2bhd6sulkvjq4djlnqurydwhcn0vvb0nkzjv0y1bswtnzn05omnc2yuj0r1vmc01natlsaey1sdr6xzfdr1nvsujzahdwmhrwb3e1ofr6telhofpfltryqvetcmxszm4wnxlwqxndqxlus041ufzzsfzlqknfowl2quvvshlfwxk4",
+      "headline": "Metallica celebrate Las Vegas Sphere residency with $200,000 charity donation",
+      "source": "Far Out Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGgxMmZhdzU3R2xyUXJZWUREWFVoc0Y5dGc2bHd6SUlKVjQ4djlnQURydWhCN0Vvb0NKZjV0Y1BsWTNZN05OMnc2YUJ0R1Vmc01NaTlsaEY1SDR6XzFDR1NvSUJzaHdwMHRwb3E1OFR6TElhOFpfLTRYQVEtcmxsZm4wNXlWQXNDQXlUS041UFZzSFZlQkNFOWl2QUVVSHlfWXk4?oc=5",
+      "take": "Metallica celebrate Las Vegas Sphere residency with $200,000 charity donation Far Out Magazine",
       "cat": "Concert visuals",
       "token": "concerts",
       "tier": "query",
       "geo": false,
-      "score": 0.502,
-      "published": "2026-11-22T10:45:00+00:00",
-      "added": "2026-11-27T21:43:54.101788+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmipafbvv95cuxqweuxtmmwak5xylc4bmsyeuvkavmtnwsteeo0qjzpbejmwtdzqzvnvs1wbgzwzwdovm5ublhusl96oddbnlz6rehlaxbhtedwwmcymk9wrk5xszg2z3y3t0nanc1drdr3t2dwqku3u1u2eldatjzoqte3oxhwq0tjzjlvqth3tvqwckhvzenqws1gnfetwed5chfumkdyc2nhtmjumg",
-      "headline": "Most memorable moments from Sphere performances in 2026",
-      "source": "Las Vegas Review-Journal",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWEUxTmMwak5XYlc4bmsyeUVkaVMtNWsteEo0QjZPbEJmWTdzQzVNVS1WbGZWZWdoVm5ublhUSl96ODdBNlZ6REhlaXBhTEdwWmcyMk9wRk5xSzg2Z3Y3T0NaNC1DRDR3T2dwQkU3U1U2eldaTjZOQTE3OXhwQ0tjZjlVQTh3TVQwckhvZENqWS1GNFEtWEd5cHFuMkdYc2NhTmJuMg?oc=5",
-      "take": "Most memorable moments from Sphere performances in 2026 Las Vegas Review-Journal",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.391,
-      "published": "2026-11-22T08:55:14+00:00",
-      "added": "2026-11-24T00:28:13.795529+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmitwfbvv95cuxpqzfjsez1nun2zlnqm1pawtlln053otvmeglssi12ndv2ektidkhab0vuyy14r1u5dwdbcux1s0tavy1xely0x2ddmvpuetnxqtf0ajlvavb6vv9hb1vpuefrrevfvgxnrtjndwjqv1dednzvogzsc2hyvevfrersc0xyvta2rfdftvfpchniefywckrkuzzoy0vzn1dpcvhkahldcfctekzdnfm2dxbhv2pizguxx1u",
-      "headline": "Metallica at Sphere: Trujillo on screens and rehearsals",
-      "source": "KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzFJSEZ1NUN2ZlNqM1paWTlLN053OTVmeGlSSi12NDV2ektidkhab0VUYy14R1U5dWdBcUx1S0taVy1XelY0X2dDMVpUeTNXQTF0ajlVaVB6VV9Hb1VpUEFRREVFVGxnRTJndWJqV1dEdnZvOGZsc2hyVEVFRERsc0xyVTA2RFdfTVFPcHNIeFYwckRKUzZoY0VZN1dpcVhKaHlDcFctekZDNFM2dXBHV2pIZGUxX1U?oc=5",
-      "take": "Metallica at Sphere: Trujillo on screens and rehearsals KarloBag.eu",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.384,
-      "published": "2026-11-21T19:04:33+00:00",
-      "added": "2026-11-24T00:28:13.795529+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmi8gfbvv95cuxoml9owwlsczrlwkflvwnnltdlnmpcvlgymm9votryc2pea016nv9pzjeyrm1sdfo2ttyzmhozyvdpew9hm0fzenzoq3rar2zrbfpqudc2b3nzt3blu2zkz2nkvy1pdgj6cthvckdszkhzbwy1lwxwtdvtvzg4nwtyd0rmtwlub3vpcvjfz2jtdk9mykk0tfrzdgv4cs15nw1pckzqvuv5uejxdjjqoeltcel4ahvqujfgr3lxrxbvd1q2ujltthflzzzxtkjseenbdf9lzfbyswhjwe16sfb2zxllchr0bnnjdnfqchrnamjlz9ib9wfbvv95cuxoy2lacwtkcu1ycvdjmlpqavdovxq4a0vlq3lmnu5znnrvmkfqa29onhphn3rteupqohdqanfmetnjbnnlzdrjlxjymexqywlqwjbsehn1cjztvwnftutgngezckdysgljsvf4oe1mb1zqoe9sedniogj6qulvune3bfdgzmnsevqtbzhvoxvbwwxkd3bzog5anmxlb0ztmujpykjbn0s4zfngdja0svc5zuluvmrzrvdmdvqznddhunnuntkxduzqrtzvbeheefpbcghlzezhanlhvvvyyxvuduv5mmfunufitxdztwzsc2pis05dc2jz",
-      "headline": "Kashi to narrate saga of Sanatan culture to the world through 3D projection mapping on Dev Deepawali",
-      "source": "The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMl9oWWlsczRLWkFLVWNNLTdlNmpCVlgyMm9vOTRYc2pEa016NV9pZjEyRm1SdFo2TTYzMHozYVdPeW9HM0FZenZoQ3RaR2ZrbFpQUDc2b3NZT3BLU2ZKZ2NkVy1pdGJ6cThvckdSZkhZbWY1LWxWTDVtVzg4NWtyd0RmTWlub3VpcVJfZ2Jtdk9MYkk0TFRZdGV4cS15NW1pckZQVUV5UEJxdjJqOElTcEl4aHVQUjFGR3lXRXBVd1Q2UjlTTHFLZzZXTkJseENBdF9LZFBYSWhJWE16SFB2ZXllcHR0bnNJdnFQcHRnamJlZ9IB9wFBVV95cUxOY2lacWtKcU1YcVdjMlpqaVdoVXQ4a0VlQ3lmNU5ZNnRVMkFQa29oNHpHN3RteUpqOHdQanFMeTNjbnNLZDRjLXJYMExQYWlQWjBseHN1cjZTVWNFTUtGNGEzckdYSGlJSVF4OE1mb1ZqOE9SeDNIOGJ6QUlVUnE3bFdGZmNseVQtbzhVOXVBWWxkd3BZOG5aNmxLb0ZTMUJpYkJBN0s4ZFNGdjA0SVc5ZUluVmRZRVdmdVQzNDdhUnNUNTkxdUZqRTZVbEhEeFpBcGhlZEZHanlhVVVyYXVudUV5MmFUNUFITXdzTWZsc2piS05Dc2Jz?oc=5",
-      "take": "Kashi to narrate saga of Sanatan culture to the world through 3D projection mapping on Dev Deepawali The Statesman",
-      "cat": "Interactive",
-      "token": "interactive",
-      "tier": "query",
-      "geo": false,
-      "score": 0.541,
-      "published": "2026-11-21T14:59:00+00:00",
-      "added": "2026-11-24T00:28:13.795529+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiwgfbvv95cuxny2lktzbxyjhuq001t2v0oujjdlcwt0jvvexreu1lqxjxt3fzcgjpwgg0bexaow5mnhh6mtn4r29od05ctkxdmlbzrwe0zl83ykxcvkningnwd1r4uw9lnnprvhp5dutzxzjaemd3vvzrb0tmvdjavgprbwxhugxucvrpcxhrwl92vjbnyvhettj1awf1anm2xzffsfrtc1rsz1vyb2p1wljmq0lstl9tx0fxam9sudjfuzdhywexmehtqq",
-      "headline": "Central Coast Studios Reveals $260M Real-Time Screen, Motion Capture and Esports Hub",
-      "source": "FilmInk",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY2lkTzBxYjhuQ001T2V0OUJJdlcwT0JvVExReU1LQXJxT3FZcGJpWGg0bExaOW5mNHh6MTN4R29Od05CTkxDMlBZRWE0Zl83YkxCVkNINGNWd1R4UW9lNnpRVHp5dUtZXzJaemd3VVZRb0tmVDJaVGprbWxhUGxucVRPcXhRWl92VjBnYVhETTJ1aWF1anM2XzFFSFRTc1RsZ1Vyb2p1WlJmQ0lSTl9TX0FXam9SUDJFUzdhYWExMEhtQQ?oc=5",
-      "take": "Central Coast Studios Reveals $260M Real-Time Screen, Motion Capture and Esports Hub FilmInk",
-      "cat": "Gaming",
-      "token": "gaming",
-      "tier": "query",
-      "geo": false,
-      "score": 0.331,
-      "published": "2026-11-21T06:09:59+00:00",
-      "added": "2026-11-22T20:02:15.658905+00:00"
-    },
-    {
-      "key": "https://www.eventmarketer.com/article/meter-circuit-roadshow-inform-flagship",
-      "headline": "3 Ways Meter’s 13-City Roadshow Will Inform its Flagship Conference",
-      "source": "Event Marketer",
-      "link": "https://www.eventmarketer.com/article/meter-circuit-roadshow-inform-flagship/",
-      "take": "Most user conferences take place annually, but Meter’s flagship show, MeterUp, “only happens when we have something worth saying.” The event was last hosted in…",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "core",
-      "geo": false,
-      "score": 0.373,
-      "published": "2026-11-20T21:48:45+00:00",
-      "added": "2026-11-21T19:52:42.328253+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmixafbvv95cuxpdwxgaejic2dylxnltwm4cmjft2nrew1lck5utvzfuhb3nknruudrztjfegmxvy1qrnfkdznysktntjzxt2psczgwelrjrhnwr3llel9ewglsyk16q2c3dzlmvjdnttzmzmhov18wyzhsru1vuxn3qnrkeeeysfk1mtc1ym9jnlj0a1g3z054bmtvnvlqwtznrgexqy1ssddizhfkbw1ab29fsk1kmknbuuz1ylvushpwzwfyegc0svn2tmlc",
-      "headline": "P!nk Live at Sphere 2027-2028: Here’s Where to Shop Affordable Tickets Online",
-      "source": "Billboard",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWxGaEJIc2dYLXNlTWM4cmJFT2NreW1Lck5uTVZFUHB3NkNrUUdrZTJfeGMxVy1QRnFKdzNYSktNTjZxT2pSczgwelRJRHNwR3lLel9EWGlsYk16Q2c3dzlmVjdNTTZmZmhOV18wYzhsRU1VUXN3QnRKeEEySFk1MTc1Ym9JNlJ0a1g3Z054bmtVNVlqWTZnRGExQy1sSDdIZHFKbW1ab29fSk1KMkNBUUZ1YlVuSHpwZWFYeGc0SVN2TmlC?oc=5",
-      "take": "P!nk Live at Sphere 2027-2028: Here’s Where to Shop Affordable Tickets Online Billboard",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.399,
-      "published": "2026-11-20T20:42:46+00:00",
-      "added": "2026-11-21T19:52:42.328253+00:00"
-    },
-    {
-      "key": "https://www.bizbash.com/experiential-marketing/how-sephora-turned-a-hollywood-backlot-into-an-immersive-beauty-metropolis",
-      "headline": "How Sephora Turned a Hollywood Backlot Into an Immersive Beauty Metropolis",
-      "source": "BizBash",
-      "link": "https://www.bizbash.com/experiential-marketing/how-sephora-turned-a-hollywood-backlot-into-an-immersive-beauty-metropolis",
-      "take": "To celebrate the first anniversary of its creator-powered affiliate program, Sephora transformed Fox Studios’ New York Street into a bustling city of shoppable…",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "core",
-      "geo": true,
-      "score": 0.529,
-      "published": "2026-11-20T20:17:47+00:00",
-      "added": "2026-11-20T20:50:49.939437+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmi0wfbvv95cuxprxhtsk5ovgtov0dxc3pvwuljafvms0vznlcysxa2sw5nmdfasflhadbtzufmouy1nkdoegy0tk91mm9lnejhagdhqk42twdfbfmzdjl3vxqwmtu3mutrbghtwng5luvkvfdku0juvnd1qknvtlrum3p2uvbldgg4lwvvmnfinffoqnhxa2nlttviywrmc2k2aujym3z2b3jfszhjnnetx0homnb4aznxaejvx3pwqvzvm0t4zurttlzxrmfawdq3yi1nedffdtloodbj",
-      "headline": "'KPop Demon Hunters' Immersive Experience Takes Over Netflix House Philadelphia",
-      "source": "License Global",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRXhTSk5oVGtoV0dXc3pVWUljaFVmS0VzNlcySXA2SW5nMDFaSFlHaDBTZUFmOUY1NkdoeGY0Tk91Mm9LNEJHaGdhQk42TWdFbFMzdjl3VXQwMTU3MUtRbGhtWng5LUVKVFdKU0JUVnd1QkNvTlRUM3p2UVBLdGg4LWVVMnFiNFFOQnhxa2NlTTViYWRmc2k2aUJyM3Z2b3JFSzhJNnEtX0hOMnB4azNxaEJVX3pwQVZVM0t4ZURTTlZXRmFaWDQ3Yi1neDFfdTloODBJ?oc=5",
-      "take": "'KPop Demon Hunters' Immersive Experience Takes Over Netflix House Philadelphia License Global",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.532,
-      "published": "2026-11-20T17:59:38+00:00",
-      "added": "2026-11-20T20:50:49.939437+00:00"
+      "score": 0.362,
+      "published": "2026-11-22T13:43:46+00:00",
+      "added": "2026-11-28T20:39:22.431065+00:00"
     }
   ]
 }
