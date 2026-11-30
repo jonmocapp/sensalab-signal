@@ -732,6 +732,24 @@ Summary: The story is not another illumination.
 Why it matters: YORUNOYO 2026 maps the heritage tall ship Nippon Maru in 360-degree projection for the first time while spreading a record 50 facilities across Yokohama's waterfront, a sign city-scale light routes are being anchored on single protected landmarks rather than diffuse decoration.
 Takeaway: When a light programme has to cover a whole district, give it one hero surface to anchor on: pick a landmark people already navigate by, design its projection as the fixed point, and let the lighter installations route traffic toward and away from it.
 
+### Sphere's narrowing loss is a signal about the cost of spectacle at scale
+https://signal.sensalab.io/article-sphere-narrowing-loss-signals-cost-of-spectacle-at-scale.html
+Summary: A spectacle venue is losing less money, but the improvement is coming from running more shows, not from the format getting easier to fill.
+Why it matters: Sphere's adjusted loss narrowed about 28 percent on revenue of roughly 274 million dollars, but segment growth has slowed to around 14 percent and the gain came mainly from 241 shows versus 220 - a utilisation story, not a margin breakthrough.
+Takeaway: When a client wants venue-scale immersive, brief the utilisation before the pixel count: how many sessions a day it must run, how often content changes, and who carries the running cost once the launch buzz fades.
+
+### Vodafone's moving buses trigger the billboards they pass, and that is the signal
+https://signal.sensalab.io/article-vodafone-buses-trigger-billboards-they-pass-smarter-tv.html
+Summary: Vodafone wired its buses to the screens on their routes, so a passing vehicle sets off a two-minute takeover - the street becomes addressable, not just the screen.
+Why it matters: Vodafone's Welcome to Smarter TV campaign puts location trackers on wrapped buses that trigger a two-minute channel change on digital out-of-home as they pass, across six UK cities - turning fixed inventory into something that responds to movement.
+Takeaway: Any trackable object that already moves through a space on a schedule you control can become the input that changes a nearby screen; define the trigger, the response, and a clean return to baseline, then reuse it.
+
+### Swarovski's newest crystal commission is permanent, and that is the experiential signal
+https://signal.sensalab.io/article-swarovski-permanent-art-commission-kristallwelten-signal.html
+Summary: Swarovski commissioned a named artist and then fixed the result into its museum as a permanent chamber, not a pop-up - an asset that keeps earning rather than a cost that expires.
+Why it matters: Swarovski added a permanent walk-in installation by Chiharu Shiota to its Kristallwelten museum in Wattens, Austria, alongside set pieces built from hundreds of thousands and millions of crystals - a bet on durable, authored brand destinations over seasonal activations.
+Takeaway: When a brand owns a destination, favour a few durable, authored spaces over a churn of pop-ups: budget maintenance and content refresh up front, and design for years of footfall, not one season of press.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
