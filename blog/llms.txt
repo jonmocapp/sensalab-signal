@@ -732,6 +732,24 @@ Summary: The story is not another illumination.
 Why it matters: YORUNOYO 2026 maps the heritage tall ship Nippon Maru in 360-degree projection for the first time while spreading a record 50 facilities across Yokohama's waterfront, a sign city-scale light routes are being anchored on single protected landmarks rather than diffuse decoration.
 Takeaway: When a light programme has to cover a whole district, give it one hero surface to anchor on: pick a landmark people already navigate by, design its projection as the fixed point, and let the lighter installations route traffic toward and away from it.
 
+### The attractions industry grew its trade floor by half, and that is the signal
+https://signal.sensalab.io/article-iaapa-expo-2026-adds-west-building-nearly-half-more-floor.html
+Summary: The story is not a bigger expo.
+Why it matters: IAAPA Expo 2026 outgrew its usual footprint and opened a second building in Orlando, expanding total exhibit space by nearly 50 percent, a sign that demand for built, physical attractions is still rising even as screens and AI dominate the conversation.
+Takeaway: When the trade floor for an industry grows by half in a year, read it as a demand signal: the buyers filling that space are commissioning permanent and semi-permanent physical experiences, and the brief is shifting from one-off stunts toward installed, operable attractions.
+
+### Snap takes its $2,195 AR Specs to Europe, and distribution is the signal
+https://signal.sensalab.io/article-snap-specs-ar-glasses-european-launch-brussels.html
+Summary: The story is not another glasses demo.
+Why it matters: Snap is taking its Specs AR glasses to Europe, debuting them at UnitedXR in Brussels in early December per Social Media Today, after opening pre-orders at a $2,195 price, a sign that true consumer AR is moving from demo to distribution even as early shipping stays slow.
+Takeaway: Read the European date, not the spec sheet: a priced, shipping AR headset in named markets is something a brand can actually plan a campaign around, but the slow rollout means AR activations should still be designed for phones first and glasses as the upgrade, not the floor.
+
+### Athens reopens a museum shut for 19 years, with AI and living art inside
+https://signal.sensalab.io/article-old-acropolis-museum-reopens-athens-ai-and-living-art.html
+Summary: The story is not a restoration.
+Why it matters: The Old Acropolis Museum reopened on the sacred rock after 19 years closed, pairing 750 rarely-seen antiquities with a living artist's installation and an AI-driven reconstruction of the monuments, a sign that heritage venues now treat contemporary and digital work as core to the visit rather than an add-on.
+Takeaway: When a heritage site opens itself to contemporary art and AI reconstruction in the same rooms as the antiquities, read it as permission: digital and experiential layers are moving into the primary gallery, so design them to deepen the real object rather than compete with it.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
