@@ -732,6 +732,24 @@ Summary: The story is not another illumination.
 Why it matters: YORUNOYO 2026 maps the heritage tall ship Nippon Maru in 360-degree projection for the first time while spreading a record 50 facilities across Yokohama's waterfront, a sign city-scale light routes are being anchored on single protected landmarks rather than diffuse decoration.
 Takeaway: When a light programme has to cover a whole district, give it one hero surface to anchor on: pick a landmark people already navigate by, design its projection as the fixed point, and let the lighter installations route traffic toward and away from it.
 
+### Snap schedules Specs in Europe, and the signal sits in the developer kit
+https://signal.sensalab.io/article-snap-specs-europe-developer-kit-signal.html
+Summary: The 2,195-dollar price will get the attention.
+Why it matters: Snap tied a European Specs launch to UnitedXR Brussels (Dec 7-9) and a SPECS Hack hackathon (Dec 10-11), pushing a Native Development Kit for Lens Studio - a content-pipeline play, not just a hardware drop.
+Takeaway: If a client wants to pilot head-worn AR in 2027, do the content design in 2026: build for a 51-degree frame, assume no published brightness spec, and let the physical environment carry the experience.
+
+### Vodafone syncs buses to station screens, and the signal is the system
+https://signal.sensalab.io/article-vodafone-waterloo-smarter-tv-synced-screens.html
+Summary: A giant hand holding a remote is the photo.
+Why it matters: Vodafone wrapped buses as oversized remotes with location trackers that trigger a two-minute DOOH channel change across six UK cities, synced to a Waterloo takeover - physical-to-screen orchestration, not a static billboard.
+Takeaway: Scope interactive OOH as synchronization, not touchscreens: a set of short interruptible loops, a location-aware trigger layer, and a defined fallback state the screen returns to.
+
+### Unity returns to the Sphere, and the signal is a repeatable show format
+https://signal.sensalab.io/article-unity-sphere-2027-repeatable-show-format.html
+Summary: Read past the lineup.
+Why it matters: Insomniac and Tomorrowland are re-staging UNITY at the Sphere (Feb 12-13, 2027) with reworked visuals around recurring motifs and the Symphony of Unity - a repeatable format with its own asset library, not a single spectacle.
+Takeaway: Design residency and large-format shows for return on day one: separate the recurring identity motifs from the variable per-headliner layer, and build the content library to a known canvas.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html

@@ -5604,6 +5604,171 @@
           "text": "SensaLab works behind agencies and city or brand producers as a white-label projection and real-time partner, handling mapping, show control and content for heritage and large-format surfaces under the producer's own name."
         }
       ]
+    },
+    {
+      "slug": "snap-specs-europe-developer-kit-signal",
+      "cat": "Spatial & AR",
+      "tokens": "spatial",
+      "edition": 21,
+      "source_name": "Social Media Today",
+      "source_url": "https://www.socialmediatoday.com/news/snap-schedules-european-launch-for-ar-specs/875826/",
+      "date": "2026-12-03",
+      "image_url": "",
+      "headline": "Snap schedules Specs in Europe, and the signal sits in the developer kit",
+      "dek": "The 2,195-dollar price will get the attention. The native development kit and a Brussels hackathon are the part worth watching.",
+      "focus_keyword": "Snap Specs European launch",
+      "read_minutes": 3,
+      "meta_description": "Snap set a European launch for its 2,195-dollar Specs AR glasses around UnitedXR in Brussels, December 7-9, with a developer hackathon to follow. The real signal is the developer kit.",
+      "why": "Snap tied a European Specs launch to UnitedXR Brussels (Dec 7-9) and a SPECS Hack hackathon (Dec 10-11), pushing a Native Development Kit for Lens Studio - a content-pipeline play, not just a hardware drop.",
+      "takeaway": "If a client wants to pilot head-worn AR in 2027, do the content design in 2026: build for a 51-degree frame, assume no published brightness spec, and let the physical environment carry the experience.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Snap has set a European launch for its Specs augmented-reality glasses, tying the rollout to the UnitedXR event in Brussels from December 7 to 9, 2026, and following it with a first developer hackathon, SPECS Hack: Brussels '26, on December 10 and 11. The glasses carry a 2,195-dollar price with a refundable 200-dollar deposit to pre-order. The hardware uses a liquid-crystal-on-silicon display with a 51-degree field of view and comes in two sizes, a 47-millimetre frame at 132 grams and a 52-millimetre frame at 136 grams. Snap has not disclosed display resolution, brightness, refresh rate, RAM, storage, or camera specifications, and its US store currently lists new orders as shipping in early 2027."
+        },
+        {
+          "type": "subhead",
+          "text": "The signal is the kit, not the glasses"
+        },
+        {
+          "type": "para",
+          "text": "The price and the spec gaps will draw the headlines, but the real signal is quieter. Alongside the European date, Snap is pushing a Native Development Kit that lets developers bring their own code and libraries into Lens Studio, and it is actively courting people to publish Lenses built specifically for Specs. A hardware launch sells units. A development kit plus a hackathon is an attempt to seed a content pipeline before the install base exists. For anyone who builds branded experiences, that ordering matters more than the field of view."
+        },
+        {
+          "type": "para",
+          "text": "Standalone AR glasses change the production question from which app to which content lives in the room. A 51-degree field of view and an undisclosed brightness figure tell a producer that these are still early-generation devices, better suited to controlled environments than bright public plazas. That is a constraint, not a dead end: a booth, a flagship, a press preview, and a dealer event all give you the lighting and the dwell time these displays need."
+        },
+        {
+          "type": "subhead",
+          "text": "What a producer can do now"
+        },
+        {
+          "type": "para",
+          "text": "Treat the Specs news as a reason to stop thinking about AR as a phone feature and start thinking about it as a venue feature. If a client wants to pilot head-worn AR in 2027, the work to do in 2026 is content design: what the Lens actually does, how it maps to a physical set, how long a guest wears the device before fatigue, and how staff reset it between users. None of that depends on which headset wins. It depends on a Lens or a scene that reads clearly at 51 degrees and holds up without a disclosed brightness number to lean on."
+        },
+        {
+          "type": "para",
+          "text": "This belongs in an experiential toolkit because head-worn AR is converging with the real-time 3D stack that already drives projection, LED volumes, and interactive installations. The same scene graph, the same spatial anchors, and the same asset discipline carry across. A studio that can light a volume and author a Lens is not running two workflows; it is running one, pointed at different output surfaces. Our [activation playbook](/kits/activations) treats head-worn AR as one more surface in that set rather than a separate department."
+        },
+        {
+          "type": "para",
+          "text": "The practical move for the next two quarters is to prototype against the constraints Snap has published and ignore the ones it has not. Build for a 51-degree frame, assume you will not get a brightness spec, and design the physical environment to carry the experience when the optics cannot."
+        },
+        {
+          "type": "para",
+          "text": "SensaLab builds this kind of real-time 3D and AR work on a white-label basis, so the glasses, the Lens, and the room can arrive under your name. When a client asks what Specs could do for them in 2027, the answer can be a working prototype rather than a wait-and-see."
+        }
+      ]
+    },
+    {
+      "slug": "vodafone-waterloo-smarter-tv-synced-screens",
+      "cat": "Experiential",
+      "tokens": "experiential",
+      "edition": 21,
+      "source_name": "Everything Experiential",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUXdUc09pUElSdnhmaGd4MnZnb1c1OVF3YTFvSlhzTzVwTXRxS1cySGQ0dU1BdGJYelZjQ2ZXdmU4c1FaQ0l6czc4SUxHb04wSjVrWnhvc1IyRGRhR3hsNWhCZXE4SGVSVWd2WDdneG9FNHJnc0Nab0E3ZzZsTlcxM2FzTklmcm02UWNVMXdjdjFzNmVLeUxTRzJhQVlieU5nUTBtRFRITkNEWHFMem9kbTZ3NVNYb2owMFUzS2J0Zlhwd0dFd0tLSHpZLUdQT3FaekFwZEdQME4?oc=5",
+      "date": "2026-12-03",
+      "image_url": "",
+      "headline": "Vodafone syncs buses to station screens, and the signal is the system",
+      "dek": "A giant hand holding a remote is the photo. Buses that trigger station screens as they pass are the system.",
+      "focus_keyword": "Vodafone Smarter TV Waterloo activation",
+      "read_minutes": 3,
+      "meta_description": "Vodafone's Welcome to Smarter TV takeover ran at London Waterloo (Nov 23-28, 2026) with remote-wrapped buses that trigger a two-minute screen channel change across six UK cities. The signal is the sync.",
+      "why": "Vodafone wrapped buses as oversized remotes with location trackers that trigger a two-minute DOOH channel change across six UK cities, synced to a Waterloo takeover - physical-to-screen orchestration, not a static billboard.",
+      "takeaway": "Scope interactive OOH as synchronization, not touchscreens: a set of short interruptible loops, a location-aware trigger layer, and a defined fallback state the screen returns to.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Vodafone has run an experiential takeover at London Waterloo from November 23 to 28, 2026, as the anchor of its Welcome to Smarter TV campaign for Vodafone TV. The centrepiece is an oversized hand holding a Vodafone TV remote, pointed at the station's digital screens as though switching between the content on them, surrounded by live demonstrations, competitions, and interactive features. Carat handled the media strategy, planning, and activation; Leo UK created the creative platform and assets. The wider campaign runs until January 3, 2027."
+        },
+        {
+          "type": "subhead",
+          "text": "The signal is the sync, not the stunt"
+        },
+        {
+          "type": "para",
+          "text": "A giant prop at a station is not new. The real signal is what Vodafone wired around it. Across London, Manchester, Liverpool, Edinburgh, Birmingham, and Cardiff, the brand wrapped buses to look like oversized remotes and fitted them with location trackers. As a bus passes a digital out-of-home screen, the tracker triggers a two-minute channel change, playing one of four creative executions before the screen returns to its standard rotation. That is a moving object talking to fixed screens in real time, not a static billboard."
+        },
+        {
+          "type": "para",
+          "text": "The mechanic matters because it collapses two media that usually run on separate clocks. Programmatic digital out-of-home normally sells time slots. A vehicle normally carries a wrap and nothing else. Tie them together with location data and the physical object becomes the trigger for the screen, which is a small but real piece of systems integration dressed up as an ad."
+        },
+        {
+          "type": "subhead",
+          "text": "What a producer can do now"
+        },
+        {
+          "type": "para",
+          "text": "If a client wants interactive OOH, this campaign is a usable reference for scoping it honestly. The interactivity here is not a touchscreen; it is synchronization. The deliverables are a creative set built in short, interruptible loops, a trigger layer that knows where the physical asset is, and a fallback state the screen returns to when the moment passes. Specifying those three things up front is the difference between a stunt that works for a press photo and a system that runs for six weeks."
+        },
+        {
+          "type": "para",
+          "text": "This belongs in an experiential toolkit because the hard part is not the hand or the bus; it is the orchestration. Real-time content, location triggers, and a managed screen network are the same building blocks behind synced projection, responsive installations, and LED-driven retail moments. A studio that can author short looping content and wire it to a trigger is already most of the way to this build. Our [activation playbook](/kits/activations) treats synchronized physical-to-screen moments as a standard pattern, not a bespoke one."
+        },
+        {
+          "type": "para",
+          "text": "It is worth noting what the coverage does not include: Vodafone and its partners have not published engagement or sales figures for the activation, so the case to make internally is about the mechanic and the reach, not about results that have not been reported."
+        },
+        {
+          "type": "para",
+          "text": "SensaLab builds synchronized real-time content and the systems behind it on a white-label basis, so a campaign like this can ship under your agency's name. When a brief calls for OOH that actually responds to the world around it, the orchestration can be handled quietly in the background."
+        }
+      ]
+    },
+    {
+      "slug": "unity-sphere-2027-repeatable-show-format",
+      "cat": "Concert visuals",
+      "tokens": "concerts",
+      "edition": 21,
+      "source_name": "CULTR",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHlFUzJiemJTemR0SWZ5b3FQZjRUSkdQaUExUEJ4VmlLYm5LajlXQ2hDV1VIWkNZUXRKN2ZobVV3QXp5NG5LamJFZ3d4eUxZR29aMWYzM2dSUTJrWEJEdmpHVkU2MENtUURwRFFYNlh5YmJKRHJLcVVuY1pyY081ajExZUF3OGRBUUdUQTFDaDNlWjZuWjkxLXVR?oc=5",
+      "date": "2026-12-03",
+      "image_url": "",
+      "headline": "Unity returns to the Sphere, and the signal is a repeatable show format",
+      "dek": "Read past the lineup. UNITY is being run as a repeatable show format with recurring motifs, not a one-off night.",
+      "focus_keyword": "UNITY Sphere 2027 show format",
+      "read_minutes": 3,
+      "meta_description": "UNITY returns to the Las Vegas Sphere for two nights in February 2027 with ZHU, Alok, and Maddix, reworked visuals, and the Symphony of Unity. The signal is a repeatable show format.",
+      "why": "Insomniac and Tomorrowland are re-staging UNITY at the Sphere (Feb 12-13, 2027) with reworked visuals around recurring motifs and the Symphony of Unity - a repeatable format with its own asset library, not a single spectacle.",
+      "takeaway": "Design residency and large-format shows for return on day one: separate the recurring identity motifs from the variable per-headliner layer, and build the content library to a known canvas.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Insomniac and Tomorrowland are bringing their UNITY production back to the Sphere in Las Vegas for two nights in February 2027. ZHU performs on Friday, February 12, with Alok and Maddix on Saturday, February 13, over Super Bowl LXI weekend. Organizers have reworked parts of the show with new visual effects and sequences built around the production's recurring motifs, the UNITY tree, the Owl, and the Unity Butterfly, and both nights carry the Symphony of Unity, an orchestral project the festival first introduced in 2015. The 2025 debut ran over Labor Day weekend and sold out."
+        },
+        {
+          "type": "subhead",
+          "text": "The signal is the format, not the lineup"
+        },
+        {
+          "type": "para",
+          "text": "It is tempting to read this as a lineup announcement. The more useful signal is that UNITY is being treated as a repeatable show format with its own recurring assets. The tree, the Owl, the Butterfly, and the Symphony are not one-off set pieces; they are a visual and musical vocabulary that returns, gets reworked, and is re-staged for the same venue with different headliners. That is closer to how a theatrical production or a theme-park show is run than how a club set is usually programmed."
+        },
+        {
+          "type": "para",
+          "text": "The economics follow from that. A one-off spectacle amortizes its design over a single night. A format amortizes recurring motifs, a content library tuned to the Sphere's wraparound display, and a production method across multiple runs and multiple artists. Reworking the visuals between the 2025 debut and the 2027 return is maintenance of an asset, not reinvention from zero."
+        },
+        {
+          "type": "subhead",
+          "text": "What a producer can do now"
+        },
+        {
+          "type": "para",
+          "text": "For anyone briefing a large-format or residency show, the lesson is to design for return on the first day. Decide early which elements are the recurring identity, the motifs that must survive every version, and which are the variable layer that changes with the headliner or the season. Build the content library to a known canvas, document it so a different creative team can extend it, and treat the orchestral or narrative spine as the thing that makes a series feel like one production rather than a run of unrelated nights."
+        },
+        {
+          "type": "para",
+          "text": "This belongs in an experiential toolkit because the underlying discipline, a reusable real-time content system mapped to a fixed display geometry, is exactly what drives projection shows, LED volumes, and venue-scale installations. A motif that has to read on the Sphere's interior is a technical spec as much as a creative one, and the studios that can hold both are the ones that can re-stage a show without rebuilding it. Our [show production kit](/kits/shows) is organized around that idea of recurring assets mapped to a known canvas."
+        },
+        {
+          "type": "para",
+          "text": "The caution, as ever, is to build on the facts first. The announced dates, artists, and returning motifs are the brief; the engagement numbers and the full production credits are not all public yet, so the plan should rest on the format logic rather than on figures that have not been reported."
+        },
+        {
+          "type": "para",
+          "text": "SensaLab designs and operates this kind of real-time show content on a white-label basis, which means the format, the motifs, and the mapping can arrive under your name and be extended run after run. When a venue or a brand wants a show that comes back rather than a night that ends, the system behind it can be built to last."
+        }
+      ]
     }
   ]
 }
