@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T21:16:14.361710+00:00",
+  "generated": "2026-12-05T21:00:25.970548+00:00",
   "count": 60,
   "signals": [
     {
@@ -31,6 +31,20 @@
       "added": "2026-12-04T21:16:14.361710+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmikafbvv95cuxou1gxzeppaw52n0tjvdncm2p0ellovun5smfnewwyrnfer1vobs13mxftn2y4wxvebjnhuxfkv2j0zc1iakxbz2jzum9pbktiz0fvodnrte1lou9tc0hqsw5lany2m1jhbzk0udntrnjxehl1rup2yutiyk94b0tccxr2q3nrqnnizuxctlpzyzg",
+      "headline": "‘YB Bowl’ dome tech opens new possibilities for experiential events",
+      "source": "Conference & Meetings World",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1gxZEpPaW52N0tJVDNCM2p0ellOVUN5SmFneWwyRnFER1VObS13MXFtN2Y4WXVEbjNHUXFkV2J0ZC1IakxBZ2JZUm9PbktiZ0FVODNrTE1lOU9tc0hqSW5lanY2M1Jhbzk0UDNTRnJxeHl1RUp2YUtiYk94b0tCcXR2Q3NrQnNIZUxCTlpZYzg?oc=5",
+      "take": "‘YB Bowl’ dome tech opens new possibilities for experiential events Conference & Meetings World",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.433,
+      "published": "2026-12-04T16:02:18+00:00",
+      "added": "2026-12-05T21:00:25.970548+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmitwfbvv95cuxnmxp4ctl0evzrew1sehfwzk1mrfjgov9xcjrvvhhdzny1szvkq1pqyxi4svqtufbcy3hudmpnczbxrxvmvm1hbet4zg1smnhkrxn5sjb5ttexvvvlovpfrgdet2vfu0ddblbzv1doww43vzvsnnhxbvq4rf9ab1j5swlhuhzcbc02wtg4unbtski3ahbrrnhyazdyn3p1enlyzhvbwuktb2xpq1r2dndynufree1cn0u",
       "headline": "boltt takes its smartphone brand to the racetrack through Launch Control 9.0 partnership",
       "source": "marketech apac",
@@ -57,6 +71,34 @@
       "score": 0.475,
       "published": "2026-12-04T11:19:15+00:00",
       "added": "2026-12-04T21:16:14.361710+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmipafbvv95cuxpoe5xx1pgewlpuu8yzgnxc1rhn0jpywdyzlfmtnjktensbenpb3vuujg2dmhduzkzclhpdmgtoenwmk1uv1nys0c1vvpczk5qotnrqzn2cte5ltdzvl9otw03unyteg15wgnhsex5bghjvfktreznshbxvziyvgdmovkttkjgukthrtlqefr5ywxbsfo4n2x2ruxuqk1tqwg1tezctg",
+      "headline": "Six New Dates Added to P!nk’s Upcoming Las Vegas Sphere Residency",
+      "source": "Indiana 105",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOE5xX1pGeWlpUU8yZGNXc1RHN0JpYWdyZlFMTnJKTENSbENPb3VUUjg2dmhDUzkzclhPdmgtOENWMk1UV1NyS0c1VVpCZk5QOTNRQzN2cTE5LTdzVl9oTW03UnYteG15WGNhSEx5bGhJVFktREZNSHBxVzIyVGdmOVktTkJGUktHRTlqeFR5YWxBSFo4N2x2RUxuQk1TQWg1TEZCTg?oc=5",
+      "take": "Six New Dates Added to P!nk’s Upcoming Las Vegas Sphere Residency Indiana 105",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.42,
+      "published": "2026-12-04T09:45:26+00:00",
+      "added": "2026-12-05T21:00:25.970548+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmixafbvv95cuxpdwxgaejic2dylxnltwm4cmjft2nrew1lck5utvzfuhb3nknruudrztjfegmxvy1qrnfkdznysktntjzxt2psczgwelrjrhnwr3llel9ewglsyk16q2c3dzlmvjdnttzmzmhov18wyzhsru1vuxn3qnrkeeeysfk1mtc1ym9jnlj0a1g3z054bmtvnvlqwtznrgexqy1ssddizhfkbw1ab29fsk1kmknbuuz1ylvushpwzwfyegc0svn2tmlc",
+      "headline": "P!nk Live at Sphere 2027-2028: Here’s Where to Shop Affordable Tickets Online",
+      "source": "Billboard",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWxGaEJIc2dYLXNlTWM4cmJFT2NreW1Lck5uTVZFUHB3NkNrUUdrZTJfeGMxVy1QRnFKdzNYSktNTjZxT2pSczgwelRJRHNwR3lLel9EWGlsYk16Q2c3dzlmVjdNTTZmZmhOV18wYzhsRU1VUXN3QnRKeEEySFk1MTc1Ym9JNlJ0a1g3Z054bmtVNVlqWTZnRGExQy1sSDdIZHFKbW1ab29fSk1KMkNBUUZ1YlVuSHpwZWFYeGc0SVN2TmlC?oc=5",
+      "take": "P!nk Live at Sphere 2027-2028: Here’s Where to Shop Affordable Tickets Online Billboard",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.393,
+      "published": "2026-12-04T08:00:00+00:00",
+      "added": "2026-12-05T21:00:25.970548+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmisgfbvv95cuxocny4bhgxeky3vxpoy1btcgfpa2rlx1i5ahiyylhrmnbcq2frz2zxztm2lxlzdghmn0nrvme5u2rbeg4twu9mqwzywnhvctzqnzbibtnxyvddd0ldv1rnb0o0bhiwnjctuvj0m29hagrydzjhbdhqbjm1uzz6sg4xtnbazlr2vekzbmvuqnpfwhb2qjhmsvfivnzjumfqnxrxtdkxbxjfy3v3r3nqa2trmvvn",
@@ -365,6 +407,20 @@
       "score": 0.378,
       "published": "2026-12-02T19:23:59+00:00",
       "added": "2026-12-03T15:23:34.688840+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmi8wfbvv95cuxpyjvxyzdrr05cswt5ve9drzjobwf4d2swuda3q1ddmni0cuzyaefizl9haxnlbju5sdc0y0lutu1nenbhn3lnmnjsrtnfwfo3smk1qktlqwroueriemd0snjindlbatjswgztv2vvs3rta1rzeeftnvzmqlnpq3bznnzrshvss08wns1cltlumxdunk5huvrbvwvurwdomknjbc1kt2zqvxnzbtc0nf9bsddsluqtcxhisvjllwfjvkvianfiuen5qnh6bxrpndqwakrsvm9ot3pgsmkybwzfqupjefjozetfmgm3qxjorks2wvu",
+      "headline": "Pink Live at The Sphere: How to get tickets to her newly extended residency, prices, dates and more",
+      "source": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYjVXYzdRR05CSWt5VE9DRzJobWF4d2swUDA3Q1dDMnI0cUZYaEFiZl9haXNlbjU5SDc0Y0luTU1NenBHN3lNMnJSRTNfWFo3Smk1QktLQWRoUERiemd0SnJINDlBaTJSWGZTV2VvS3RTa1RzeEFTNVZmQlNPQ3BzNnZrSHVsS08wNS1CLTlUMXdUNk5hUVRBVWVuRWdoMkNjbC1KT2ZqVXNZbTc0NF9BSDdsLUQtcXhISVJlLWFJVkVianFIUEN5Qnh6bXRpNDQwakRsVm9oT3pGSmkybWZFQUpjeFJOZEtFMGM3QXJORks2WVU?oc=5",
+      "take": "Pink Live at The Sphere: How to get tickets to her newly extended residency, prices, dates and more Yahoo",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.501,
+      "published": "2026-12-02T19:05:48+00:00",
+      "added": "2026-12-05T21:00:25.970548+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmipafbvv95cuxobgjhdwxnedhbzu9awkh2m2npuc1arge4ztjwwgw3bk5rbhbqn3h1q0fnrgxznexwlxfozkcwb0rtuff0tnpka2nvx2pxx2qxenbsovitnuflefkyyulxoergddr6ytdtthhuedluzul1unzpejatmuwtwudwwwswnudrsjfdzu5dcndpx0vbdlpmr0pvnfzuagfuexo2vww1cuvxcq",
@@ -785,62 +841,6 @@
       "score": 0.306,
       "published": "2026-11-30T22:36:24+00:00",
       "added": "2026-12-01T03:20:55.104227+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmidkfvx3lxte9pbwrsswduqvfsbxbiagdor0znttvuyvllamvcmhd5aev6n0gyqjzms0ltwgvja3lzvkq3rgvnc0vzynu2ndgwtgjxd3d4r3c5sfh0x25hzfnism9pbfdju2hic09vzdvfuggtbljsrhvsytbwexc",
-      "headline": "Roger Waters Says The Wall Residency at Sphere Nixed by Irving Azoff Over Israel Views",
-      "source": "Consequence of Sound",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PbWRSSWdUQVFsbXBiaGdoR0ZNTTVUYVllamVCMHd5aEV6N0gyQjZmS0lTWGVja3lZVkQ3RGVNc0VzYnU2NDgwTGJXd3d4R3c5SFh0X25hZFNiSm9PbFdJU2hic09vZDVfUGgtblJsRHVSYTBWeXc?oc=5",
-      "take": "Roger Waters Says The Wall Residency at Sphere Nixed by Irving Azoff Over Israel Views Consequence of Sound",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.391,
-      "published": "2026-11-30T19:16:04+00:00",
-      "added": "2026-12-02T11:26:19.605507+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmisgfbvv95cuxqnmtstxcwtkitamdmyutcsjzey0f1tjlju0e2zmldbfuwtwlss2hhzzmtcfdptgphm2t6vmsxbdztthnjmwlfrkf6svcwr0dlmhdbszblb3jzeuczsxa1yuv4u2hpudf1mke1enlmcnheqlzkcjbkmxgyq0hvnze1vjrvq3i2dwrpb3jgcdjhngp1m1y5ckz5veq5akvdyy1vt1n0qvkzrzdrmfhjqi1zvkrr",
-      "headline": "The Eagles add two 2027 Las Vegas Sphere concerts. Get tickets today",
-      "source": "New York Post",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmtSTXcwTkItamdMYUtCSjZEY0F1TjljU0E2ZmlDbFUwTWlsS2hHZzMtcFdpTGphM2t6VmsxbDZtTHNjMWlFRkF6SVcwR0dLMHdBSzBlb3JZeUczSXA1YUV4U2hPUDF1MkE1enlmcnhEQlZkcjBkMXgyQ0hVNzE1VjRvQ3I2dWRpb3JGcDJHNGp1M1Y5ckZ5VEQ5akVDYy1vT1N0QVkzRzdrMFhJQi1zVkRR?oc=5",
-      "take": "",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.434,
-      "published": "2026-11-30T18:28:00+00:00",
-      "added": "2026-12-01T03:20:55.104227+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmijwjbvv95cuxpmznkqnleuufiy0nnbnn3yjlfdejqugnsq1rxmg45r3r2tjzgnzhou0ppbjzldvfoeldisktibldqmelltfzwvefmnhg0z2q3wmdxngfyyth4sndzztnudknfbzbdrvkzewt3uupvsnu0xzdqbe1neg9nszzfqvrzai1nbhpzodrauzvfvwvkbm1pa2vdsmjycmxsewuwvfdoahluymo1rmdua0txefezcvnrqjjess1pmeh4bdq4ywtddmtblu52sxj0a2o0cvd4etbvclvlb2tad0zzqvh0dfzum05ewxfmnlhamgtxawwydefrlvitrwjmyjbwmnrjmzlwn0lhnghuwkn0ofc4",
-      "headline": "Las Vegas Sphere concerts: All the acts that are playing and how to get tickets | Entertainment",
-      "source": "Central Oregon Daily",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPMzNKQnlEUUFIY0NnbnN3YjlfdEJqUGNSQ1RxMG45R3R2TjZGNzhOU0pPbjZldVFOeldISktIbldQMElLTFZwVEFmNHg0Z2Q3WmdXNGFYYTh4SndzZTNUdkNfbzBDRVkzeWt3UUpvSnU0XzdQbE1NeG9nSzZfQVRzai1NbHpzODRaUzVfVWVKbm1pa2VDSmJYcmxseWUwVFdOaHlUYmo1Rmdua0txeFEzcVNRQjJESS1PMEh4bDQ4YWtDdmtBLU52SXJ0a2o0cVd4eTBVclVLb2tad0ZZQVh0dFZuM05EWXFmNlhaMGtXaWwydEFrLVItRWJmYjBwMnRJMzlwN0lHNGhUWkN0OFc4?oc=5",
-      "take": "Las Vegas Sphere concerts: All the acts that are playing and how to get tickets | Entertainment Central Oregon Daily",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.433,
-      "published": "2026-11-30T17:32:21+00:00",
-      "added": "2026-12-01T03:20:55.104227+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiggfbvv95cuxquezlodvza2gtwnnbs202cwtju044uejqbmhanfdkeg1xuwl4v1npumjjn0pms2hqrfjfm0xrlvpnchjnrhrurkfuzkvosw1ucmlvm0vpczzdcki5z0rldmplsex0qmfkv3dvtwv5tld0y3pjnnltzffam0zpeg10vlz3",
-      "headline": "W1 Curates: where club culture meets immersive art",
-      "source": "DJ Mag",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUEZlODVZa2gtWnNBS202cWtjU044UEJQbmhaNFdKeG1xUWl4V1NPUmJjN0pmS2hqRFJfM0xrLVpncHJnRHRuRkFuZkVOSW1UcmlvM0VPczZDckI5Z0RLdmplSEx0QmFkV3dVTWV5Tld0Y3pJNnlTZFFaM0ZpeG10VlZ3?oc=5",
-      "take": "W1 Curates: where club culture meets immersive art DJ Mag",
-      "cat": "Interactive",
-      "token": "interactive",
-      "tier": "query",
-      "geo": false,
-      "score": 0.366,
-      "published": "2026-11-30T16:45:00+00:00",
-      "added": "2026-12-02T11:26:19.605507+00:00"
     }
   ]
 }
