@@ -1,7 +1,35 @@
 {
-  "generated": "2026-12-05T21:00:25.970548+00:00",
+  "generated": "2026-12-06T20:59:48.638358+00:00",
   "count": 60,
   "signals": [
+    {
+      "key": "https://news.google.com/rss/articles/cbmibkfvx3lxtfbibdjtc1jdeg9pywx5sxdknkxvvjftawntdlj1mthkdk1mnff3s0ruceqtounurdfbm0xirznrsuq1zw9cyi1oq0j3a0cwvwpxbhbyztj1uxzndeqxqxlltxvrexnjr3lmugjrvnrr0gf2qvvfexfmtkc3d0vsmy10rzjnrgz6vlz1qupxslbqvgfqbth0wlppa2m0mmvyogtnde1wlvn3ajnybmg5a3nsbi10adaws1bzslnnngdmm1zfwgp5mmr6v2jinu5xalfbltljzfpkbhoybnzhdgpmqzbqsgu5qq",
+      "headline": "Composer La Monte Young, Cornerstone of Minimal Music and Immersive Art, Dies at 91",
+      "source": "Artnet News",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIbDJtc1JDeG9PYWx5SXdKNkxVVjFtaWNtdlJ1MThKdk1MNFF3S0RUcEQtOUNuRDFBM0xiRzNRSUQ1ZW9CYi1OQ0J3a0cwVWpXbHByZTJ1UXZNdEQxQXlLTXVreXNJR3lMUGJRVnRR0gF2QVVfeXFMTkc3d0VSMy10RzJnRGZ6VlZ1QUpxSlBQVGFqbTh0WlpPa2M0MmVYOGtndE1wLVN3ajNYbmg5a3Nsbi10aDAwS1BZSlNNNGdMM1ZfWGp5MmR6V2JINU5xalFBLTljZFpKbHoybnZHdGpmQzBqSGU5QQ?oc=5",
+      "take": "Composer La Monte Young, Cornerstone of Minimal Music and Immersive Art, Dies at 91 Artnet News",
+      "cat": "Interactive",
+      "token": "interactive",
+      "tier": "query",
+      "geo": false,
+      "score": 0.387,
+      "published": "2026-12-06T20:02:40+00:00",
+      "added": "2026-12-06T20:59:48.638358+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmisgfbvv95cuxqr2toul9azw9zylvflu1gehhtbjuzsevwlwrnmgnkteg5sxvwyuvmwdyzv1u0vgvuaevurjjtcgj2r3e2ne9gejv6v3ktcg5zde5fcnfwwufhz2xoekfedjlxmvfzvxpqxzjtqjhoaljsz19jmkpcudi2delrcjzgdnjvmznpm0o2nevzcdbbuexta21rouvbrwlbtup6otnpbnvmz2f4afvxwks4azfmm2rb",
+      "headline": "New Live Action Projection Mapping Film Captured with URSA Cine 12K LF",
+      "source": "FilmInk",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2toUl9aZW9ZYlVfLU1GeHhTbjUzSEVWLWRnMGNKTEg5SXVWYUVmWDYzV1U0VGVUaEVURjJtcGJ2R3E2NE9GejV6V3ktcG5zdE5FcnFWWUFHZ2xoekFEdjlxMVFZVXpqXzJTQjhOalJsZ19JMkpCUDI2dElrcjZGdnJvMzNpM0o2NEVzcDBBUExta21ROUVBRWlBTUp6OTNpbnVMZ2F4aFVXWks4azFMM2RB?oc=5",
+      "take": "New Live Action Projection Mapping Film Captured with URSA Cine 12K LF FilmInk",
+      "cat": "Interactive",
+      "token": "interactive",
+      "tier": "query",
+      "geo": false,
+      "score": 0.458,
+      "published": "2026-12-05T01:36:07+00:00",
+      "added": "2026-12-06T20:59:48.638358+00:00"
+    },
     {
       "key": "https://news.google.com/rss/articles/cbmivefvx3lxte5jtkfqlupeowvjamo1ckrpaghrywrgtjztlvppzjfkcfa4egh0nkvsnmnkelgybnpgrhnosue4zjy5smjmovlltwqtzehdq2q1qmxpwa",
       "headline": "Immersive Art After Dark: TeamLab Transforms Historic Hamarikyū Gardens",
@@ -115,6 +143,20 @@
       "added": "2026-12-04T21:16:14.361710+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmiiwfbvv95cuxnwhp3bmzhmtlyc0rwoffwnzrtrc1ubulrbznpntnrvud3c0xhwgreehrfqxu2y0z1wgjfy3jbrexsotuyamtcbxhoahdkmnl6sljtaxewavvquzbluuthotl6mwnuduhfc1pmvwx1aenfsdzusvbrsmnuqzlhz09qnu5zugpelwj6afbn",
+      "headline": "Tomorrowland & Insomniac Bring UNITY Back To Sphere In Las Vegas",
+      "source": "Rave Jungle",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWHp3bmZHMTlYc0RWOFFwNzRTRC1ubUlRbzNPNTNRVUd3c0xhWGREeHRfQXU2Y0Z1WGJFY3JBRExsOTUyamtCbXhoaHdKMnl6SlJtaXEwaVVQUzBLUUthOTl6MWNudUhfc1pmVWx1aENfSDZUSVBRSmNuQzlhZ09qNU5ZUGpELWJ6aFBn?oc=5",
+      "take": "Tomorrowland & Insomniac Bring UNITY Back To Sphere In Las Vegas Rave Jungle",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.442,
+      "published": "2026-12-03T23:09:14+00:00",
+      "added": "2026-12-06T20:59:48.638358+00:00"
+    },
+    {
       "key": "https://www.socialmediatoday.com/news/snap-confirms-initial-shipments-of-specs-glasses/876378",
       "headline": "Snap confirms initial shipments of Specs glasses",
       "source": "Social Media Today",
@@ -169,6 +211,20 @@
       "score": 0.441,
       "published": "2026-12-03T19:01:33+00:00",
       "added": "2026-12-04T21:16:14.361710+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmihafbvv95cuxqz2xyeghtrf9xywfhqvjhvhiyu1psvlf4oe9ln3lqbhnhwk9la1jer3c3ruhnq29tbln5wghrwupvtji4y3nay21iwmhccwe3dxlicmxfzjd1nffsrtdpzzjqmw93ewv6cmt5x1dntfnfqk5wuetmwunvatzlyu5wlwzpyje",
+      "headline": "Experiential Creatives of the Year: Meet the 2026 Honorees",
+      "source": "Event Marketer",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ2xyeGhTRF9XYWFHQVJHVHIyU1psVlF4OE9LN3lqbHNHWk9la1JER3c3RUhnQ29TblN5WGhrWUpVTjI4Y3NaY21iWmhCcWE3dXlIcmxFZjd1NFFSRTdpZzJQMW93eWV6cmt5X1dnTFNFQk5WUEtMWUNVaTZlYU5WLWZpYjE?oc=5",
+      "take": "Experiential Creatives of the Year: Meet the 2026 Honorees Event Marketer",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.411,
+      "published": "2026-12-03T19:01:33+00:00",
+      "added": "2026-12-06T20:59:48.638358+00:00"
     },
     {
       "key": "https://www.eventmarketer.com/article/2026-experiential-creatives-of-the-year-dave-wasserman",
@@ -435,6 +491,20 @@
       "score": 0.428,
       "published": "2026-12-02T19:01:44+00:00",
       "added": "2026-12-03T15:23:34.688840+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmijwjbvv95cuxpmznkqnleuufiy0nnbnn3yjlfdejqugnsq1rxmg45r3r2tjzgnzhou0ppbjzldvfoeldisktibldqmelltfzwvefmnhg0z2q3wmdxngfyyth4sndzztnudknfbzbdrvkzewt3uupvsnu0xzdqbe1neg9nszzfqvrzai1nbhpzodrauzvfvwvkbm1pa2vdsmjycmxsewuwvfdoahluymo1rmdua0txefezcvnrqjjess1pmeh4bdq4ywtddmtblu52sxj0a2o0cvd4etbvclvlb2tad0zzqvh0dfzum05ewxfmnlhamgtxawwydefrlvitrwjmyjbwmnrjmzlwn0lhnghuwkn0ofc4",
+      "headline": "Las Vegas Sphere concerts: All the acts that are playing and how to get tickets | Entertainment",
+      "source": "Central Oregon Daily",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPMzNKQnlEUUFIY0NnbnN3YjlfdEJqUGNSQ1RxMG45R3R2TjZGNzhOU0pPbjZldVFOeldISktIbldQMElLTFZwVEFmNHg0Z2Q3WmdXNGFYYTh4SndzZTNUdkNfbzBDRVkzeWt3UUpvSnU0XzdQbE1NeG9nSzZfQVRzai1NbHpzODRaUzVfVWVKbm1pa2VDSmJYcmxseWUwVFdOaHlUYmo1Rmdua0txeFEzcVNRQjJESS1PMEh4bDQ4YWtDdmtBLU52SXJ0a2o0cVd4eTBVclVLb2tad0ZZQVh0dFZuM05EWXFmNlhaMGtXaWwydEFrLVItRWJmYjBwMnRJMzlwN0lHNGhUWkN0OFc4?oc=5",
+      "take": "Las Vegas Sphere concerts: All the acts that are playing and how to get tickets | Entertainment Central Oregon Daily",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.389,
+      "published": "2026-12-02T18:39:40+00:00",
+      "added": "2026-12-06T20:59:48.638358+00:00"
     },
     {
       "key": "https://www.theartnewspaper.com/2026/12/02/the-loom-always-wins-sarah-zapatas-immersive-textile-environments-convene-disparate-cultural-traditions-and-identities",
@@ -759,88 +829,18 @@
       "added": "2026-12-02T11:26:19.605507+00:00"
     },
     {
-      "key": "https://news.google.com/rss/articles/cbmi2gfbvv95cuxodw1uovfmb0vpowi0cnp4dej3vfbkzzg1q04zwuzkrkxkclzqb0ixbkhjovc4zhbuzkxtdlpdzejou1hpbw5fmlhtsefvtwd6v1mtekxvajrqcnizb1y5ekxky2huqukyrzhrute0ehz1vvhmclnxs3awm1vmwi13zzfedjjvs1rycjvtsjfnmk81ytq2cjjxoujpdng5agjku0ptegm5qngysejwtdnjttnmdky1zefovwhxzvvwuhljr0hosnven0rxeg9rmkvxbkzmvuvsznpjzw",
-      "headline": "JK Tyre Enters Lifestyle Merchandising With Limited-edition Sneaker Collaboration With Ludic",
-      "source": "Everything Experiential",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdW1uOVFMb0VpOWI0cnp4dEJ3VFBkZzg1Q04zWUZKRkxkclZqb0IxbkhJOVc4ZHBuZkxTdlpDZEJOU1hPbW5fMlhTSEFVTWd6V1MtekxVajRQcnIzb1Y5ekxkY2huQUkyRzhrUTE0eHZ1VVhmclNXS3AwM1VmWi13ZzFEdjJvS1RycjVTSjFnMk81YTQ2cjJxOUJpdng5aGJKU0pTeGM5QngySEJWTDNjTTNMdkY1ZEFOVWhXZVVwUHlJR0hOSnVEN0RXeG9rMkVxbkZMVUVSZnpJZw?oc=5",
-      "take": "JK Tyre Enters Lifestyle Merchandising With Limited-edition Sneaker Collaboration With Ludic Everything Experiential",
+      "key": "https://news.google.com/rss/articles/cbmijafbvv95cuxov0zxq0rjuuxock5kzujud1jdsvhom1o3elpsn05yekztt3oxmlnla3rorzlms0dbem5rruf3ejrlmxkzn0zjslnlahdldxhkb1viltfkcezhbfbgru9wqwnzuvbhawj3wflcewzuek9xnkjrywzuddjpwtmxs2vpoullakdwmnrangk4vq",
+      "headline": "Dolly Parton immersive experience coming to London's West End",
+      "source": "AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV0ZXQ0RjUUxOck5KZUJUd1JDSVhOM1o3elpSN05YekZtT3oxMlNLa3RORzlmS0dBem5rRUF3ejRlMXkzN0ZjSlNLaHdLdXhKb1ViLTFKcEZhbFBGRU9wQWNZUVBhaWJ3WFlCeWZUek9XNkJrYWZUdDJPWTMxS2VPOUllakdWMnRaNGk4VQ?oc=5",
+      "take": "Dolly Parton immersive experience coming to London's West End AOL.com",
       "cat": "Experiential",
       "token": "experiential",
       "tier": "query",
       "geo": false,
-      "score": 0.375,
-      "published": "2026-12-01T09:45:27+00:00",
-      "added": "2026-12-02T11:26:19.605507+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmimgfbvv95cuxowhlfuzjiemjtemr0swz5b3fqzjruskdqauexuej4vmllym5lajlxq2hdv1viwknzuxrkn2zobvv3qxp5ng5lamjfz3d4euxzr29amwyzm2dsutjrwejedmphvku2mentuurwrffynlh5ymjkrhjlcvvuy1pyy081ajexzuf3ogrbuuduqtfdadnlwjzuwjkxlxvr",
-      "headline": "UNITY Returns to Las Vegas Sphere in 2027 With ZHU, Alok, and Maddix",
-      "source": "CULTR",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWHlFUzJiemJTemR0SWZ5b3FQZjRUSkdQaUExUEJ4VmlLYm5LajlXQ2hDV1VIWkNZUXRKN2ZobVV3QXp5NG5LamJFZ3d4eUxZR29aMWYzM2dSUTJrWEJEdmpHVkU2MENtUURwRFFYNlh5YmJKRHJLcVVuY1pyY081ajExZUF3OGRBUUdUQTFDaDNlWjZuWjkxLXVR?oc=5",
-      "take": "UNITY Returns to Las Vegas Sphere in 2027 With ZHU, Alok, and Maddix CULTR",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.489,
-      "published": "2026-12-01T05:47:02+00:00",
-      "added": "2026-12-02T11:26:19.605507+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmi7wfbvv95cuxpnfz0lvzszexomwfiexjzowthvur3u2t0uhburfb3skduytnpzdlyzkzorgflq3vpb01cskhlelv5u2hlcghvs1dwwug4wxgyyluxv05xtzktegeyow1kqmtna2v2txlrq0fpoexnwjc5zmxzvehjm3lna2jaadnhzfaxsxjxt090se81uxzfa1yzqxd2vtbhamw5ohhat0jkbdg4mefloustdtrymjj5utnvmw1qyxj4mlloofbewnbkyvduemllsznrzhhfwukwd1r3bgngcevrvmpfum9swdhxc1dzvkfqmzjmr0zzbw",
-      "headline": "Camera Equipment for Television and Motion Pictures Market Forecast to 2035, Driven by Virtual Production and 8K Broadcast Demand",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNFZ0LVZsZExOMWFIeXJZOWthVUR3U2t0UHBuRFB3SkdUYTNPZDlYZkZORGFLQ3VPb01CSkhLelV5U2hlcGhvS1dwWUg4WXgyYlUxV05XTzkteGEyOW1kQmtna2V2TXlRQ0FpOExnWjc5ZmxzVEhJM3lNa2JaaDNHZFAxSXJXT090SE81UXZFa1YzQXd2VTBHamw5OHhaT0JkbDg4MEFlOUstdTRyMjJ5UTNvMW1QYXJ4MlloOFBEWnBkYVduemlLSzNrZHhFWUkwd1R3bGNGcEVRVmpFUm9SWDhXc1dZVkFQMzJmR0Zzbw?oc=5",
-      "take": "Camera Equipment for Television and Motion Pictures Market Forecast to 2035, Driven by Virtual Production and 8K Broadcast Demand IndexBox",
-      "cat": "CGI & VFX",
-      "token": "cgi",
-      "tier": "query",
-      "geo": false,
-      "score": 0.399,
-      "published": "2026-12-01T04:51:06+00:00",
-      "added": "2026-12-02T11:26:19.605507+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmi5gfbvv95cuxozfmzwvhlrk43mlpcq2u0zjhsouhndufwofryawhlzge0q0fwumoyuzetbu5fnddhduu3a0jiwk9fdjbsemktndfgejjtaurlzjhqehk3wfvtddfflw04clfxvuroclfkahlic2linvpzahiwegnbvmdsqi0wtu93blgxvhzyszzomdhsemdvrktxn3huttrirtfpblvcmhj3amdon0l4rmixoexwrg5vodb2eerjyuzub0x2mlbuutjstukzlvz6tevlyjlxuut6lxznc3m0d3qybhixsefvsc02q2dmdw",
-      "headline": "Eagles Extend Las Vegas Sphere Residency to 76 Shows, Surpass One Million Tickets Sold With New March 2027 Dates",
-      "source": "Rockum",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZFMzWVhlRk43MlpCQ2U0ZjhSOUhNdUFwOFRYaWhlZGE0Q0FwUmoyUzEtbU5FNDdhdUU3a0JIWk9FdjBsemktNDFGejJtaURlZjhQeHk3WFVtdDFFLW04clFXVUROclFkaHlIc2liNVpZaHIweGNBVmdSQi0wTU93blgxVHZYSzZoMDhsemdvRktXN3hUTTRiRTFPblVCMHJ3amdoN0l4RmIxOExWRG5VODB2eERJYUZUb0x2MlBuUTJSTUkzLVZ6TEVlYjlXUUt6LXZnc3M0d3QybHIxSEFVSC02Q2dMdw?oc=5",
-      "take": "Eagles Extend Las Vegas Sphere Residency to 76 Shows, Surpass One Million Tickets Sold With New March 2027 Dates Rockum",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.438,
-      "published": "2026-12-01T02:56:50+00:00",
-      "added": "2026-12-01T03:20:55.104227+00:00"
-    },
-    {
-      "key": "https://www.eventmarketer.com/article/brief-google-vibe-cafe-helsinki-airport-emotional-baggage-drops",
-      "headline": "The Brief: Vibe Cafés and Emotional Baggage Drops",
-      "source": "Event Marketer",
-      "link": "https://www.eventmarketer.com/article/brief-google-vibe-cafe-helsinki-airport-emotional-baggage-drops/",
-      "take": "This week’s hot takes on hot topics in experiential marketing cover Vibe Cafés, CapCut World London and Emotional Baggage Drops.",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "core",
-      "geo": false,
-      "score": 0.481,
-      "published": "2026-11-30T22:36:24+00:00",
-      "added": "2026-12-01T03:20:55.104227+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmipafbvv95cuxqvs1lve9edw9ewla4sufhlxloaknxeudrug96d044cmvzne1myy12tjn4wlvyzkhysuntujbdqwfusjg4rgxdtg91ym1usdlwmwzxq3naztdjdm81ahqxzudrmkfjvevvsuh2vnlms1foywvoa1dcm3fvsfntrhh6dufxy1a3tgtfy1ztowfbn3farmlxb19myklhyw9ktjfnnk9veg",
-      "headline": "The Brief: Vibe Cafés and Emotional Baggage Drops",
-      "source": "Event Marketer",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVS1lVE9EdW9EWlA4SUFHLXloakNxeUdrUG96d044cmVZNE1MYy12TjN4WlVyZkhYSUNTUjBDQWFuSjg4RGxDTG91Ym1USDlWMWZXQ3NaZTdjdm81aHQxZUdrMkFJVEVvSUh2VnlmS1FOYWVOa1dCM3FvSFNTRHh6dUFxY1A3TGtFY1ZTOWFBN3FaRmlXb19MYklhYW9KTjFnNk9veg?oc=5",
-      "take": "The Brief: Vibe Cafés and Emotional Baggage Drops Event Marketer",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.306,
-      "published": "2026-11-30T22:36:24+00:00",
-      "added": "2026-12-01T03:20:55.104227+00:00"
+      "score": 0.352,
+      "published": "2026-12-01T09:45:39+00:00",
+      "added": "2026-12-06T20:59:48.638358+00:00"
     }
   ]
 }
