@@ -974,7 +974,7 @@
       "body": [
         {
           "type": "para",
-          "text": "Four beauty activations map the year's direction. K18 staged a Hair Flip Challenge inside NYC's Grand Central Terminal, driving 1.9 million impressions, sampling 5,000 masks and donating $100,000. rhode built a 'Snow Club' winter ecosystem anchored by a retail Snow Station in Big Sky, Montana. MCoBeauty ran an immersive escape-room activation across 30 Escapology locations, expecting 37,000 participants. And Kayali opened a two-day café experience inside an Airstream trailer in SoHo."
+          "text": "Four beauty activations map the year's direction. K18 staged a Hair Flip Challenge inside NYC's Grand Central Terminal, driving 1.9 million impressions, sampling 5,000 masks and donating $100,000. rhode built a 'Snow Club' winter ecosystem anchored by a retail Snow Station in Big Sky, Montana. MCoBeauty ran an immersive escape-room activation across 30 Escapology locations, expecting 37,000 participants. And Kayali opened a two-day caf\u00e9 experience inside an Airstream trailer in SoHo."
         },
         {
           "type": "subhead",
@@ -1002,7 +1002,7 @@
         },
         {
           "type": "para",
-          "text": "The Airstream sits at the other end of the scale and teaches the inverse. Kayali's two-day café works precisely because the container is unusual enough to be the draw and the window is short enough to create urgency. A distinctive vessel and a two-day clock do the work a large footprint would otherwise have to, which means the format scales down as cleanly as it scales out."
+          "text": "The Airstream sits at the other end of the scale and teaches the inverse. Kayali's two-day caf\u00e9 works precisely because the container is unusual enough to be the draw and the window is short enough to create urgency. A distinctive vessel and a two-day clock do the work a large footprint would otherwise have to, which means the format scales down as cleanly as it scales out."
         },
         {
           "type": "para",
@@ -5767,6 +5767,159 @@
         {
           "type": "para",
           "text": "SensaLab designs and operates this kind of real-time show content on a white-label basis, which means the format, the motifs, and the mapping can arrive under your name and be extended run after run. When a venue or a brand wants a show that comes back rather than a night that ends, the system behind it can be built to last."
+        }
+      ]
+    },
+    {
+      "slug": "futuroscope-serre-des-mondes-one-media-server-signal",
+      "cat": "Interactive",
+      "tokens": "interactive",
+      "edition": 21,
+      "source_name": "Blooloop",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yNHpLXy1ZRTl5c1ZUV3d1WFk5a1V3dXU4Tk91dVZfOGxRaTlsNlNNdEZNYnRjZWVGdWgwZ3Q3SHV2SlpVSnFuVDdQZkZocUVOSnlBTE5SUHlPSzFz?oc=5",
+      "date": "2026-12-06",
+      "image_url": "",
+      "headline": "Futuroscope's new greenhouse runs projection, sensing and show control from one server",
+      "dek": "Read past the immersive garden. Futuroscope's new walkthrough puts projection mapping, LiDAR sensing and show control on a single media server.",
+      "focus_keyword": "Futuroscope La Serre des Mondes projection mapping",
+      "read_minutes": 3,
+      "meta_description": "Futuroscope's La Serre des Mondes runs projection mapping, LiDAR interactivity and show control from a single Modulo Kinetic media server. The signal for producers is the consolidated real-time stack.",
+      "why": "Futuroscope's La Serre des Mondes (opened Feb 2026, built in-house by FMD with Modulo Pi) runs projection mapping, LiDAR interactivity and show control from one Modulo Kinetic server at close to 1,000 visitors per hour. The signal is the consolidated real-time stack.",
+      "takeaway": "Spec show-control architecture before the creative: a single real-time engine holding geometry, media and sensor inputs makes interactivity affordable at throughput and keeps it from drifting out of calibration over a long run.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Futuroscope opened La Serre des Mondes in February 2026, replacing the former Sebastien Loeb Racing Xperience ride with a walkthrough built by the park's in-house technical team, FMD. Modulo Pi supplied the projection mapping, the interactivity layer and the show control, all driven by a single Modulo Kinetic media server running version 7 of the platform, deployed months before its official release. A projection system paired with LiDAR sensors lets the greenhouse respond to visitors: holographic specimens react to people, plants react to smell and voice, and a central tree sculpture is ringed by 18 tentacle-like roots, each tied to one of 18 drums guests can play. Blooloop reports the attraction moves close to 1,000 visitors per hour."
+        },
+        {
+          "type": "subhead",
+          "text": "The real signal is the stack, not the spectacle"
+        },
+        {
+          "type": "para",
+          "text": "It is easy to file this as another immersive garden. The more useful read is architectural: projection, real-time sensing and show control collapsed onto one media server. FMD reports this was the first time in more than twenty years it stepped away from a dedicated show-control platform, consolidating the whole room onto Modulo Kinetic. When one engine holds the pixels, the sensor data and the cue list, the line between a linear show and an interactive one stops being a hardware decision and becomes a content one."
+        },
+        {
+          "type": "para",
+          "text": "That consolidation is what makes the interactivity affordable at theme-park throughput. LiDAR gives the room a live read of where people are and what they are doing; the same server that maps content onto the set geometry consumes that data and reacts, so a visitor drumming on one of the 18 stations or leaning toward a specimen changes what is projected without a separate interactive subsystem to sync and maintain. The mapping stays seamless across the venue's corners because it is all one timeline rather than a chain of boxes trying to agree with each other."
+        },
+        {
+          "type": "subhead",
+          "text": "What a producer can do now"
+        },
+        {
+          "type": "para",
+          "text": "If you are scoping an activation that needs to be both reactive and repeatable, ask your technical partner where sensing and projection actually live. A single real-time engine holding geometry, media and inputs is cheaper to operate and faster to re-cue than a chain of synced boxes, and it is the difference between an interactive moment that survives a three-month run and one that drifts out of calibration by week two. Spec the show-control architecture before the creative, not after. Our [projection and show kit](/kits/shows) starts from exactly that question."
+        },
+        {
+          "type": "para",
+          "text": "For brand work the lesson transfers cleanly. Audiences now expect an environment that notices them, but most activation budgets cannot carry a bespoke interactive rig on top of a projection build. Treating real-time sensing as a layer inside the same engine that already drives the visuals is how interactivity stops being a premium add-on and becomes the default behaviour of the room. That is the move worth copying from a theme park into a two-week retail takeover, where the operating cost of the stack matters as much as the look."
+        },
+        {
+          "type": "para",
+          "text": "SensaLab builds real-time projection and interactive environments on this kind of consolidated stack, and we do it under our partners' names. If a greenhouse that watches its visitors is the reference your client keeps sending, we can help you scope and deliver the version that fits an agency timeline."
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-disneysea-indiana-jones-projection-refresh-signal",
+      "cat": "Experiential",
+      "tokens": "experiential",
+      "edition": 21,
+      "source_name": "Disney Fanatic",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFYzMzRLSUdEZW5jM2tLVlR3aGtFLWU2RGZzSlR5WGtoVDZiWVcwZWVDUkRuNjN6UGtMZ0J6TW1kZkZuSmNJZWVZNWZobGpnNDJwcjdVaXFUUDlKeHhkYlVlVXdNUWRXaVBuNlk1dWcwMDc1RnlRU3FtcWlQaVZCY0lyTXNLc0RoZGh3MTVuUWJyMVliLVN5VFpiWkREbkhlUEVtSTV0U3hqQQ?oc=5",
+      "date": "2026-12-06",
+      "image_url": "",
+      "headline": "Tokyo DisneySea refreshes Indiana Jones with projection mapping, and the retrofit is the signal",
+      "dek": "Read past 'the ride is back'. Tokyo DisneySea refreshed a legacy attraction by layering projection onto existing sets instead of rebuilding them.",
+      "focus_keyword": "Tokyo DisneySea Indiana Jones projection mapping",
+      "read_minutes": 3,
+      "meta_description": "Tokyo DisneySea reopened Indiana Jones Adventure: Temple of the Crystal Skull on 30 November 2026 with new projection-mapping effects and a new soundtrack. The signal is projection used as a longevity tool.",
+      "why": "Tokyo DisneySea reopened its Indiana Jones Adventure: Temple of the Crystal Skull on 30 November 2026, after roughly fifteen months closed, with new projection mapping across show scenes and a new soundtrack. The signal is projection used to refresh an aging set without a ground-up rebuild.",
+      "takeaway": "For permanent or long-running spaces, treat projection as a re-authorable content layer over a durable physical shell: less capital in set work, more in a refresh pipeline you can version on a schedule.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Indiana Jones Adventure: Temple of the Crystal Skull reopened at Tokyo DisneySea on 30 November 2026, after roughly fifteen months closed. The refurbishment added new projection-mapping effects across many of the ride's show scenes, including the opening approach to the Crystal Skull itself and the chamber with the giant snake, along with a new soundtrack. The attraction is a Tokyo-specific version of the ride, with no connection to the 2008 film of a similar name."
+        },
+        {
+          "type": "subhead",
+          "text": "The signal is the retrofit, not the reopening"
+        },
+        {
+          "type": "para",
+          "text": "Read past the 'ride is back' headline. What changed is the method: rather than tearing out and rebuilding physical sets, the refresh layered projection onto scenes that have been standing since the ride opened. Fifteen months is a long closure, but it is far shorter and far cheaper than the ground-up rework an attraction of this vintage would otherwise need to feel current. The real signal is projection used as a longevity tool, not a spectacle one, applied to extend the life of sets that were never built with it in mind."
+        },
+        {
+          "type": "para",
+          "text": "This is a different job for projection than a festival headline act. Here the content has to register against existing geometry, in the dark, at ride speed, scene after scene, for years, and it has to be swappable so the next refresh does not mean another fifteen months down. Mapping onto a fixed set that was never designed for it is the hard part, and it is the part that decides whether the effect reads as a genuine upgrade or a patch stretched over a tired room. Done well, the projection reads as if the set was always meant to move, which is a higher bar than a clean canvas built for mapping from the start, and it is the bar that keeps guests from clocking the seams between physical and projected."
+        },
+        {
+          "type": "subhead",
+          "text": "What a producer can do now"
+        },
+        {
+          "type": "para",
+          "text": "If you own a permanent or semi-permanent environment, a flagship store, a brand home, a touring set that keeps coming back, treat projection as the layer you re-author instead of the build you replace. The physical shell stays; the content gets a version number. That reframing changes how you budget a long-running space: less capital in set work, more in a content pipeline you can update on a schedule. Our [retail and brand-space kit](/kits/retail) is built around exactly that separation of shell and content."
+        },
+        {
+          "type": "para",
+          "text": "For brand-experience work the parallel is direct. A flagship or an activation that lives for a year dates fast, and clients rarely have the appetite to rebuild it. Projection mapped onto a durable set lets the same room tell a new story each quarter without a new construction cycle, which is how a fixed footprint earns its keep over time rather than peaking on opening week and fading from there."
+        },
+        {
+          "type": "para",
+          "text": "SensaLab designs projection content for permanent and long-running environments and delivers it under our partners' names. If a client wants a space that can be re-authored instead of rebuilt, we can help you plan the shell-and-content split and the refresh cadence that keeps it current."
+        }
+      ]
+    },
+    {
+      "slug": "art-basel-zero-10-generation-digital-art-signal",
+      "cat": "AI",
+      "tokens": "ai",
+      "edition": 21,
+      "source_name": "The Art Newspaper",
+      "source_url": "https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future",
+      "date": "2026-12-06",
+      "image_url": "",
+      "headline": "Art Basel's Zero 10 grows to 21 galleries, and the signal is institutional cover",
+      "dek": "Read past the digital-art revival. Art Basel put code-based and immersive work on its main calendar, curated to a museum standard.",
+      "focus_keyword": "Art Basel Zero 10 digital art",
+      "read_minutes": 3,
+      "meta_description": "Art Basel's Zero 10 sector returned to Miami Beach (4-6 December 2026) with 19 projects from 21 galleries, titled Generation. The signal for producers is institutional cover for digital and immersive work.",
+      "why": "Art Basel's Zero 10 digital-art sector returned to Miami Beach (4-6 Dec 2026) as 'Generation', its largest edition: 19 projects from 21 galleries, curated by Karen Archey with Eli Scheinman, putting code-based and immersive work on the main fair calendar. The signal is institutional cover for the medium.",
+      "takeaway": "Use Zero 10 as a reference standard: when a client asks for 'immersive', borrow the rigour of art-fair-grade code-based and generative work to steer the brief away from the generic LED-and-haze default.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Art Basel's digital-art sector, Zero 10, returned to Miami Beach for its second edition from 4 to 6 December 2026, a year after it launched at the fair. Titled 'Generation', it is the initiative's largest presentation to date: 19 projects shown by 21 galleries, curated by Karen Archey, head of the curatorial department at the Kunstsammlung Nordrhein-Westfalen in Dusseldorf, with the independent curator and digital-art strategist Eli Scheinman. Its remit spans code-based work, algorithmic systems, immersive installation, robotics, light and sound, with projects presented by galleries including Fellowship, Hauser and Wirth, Art Blocks, Marian Goodman and HEK, and artists including Agnieszka Kurant and William Mapan."
+        },
+        {
+          "type": "subhead",
+          "text": "The signal is institutional cover, not novelty"
+        },
+        {
+          "type": "para",
+          "text": "The easy story is that digital art is having a moment again. The more durable signal is where it is happening: inside Art Basel, curated by a museum curatorial head, on the main fair calendar. An Art Basel and UBS survey found that 9% of surveyed high-net-worth collectors' holdings were digital works and that 54% owned at least one digital artwork. When the most conservative tier of the art market starts treating screen-based and code-based work as collectible rather than promotional, that is institutional cover for a medium that spent a decade being dismissed as a gimmick."
+        },
+        {
+          "type": "para",
+          "text": "For anyone building experiences, the relevant part is the vocabulary being legitimised. 'Immersive installation', 'algorithmic systems' and 'light and sound' are now gallery-grade categories, not just activation tactics. The same techniques a brand uses to hold a crowd for ninety seconds are being acquired and exhibited as works in their own right, which quietly raises the bar for what counts as a considered digital environment versus a disposable one."
+        },
+        {
+          "type": "subhead",
+          "text": "What a producer can do now"
+        },
+        {
+          "type": "para",
+          "text": "Use this as a reference library, not just a trend note. When a client asks for something 'immersive', the Zero 10 roster is a curated set of what the medium looks like when it is held to an art-fair standard, useful for steering a brief away from the generic LED-wall-and-haze default. Borrow the rigour, not the price tags: a code-based or generative system can give an activation a reason to look different every time someone walks through it. Our [brand activation kit](/kits/activations) is built for that kind of considered digital environment."
+        },
+        {
+          "type": "para",
+          "text": "The reason it belongs in an experiential toolkit is credibility. Clients increasingly know the difference between digital set dressing and a work with an idea behind it, partly because fairs like this are teaching them. Being able to speak in the same terms, generative, algorithmic, responsive, and deliver to that level is what separates an activation that photographs well from one that earns a second look and a longer dwell time."
+        },
+        {
+          "type": "para",
+          "text": "SensaLab builds generative and real-time digital environments for brand experiences, delivered quietly under our partners' names. If a client is pointing at an art-fair installation and asking for that level, we can help you translate it into something that works on an activation budget and timeline."
         }
       ]
     }

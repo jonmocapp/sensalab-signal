@@ -750,6 +750,24 @@ Summary: Read past the lineup.
 Why it matters: Insomniac and Tomorrowland are re-staging UNITY at the Sphere (Feb 12-13, 2027) with reworked visuals around recurring motifs and the Symphony of Unity - a repeatable format with its own asset library, not a single spectacle.
 Takeaway: Design residency and large-format shows for return on day one: separate the recurring identity motifs from the variable per-headliner layer, and build the content library to a known canvas.
 
+### Futuroscope's new greenhouse runs projection, sensing and show control from one server
+https://signal.sensalab.io/article-futuroscope-serre-des-mondes-one-media-server-signal.html
+Summary: Read past the immersive garden.
+Why it matters: Futuroscope's La Serre des Mondes (opened Feb 2026, built in-house by FMD with Modulo Pi) runs projection mapping, LiDAR interactivity and show control from one Modulo Kinetic server at close to 1,000 visitors per hour. The signal is the consolidated real-time stack.
+Takeaway: Spec show-control architecture before the creative: a single real-time engine holding geometry, media and sensor inputs makes interactivity affordable at throughput and keeps it from drifting out of calibration over a long run.
+
+### Tokyo DisneySea refreshes Indiana Jones with projection mapping, and the retrofit is the signal
+https://signal.sensalab.io/article-tokyo-disneysea-indiana-jones-projection-refresh-signal.html
+Summary: Read past 'the ride is back'.
+Why it matters: Tokyo DisneySea reopened its Indiana Jones Adventure: Temple of the Crystal Skull on 30 November 2026, after roughly fifteen months closed, with new projection mapping across show scenes and a new soundtrack. The signal is projection used to refresh an aging set without a ground-up rebuild.
+Takeaway: For permanent or long-running spaces, treat projection as a re-authorable content layer over a durable physical shell: less capital in set work, more in a refresh pipeline you can version on a schedule.
+
+### Art Basel's Zero 10 grows to 21 galleries, and the signal is institutional cover
+https://signal.sensalab.io/article-art-basel-zero-10-generation-digital-art-signal.html
+Summary: Read past the digital-art revival.
+Why it matters: Art Basel's Zero 10 digital-art sector returned to Miami Beach (4-6 Dec 2026) as 'Generation', its largest edition: 19 projects from 21 galleries, curated by Karen Archey with Eli Scheinman, putting code-based and immersive work on the main fair calendar. The signal is institutional cover for the medium.
+Takeaway: Use Zero 10 as a reference standard: when a client asks for 'immersive', borrow the rigour of art-fair-grade code-based and generative work to steer the brief away from the generic LED-and-haze default.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
