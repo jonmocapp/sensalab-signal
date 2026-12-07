@@ -5922,6 +5922,171 @@
           "text": "SensaLab builds generative and real-time digital environments for brand experiences, delivered quietly under our partners' names. If a client is pointing at an art-fair installation and asking for that level, we can help you translate it into something that works on an activation budget and timeline."
         }
       ]
+    },
+    {
+      "slug": "teamlab-hamarikyu-gardens-responsive-night",
+      "cat": "Interactive",
+      "tokens": "interactive",
+      "edition": 21,
+      "source_name": "Nippon.com",
+      "source_url": "https://www.nippon.com/en/articles/-/58295",
+      "date": "2026-12-04",
+      "image_url": null,
+      "headline": "teamLab turns a 400-year-old Tokyo garden into a nightly responsive artwork",
+      "dek": "The news is not another teamLab show. It is that a historic garden becomes the display surface itself, and the work keeps changing with the wind, the rain and the people walking through it.",
+      "focus_keyword": "teamlab hama-rikyu gardens",
+      "read_minutes": 3,
+      "meta_description": "teamLab: Hama-rikyu Gardens runs nightly from Nov 25 to Dec 24, 2026 in Tokyo. The signal is that the site becomes the display, responsive to weather and crowds.",
+      "why": "It signals a shift away from built black-box rooms toward live sites as the canvas, where the environment and the audience, not a fixed render, drive the piece.",
+      "takeaway": "Treat the location as an active surface, not a backdrop. Budget for work that responds to weather and foot traffic instead of playing a fixed loop.",
+      "body": [
+        {
+          "type": "para",
+          "text": "teamLab: Hama-rikyu Gardens is an outdoor nighttime exhibition running November 25 to December 24, 2026, in Tokyo's Hama-rikyu Gardens, a roughly 400-year-old Edo-era garden. It is staged as a special project of ARTE TOKYO and organized by the Tokyo Metropolitan Government. The show opens nightly from 6pm to 9:15pm, with last entry at 8:30pm, and tickets are sold online only from 2,500 yen. Time Out describes around a dozen works set along the garden paths, among them Pillars of Constant Flux, Concrete and Abstract, and Autonomous Resonating Life, with pillars of light and luminous calligraphy emerging from the darkness. Reporting notes the pieces shift with the wind, the rain and the visitors moving past them."
+        },
+        {
+          "type": "para",
+          "text": "The real signal is not that teamLab mounted another installation. It is that the garden itself is the display, and the work is produced by the environment and the crowd rather than frozen on a timeline. Weather and foot traffic are inputs, not interference. That reframes a known format: instead of building a sealed room and controlling every variable, the team treats an existing, unpredictable place as the medium and lets it carry the piece."
+        },
+        {
+          "type": "subhead",
+          "text": "What a producer can do now"
+        },
+        {
+          "type": "para",
+          "text": "If you are scoping a site-specific activation, this is a working reference for how to use a place you do not fully control. The lesson is to plan for variability up front: lighting and content that read well when a breeze moves them, paths that keep a crowd flowing past the work rather than bottlenecking at a single hero moment, and an online-only ticketing flow that paces entries across a long evening window. You do not need a 400-year-old garden. You need the discipline of designing for the specific site, its weather and its crowd, from the first sketch."
+        },
+        {
+          "type": "subhead",
+          "text": "Why a responsive site matters"
+        },
+        {
+          "type": "para",
+          "text": "A fixed loop played on a screen asks the audience to watch. A piece that answers to wind, rain and movement asks them to be part of the cause. That difference is what makes a visitor feel the place is alive rather than decorated. It is also harder to copy, because the output is tied to a particular location on a particular night. For a brand, that uniqueness is the point of going site-specific instead of renting a stage, and it is why a well-built [modular activation kit](/kits/activations) is designed to adapt to the room it lands in rather than force every venue to look the same."
+        },
+        {
+          "type": "subhead",
+          "text": "Why this belongs in an experiential toolkit"
+        },
+        {
+          "type": "para",
+          "text": "Immersive art in a landmark garden and a brand activation in a plaza share the same core engineering: real-time content that reacts to sensors, weather and people, running reliably for hours in a space that was never built to be a screen. The teamLab show is a clean public example of that stack working at scale across a full season. For producers, it is proof that responsive, site-driven work is a dependable format, not a one-night experiment, when the pipeline behind it is solid."
+        },
+        {
+          "type": "para",
+          "text": "That layer is what we assemble. SensaLab is the white-label real-time 3D and immersive layer that agencies and brands use to design and run experiences under their own name, including the kind of responsive, site-specific work where the venue and the audience become part of the piece."
+        }
+      ]
+    },
+    {
+      "slug": "snap-specs-ar-glasses-first-buyers",
+      "cat": "Spatial & AR",
+      "tokens": "spatial",
+      "edition": 21,
+      "source_name": "Social Media Today",
+      "source_url": "https://www.socialmediatoday.com/news/snap-confirms-initial-shipments-of-specs-glasses/876378/",
+      "date": "2026-12-03",
+      "image_url": null,
+      "headline": "Snap's Specs reach their first buyers, and consumer AR finally carries a price",
+      "dek": "The news is not that Snap shipped glasses. It is that standalone consumer AR now has a shelf price and a delivery date, which turns it from a keynote demo into a line item with a known cost.",
+      "focus_keyword": "snap specs ar glasses",
+      "read_minutes": 3,
+      "meta_description": "Snap began shipping its Specs AR glasses to preorder buyers on Dec 3, 2026 at $2,195. The signal is that consumer AR now has a price and a ship date.",
+      "why": "It signals that wearable AR is moving from a stage demo to a priced, shipping product, which resets what an AR activation can assume about the hardware the audience already owns.",
+      "takeaway": "Stop pitching AR that depends on everyone owning glasses. Design for phones as the baseline and treat headworn AR as a premium tier for a small, self-selected audience.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Snap began shipping its Specs augmented-reality glasses to preorder customers on December 3, 2026, starting with the 52mm model and with the 47mm size to follow once available, subject to supply. New online orders are listed as shipping in early 2027. The glasses are priced at $2,195 in the United States, with UK and France pricing set at 1,995 pounds and 2,295 euros. Preorder buyers put down a refundable deposit, then complete the purchase by paying the balance after they receive an email, and can request a full refund if they cancel before the sale is confirmed. Orders are open in those three countries, with a waitlist elsewhere, and a pop-up at Westfield Century City in Los Angeles lets buyers purchase in person and leave with a pair the same day while supplies last."
+        },
+        {
+          "type": "para",
+          "text": "The real signal is not the hardware. It is the price tag and the ship date. For years, consumer AR glasses lived in keynotes and controlled demos with no cost attached. A product that sells at $2,195 and ships on a stated timeline becomes something a producer can actually plan around, which also means confronting the obvious: at that price, the installed base will be small and self-selected for a long time."
+        },
+        {
+          "type": "subhead",
+          "text": "What a producer can do now"
+        },
+        {
+          "type": "para",
+          "text": "The practical move is to stop designing AR experiences that assume the audience is wearing glasses. For the foreseeable future, the phone in their pocket is the baseline, and headworn AR is a premium layer for a narrow slice of users. If a client is excited by the Specs launch, the honest plan is a phone-first activation that can offer a richer, hands-free version for the few who arrive with glasses, rather than a concept that only works if everyone owns a $2,195 device."
+        },
+        {
+          "type": "subhead",
+          "text": "Why price and distribution matter"
+        },
+        {
+          "type": "para",
+          "text": "A device with a public price, a deposit-and-balance flow and a physical pop-up is being sold like a product, not previewed like a prototype. That changes the conversation from whether the technology exists to who will actually buy and carry it. For brand work, distribution and cost decide reach far more than the spec sheet does, and a retail moment built around new hardware only pays off if it still works for the majority who will not own the device, which is exactly the constraint a well-planned [retail activation kit](/kits/retail) is built to handle."
+        },
+        {
+          "type": "subhead",
+          "text": "Why this belongs in an experiential toolkit"
+        },
+        {
+          "type": "para",
+          "text": "Every wave of new wearable AR raises the same question for producers: build for the device, or build for the crowd that mostly does not have it yet. The Specs launch makes that trade-off concrete with real numbers. The useful posture is to treat glasses as one more output for the same underlying content, alongside phones, screens and projection, so a single experience can scale up to headworn AR without being hostage to it."
+        },
+        {
+          "type": "para",
+          "text": "That is the layer we assemble. SensaLab is the white-label real-time 3D and immersive layer that agencies and brands use to design and run experiences under their own name, built so the same content can meet an audience on a phone today and on glasses as they arrive, without a separate build for each."
+        }
+      ]
+    },
+    {
+      "slug": "texas-legacy-projection-mapped-film-12k",
+      "cat": "CGI & VFX",
+      "tokens": "cgi",
+      "edition": 21,
+      "source_name": "FilmInk",
+      "source_url": "https://www.filmink.com.au/?p=119799",
+      "date": "2026-12-05",
+      "image_url": null,
+      "headline": "A projection-mapped film is shot for the facade, not for the frame",
+      "dek": "The news is not a new camera on set. It is that a film was composed for a building's architecture from the first frame, so the facade, not a rectangle, is the canvas the footage has to fit.",
+      "focus_keyword": "projection mapping film",
+      "read_minutes": 3,
+      "meta_description": "Texas Legacy in Lights, a live-action projection-mapped film for the Gonzales Memorial Museum, was shot on up to five Blackmagic URSA Cine 12K LF cameras.",
+      "why": "It signals that projection-mapped storytelling is becoming a shooting discipline of its own, where resolution and framing serve a building's surface rather than a screen's edges.",
+      "takeaway": "If you are mapping a building, plan the shoot around its geometry from day one. Capture wide and at high resolution so the facade, not a crop, sets the frame.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Texas Legacy in Lights is a live-action projection-mapped film made for the Gonzales Memorial Museum in Texas, and the filmmakers describe it as believed to be the first of its kind. According to Blackmagic's account, it was captured on Blackmagic URSA Cine 12K LF and PYXIS 6K digital film cameras, with director John Franklin Rinehart reporting that as many as five URSA Cine 12K LF bodies ran at once and the PYXIS 6K served as a secondary camera for smaller, more mobile shots. The team shot in Blackmagic RAW and graded on site so each image suited its part of the facade, then relied on DaVinci Resolve's crop and feathering tools in post to blend the images rather than build masks by hand. The shoot ran seven days, after which Austin Film Crew spent several weeks on visual effects, editing and the architectural projection mapping itself."
+        },
+        {
+          "type": "para",
+          "text": "The real signal is not the 12K camera. It is that the production was composed for architecture from the start. Rinehart's point, that when you shoot for projection mapping you are shooting for the building, is the whole discipline in one line. The crew shot very wide and at high resolution because the canvas is a facade with real geometry, not a 16:9 frame, and the extra pixels exist to survive being cropped, warped and feathered onto stone."
+        },
+        {
+          "type": "subhead",
+          "text": "What a producer can do now"
+        },
+        {
+          "type": "para",
+          "text": "The takeaway for a mapping project is to treat the building as the brief before a single shot is planned. That means surveying the facade's proportions and features early, choosing a capture resolution that leaves headroom for warping onto an irregular surface, and grading against the real structure rather than a monitor in isolation. It also means budgeting the long tail: here, a seven-day shoot was followed by weeks of effects, editing and alignment, which is where a projection-mapped film actually gets finished."
+        },
+        {
+          "type": "subhead",
+          "text": "Why shooting for architecture matters"
+        },
+        {
+          "type": "para",
+          "text": "Most footage is framed for a rectangle. A building is not a rectangle, so content captured for a normal screen fights the surface it lands on, and the seams show. Shooting wide and high-resolution for the specific geometry is what lets an image sit convincingly across columns, windows and setbacks instead of being stretched to fit. That is the difference between a facade that reads as one coherent image and one that looks like a video taped to a wall, and it is the same care a dependable [projection show kit](/kits/shows) brings to aligning content with the real surface."
+        },
+        {
+          "type": "subhead",
+          "text": "Why this belongs in an experiential toolkit"
+        },
+        {
+          "type": "para",
+          "text": "Projection mapping sits at the center of experiential work, and this film is a clear example of the craft maturing: not a camera test, but a production designed end to end for a building. Capturing at high resolution, grading on site and blending in post with crop and feathering rather than hand-built masks is a repeatable method, and it scales from a museum facade to a brand's flagship or a stage backdrop. For producers, it is a reminder that the quality of a mapped show is set long before showtime, in how the content was shot."
+        },
+        {
+          "type": "para",
+          "text": "That is the layer we assemble. SensaLab is the white-label real-time 3D and immersive layer that agencies and brands use to design and run experiences under their own name, including projection-mapped work where the content has to be built for the surface it will live on, not just the screen it was framed for."
+        }
+      ]
     }
   ]
 }

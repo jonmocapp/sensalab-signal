@@ -768,6 +768,24 @@ Summary: Read past the digital-art revival.
 Why it matters: Art Basel's Zero 10 digital-art sector returned to Miami Beach (4-6 Dec 2026) as 'Generation', its largest edition: 19 projects from 21 galleries, curated by Karen Archey with Eli Scheinman, putting code-based and immersive work on the main fair calendar. The signal is institutional cover for the medium.
 Takeaway: Use Zero 10 as a reference standard: when a client asks for 'immersive', borrow the rigour of art-fair-grade code-based and generative work to steer the brief away from the generic LED-and-haze default.
 
+### teamLab turns a 400-year-old Tokyo garden into a nightly responsive artwork
+https://signal.sensalab.io/article-teamlab-hamarikyu-gardens-responsive-night.html
+Summary: The news is not another teamLab show.
+Why it matters: It signals a shift away from built black-box rooms toward live sites as the canvas, where the environment and the audience, not a fixed render, drive the piece.
+Takeaway: Treat the location as an active surface, not a backdrop. Budget for work that responds to weather and foot traffic instead of playing a fixed loop.
+
+### Snap's Specs reach their first buyers, and consumer AR finally carries a price
+https://signal.sensalab.io/article-snap-specs-ar-glasses-first-buyers.html
+Summary: The news is not that Snap shipped glasses.
+Why it matters: It signals that wearable AR is moving from a stage demo to a priced, shipping product, which resets what an AR activation can assume about the hardware the audience already owns.
+Takeaway: Stop pitching AR that depends on everyone owning glasses. Design for phones as the baseline and treat headworn AR as a premium tier for a small, self-selected audience.
+
+### A projection-mapped film is shot for the facade, not for the frame
+https://signal.sensalab.io/article-texas-legacy-projection-mapped-film-12k.html
+Summary: The news is not a new camera on set.
+Why it matters: It signals that projection-mapped storytelling is becoming a shooting discipline of its own, where resolution and framing serve a building's surface rather than a screen's edges.
+Takeaway: If you are mapping a building, plan the shoot around its geometry from day one. Capture wide and at high resolution so the facade, not a crop, sets the frame.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
