@@ -786,6 +786,18 @@ Summary: The news is not a new camera on set.
 Why it matters: It signals that projection-mapped storytelling is becoming a shooting discipline of its own, where resolution and framing serve a building's surface rather than a screen's edges.
 Takeaway: If you are mapping a building, plan the shoot around its geometry from day one. Capture wide and at high resolution so the facade, not a crop, sets the frame.
 
+### Adidas builds a walk-in heated jacket so the ad is the product demo
+https://signal.sensalab.io/article-adidas-heated-puffer-jacket-ooh-almaty.html
+Summary: The news is not that a brand put a giant object on a plaza.
+Why it matters: It signals that out-of-home can prove a product claim by enactment rather than assertion, turning a sidewalk into a trial that ends a few steps from the shelf.
+Takeaway: When the claim is physical, let people feel it. Build the installation so the sensation is the message, then close the loop to a nearby point of purchase.
+
+### A Bangkok studio stages Hokusai as a room that answers the visitor
+https://signal.sensalab.io/article-bit-studio-hokusai-interactive-room-bangkok.html
+Summary: The news is not another projection show set to old prints.
+Why it matters: It signals that heritage art shows are moving from projected wallpaper to responsive environments authored in-house, where the draw is interaction rather than scale alone.
+Takeaway: If you are reinterpreting a known body of work, make the room respond to people. Interaction, not projection size, is what turns a familiar image into an experience worth the ticket.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
