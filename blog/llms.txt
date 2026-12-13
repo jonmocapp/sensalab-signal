@@ -786,6 +786,24 @@ Summary: The news is not a new camera on set.
 Why it matters: It signals that projection-mapped storytelling is becoming a shooting discipline of its own, where resolution and framing serve a building's surface rather than a screen's edges.
 Takeaway: If you are mapping a building, plan the shoot around its geometry from day one. Capture wide and at high resolution so the facade, not a crop, sets the frame.
 
+### Meow Wolf turns a dead multiplex into its sixth permanent world
+https://signal.sensalab.io/article-meow-wolf-space-oasis-la-sixth-world.html
+Summary: The news is not another immersive art house.
+Why it matters: It signals that immersive destinations now scale by taking over distressed retail and cinema real estate, turning dead square footage into permanent, bookable experience.
+Takeaway: If a space has fallen out of its first use, read it as a shell for an experience. The value is in reusing the footprint and foot traffic, not building new.
+
+### Netflix House shows a streaming hit can anchor a ticketed hour
+https://signal.sensalab.io/article-netflix-house-kpop-demon-hunters-ticketed-hour.html
+Summary: The news is not another branded pop-up.
+Why it matters: It signals that platforms are turning owned IP into repeatable, ticketed experiential formats with a fixed runtime, not one-off marketing stunts.
+Takeaway: Scope an IP experience as a timed show with a runtime and a throughput target. The constraint of selling tickets is what forces a tight, repeatable build.
+
+### Rush's Sphere run grows to 13 nights, and the room becomes the format
+https://signal.sensalab.io/article-rush-sphere-residency-13-nights-room-is-format.html
+Summary: The news is not three more concert dates.
+Why it matters: It signals that purpose-built immersive venues are becoming the product an act books into, with the room's visual format driving demand as much as the lineup.
+Takeaway: When the venue is a fixed visual instrument, design the show for the surface first. A residency rewards content built for one room, not a touring rig adapted to it.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
