@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-12T06:14:19.729593+00:00",
+  "generated": "2026-12-13T04:57:59.369352+00:00",
   "count": 60,
   "signals": [
+    {
+      "key": "https://news.google.com/rss/articles/cbmivafbvv95cuxqc3fmrutpzgr5sxpcsejvzkxqmwdqmdfzrmu4sklsdfv3z3fywwpmu3bvcnb2wmfsskrsdmxtsm95c0vxou5hcdv5vhnsr3faullfwkreve5tmvjqrnlcs3hvykfeqm11bflimzbvx0d1qnlzyxcwak1nd0dhbfdhujnrr0hsznrtdvhpxzvmd2x6yy1kn3jumjbtckzac19scey2u2c1rkrzzgzbwdiywlroqvjpchhdqu9mwg",
+      "headline": "MET lights up its art deco facade in grand projection-mapping launch for 95th anniversary",
+      "source": "North Luzon Monitor",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3FmRUtpZGR5SXpCSEJVZkxQMWdqMDFzRmU4SklsdFV3Z3FYWWpmU3BVcnB2WmFSSkRSdmxTSm95c0VXOU5hcDV5VHNSR3FaUllfWkREVE5tMVJqRnlCS3hvYkFEQm11bFlIMzBvX0d1QnlZYXcwak1Nd0dHbFdHUjNRR0hsZnRtdVhPXzVmd2x6Yy1KN3JuMjBtckZac19scEY2U2c1RkRZZGZBWDIyWlRoQVJpcHhDQU9mWg?oc=5",
+      "take": "MET lights up its art deco facade in grand projection-mapping launch for 95th anniversary North Luzon Monitor",
+      "cat": "Interactive",
+      "token": "interactive",
+      "tier": "query",
+      "geo": false,
+      "score": 0.406,
+      "published": "2026-12-12T22:02:29+00:00",
+      "added": "2026-12-13T04:57:59.369352+00:00"
+    },
     {
       "key": "https://news.google.com/rss/articles/cbmiqafbvv95cuxothy0szvgbjrmevjnuug5zmnxyuxftukxtzv4bhg5rfj0nhzfvdzsowl2uhrjstf4ufj2q19znhzcdtizluo5v1ztn0xry1baeelvngzldutitgpmbtmxv0n6cnrqwvjbtnvheuzwu1vpzfbqevitedqzyy11a2q4z3i0t1plsfrzt29sszfoyk9rnv9xzy12nktocw1cohfvqmjdthfnnnu",
       "headline": "KPop Demon Hunters: The Immersive Experience opens at Netflix House Dallas",
@@ -31,6 +45,20 @@
       "added": "2026-12-12T06:14:19.729593+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmiiwfbvv95cuxoa2d5ymrcv0hlov9drdq5verwvdfjqwxrdgxjsmixyja4wgy3wtfszghicla4d3bdeehcvg9xtfaxamf0mmjqd19zehngdes1s2o5nnhtyxfns2feq0q5qxrltg5tz1hjqmtyam4wmtdxykxwy0g5dmxhtvhtajzyaklpuhbkb2mzt1p30ggtaufvx3lxte4zcmrwqjzlu1vlvepvtfcya3hhougyt1vlvm1dbjdpemc3cvfsefrhmju2thi0agvvqzjryufsqznwb3rmcmlcc0v6bdm4sfmxzjzirtdvsvjmn0tgtefnlxbwcm95bgxoqlg3bjhlbtbsnezhz0lcx3rmee5urthhmklutvjgd0n6cuvomuxku3piuq",
+      "headline": "Is the Future of Digital Art Immersive?",
+      "source": "Artnet News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2d5YmRCV0hLOV9DRDQ5VERWVDFjQWxrdGxJSmIxYjA4WGY3WTFsZGhiclA4d3BDeEhCVG9xTFAxamF0MmJqd19zeHNGdEs1S2o5NnhtYXFnS2FEQ0Q5QXRLTG5TZ1hjQmtyam4wMTdXYkxWY0g5dmxhTVhtajZYaklPUHBkb2MzT1p30gGTAUFVX3lxTE4zcmRWQjZlU1VLVEpVTFcya3hHOUgyT1VLVm1DbjdPemc3cVFseFRhMjU2THI0aGVVQzJRYUFSQzNwb3RMcmlCc0V6bDM4SFMxZjZiRTdvSVJMN0tGTEFnLXBwcm95bGxoQlg3bjhlbTBsNEZhZ0lCX3RMeE5uRThhMklUTVJGd0N6cUVoMUxkU3piUQ?oc=5",
+      "take": "Is the Future of Digital Art Immersive? Artnet News",
+      "cat": "Interactive",
+      "token": "interactive",
+      "tier": "query",
+      "geo": false,
+      "score": 0.47,
+      "published": "2026-12-11T18:38:07+00:00",
+      "added": "2026-12-13T04:57:59.369352+00:00"
+    },
+    {
       "key": "https://www.eventmarketer.com/article/essence-festival-relocating-atlanta-2027-event-moves",
       "headline": "Essence Festival is Relocating to Atlanta in 2027—Plus 3 Other Event Moves",
       "source": "Event Marketer",
@@ -43,6 +71,20 @@
       "score": 0.368,
       "published": "2026-12-11T18:00:37+00:00",
       "added": "2026-12-12T06:14:19.729593+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmipwfbvv95cuxqlufmeghfc3jaevg0vkhnaw1iahjwq2vwqxr1vkfav2ezcuw4v2phrevktjnwy08ztdbnevrddvvddev3m1zenu9rsle1a1rvtmz0ndjxwmywqln3ovpfzxfcszfqmlbfqwnsovvsyug3skndt1lomwlgvhpuuxjjq2y5u3i1zhjjyvblzlhly0pxlvlnuwc1wu03rznctmryb1bxzejuma",
+      "headline": "Backstreet Boys extending Las Vegas Sphere residency into 2027",
+      "source": "Big Country News |",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLUFmeGhfc3JaeVg0VkhnaW1iaHJwQ2VwQXR1VkFaV2EzcUw4V2phREVkTjNWY08zTDBNeVRDdVVDdEV3M1ZENU9rSlE1a1RVTmZ0NDJXWmYwQlN3OVpfZXFCSzFQMlBFQWNsOVVSYUg3SkNDT1loMWlGVHpuUXJjQ2Y5U3I1ZHJjYVBLZlhlY0pXLVlNUWc1WU03RzNCTmRYb1BXZEJUMA?oc=5",
+      "take": "Backstreet Boys extending Las Vegas Sphere residency into 2027 Big Country News |",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.42,
+      "published": "2026-12-11T17:20:18+00:00",
+      "added": "2026-12-13T04:57:59.369352+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmi4gfbvv95cuxpcjlmlxftnho4tzlnt3hhz0cxuu9pqzg3wxa5z3dpbw01cejpq1rqbhvfzdbyttgzvxhcmuo1mmfswwwynezqewjwy0s3yvflq3birlewtnhfww0zewx6cfczz2lzzly5bxvsmkzsy2tvadfxofrrnlnoywjjotdxohhzt0rjwhnaqjduwnvka3jxrezqdlayqzrzck9otflcqvdicvlune85smronk40ndn0y3fuzxd4tlb3vvu1vzbncm8zazdjblo0quzrtzzyei1twe1vuxpbymlonw95zxlb",
@@ -71,6 +113,20 @@
       "score": 0.43,
       "published": "2026-12-11T14:28:31+00:00",
       "added": "2026-12-12T06:14:19.729593+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmiqafbvv95cuxonnrjthzwmdczsm92rex2edjlqupzrvpwnlvyedhxdvdgtk9zrgn4uxz0dldhs2mty0rfof9mqvjnalvjmmlrvurqntbqou5tqvjveey3lw5nre1nb082mv9fylhdzzvbeu53nl9cstbudxh2blrmsthwzm54ajrrdwl5alm1zfhzm2otuhnootnld1lqb3d0y3llmhm0euvluuhldzvvyxi",
+      "headline": "Rush expands 2027 Las Vegas Sphere residency with three summer dates",
+      "source": "Dailyfly News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnRJTHZwMDczSm92REx2eDJLQUpzRVpwNlVyeDhxdVdGTk9ZRGN4UXZ0dldHS2MtY0RfOF9MQVJNalVJMmlrVURqNTBqOU5tQVJVeEY3LW5NRE1Nb082MV9FYlhDZzVBeU53Nl9CSTBudXh2blRmSThWZm54ajRrdWl5alM1ZFhzM2otUHNoOTNLd1lqb3d0Y3llMHM0eUVlUUhLdzVvYXI?oc=5",
+      "take": "Rush expands 2027 Las Vegas Sphere residency with three summer dates Dailyfly News",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.418,
+      "published": "2026-12-11T13:17:06+00:00",
+      "added": "2026-12-13T04:57:59.369352+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmigafbvv95cuxozezbefbboenvofhfa19fulpydljuudy2u1rxn1zgedjgzgkzbzdxx292a2hjrzutemtia0vnxzlyznzesxlhzmh2zi1antnuvxfzekjmdjbtwtrbd3jsqnluqxpdtzdjoulrstfinw9ycu42oerwm0k2ztvzbjriqw",
@@ -773,74 +829,18 @@
       "added": "2026-12-10T03:48:49.164689+00:00"
     },
     {
-      "key": "https://news.google.com/rss/articles/cbmilgfbvv95cuxqvuktemp2who2ynpwrfrzzenutzrqs3p5cdvtznromhzxmdnwyuvaswzsadnvnu1wnernyxjddhrvv21btk10vdrwqvr1ewv2ndc4vvhhy0r2zvo2edrnowxct0yznm5nm2oxz3puehpytg5vsvjps3fmwmfwtutvb25jdgtnmxixymnueflmszhxukfxq1e",
-      "headline": "Matsumoto Castle Projection Mapping Is Free From Dec. 12",
-      "source": "deeparrival.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVUktemp2WHo2YnpwRFRZZENUTzRQS3p5cDVtZnROMHZXMDNWYUVaSWZsaDNvNU1wNERnYXJDdHRvV21BTk10VDRwQVR1eWV2NDc4VVhHY0R2ZVo2eDRnOWxCT0YzNm5nM2oxZ3pueHpyTG5VSVJPS3FmWmFWTUtVb25JdGtNMXIxYmNueFlmSzhxUkFxQ1E?oc=5",
-      "take": "",
-      "cat": "Interactive",
-      "token": "interactive",
-      "tier": "query",
-      "geo": false,
-      "score": 0.533,
-      "published": "2026-12-09T13:59:20+00:00",
-      "added": "2026-12-10T03:48:49.164689+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmivgfbvv95cuxqafdomerhewnxsvh1alrtvzvldjg4zwddqm5lzhh3yurcc1jsswoyug1qww9wmg5jwhm4vul2akldwmn5dmlzwxbmmhvowvbpagv5zudty01nufgxb0jzu2djn09ov05ntmjaylnpqvhbchnmrwvqmzrlvu9vcwnes0vuc2tonerbovhld2xlave5twgxvja1qkd2u0tetgw1ctu1z3lhoemtovq4bu9ncdj6x0mzbjzavfpeqxn3",
-      "headline": "Stagwell Acquires 'Envy Create,' Bulks Up Experiential 12/09/2026",
-      "source": "MediaPost",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFdoMERheWNXSVh1alRtVzVLdjg4ZWdDQm5LZHh3YURCc1JsSWoyUG1qWW9WMG5JWHM4VUl2aklDWmN5dmlZWXBmMHVoWVBpaGV5ZUdtY01nUFgxb0JZU2dJN09OV05nTmJaYlNpQVhBcHNmRWVQMzRLVU9vcWNES0VUc2toNERBOVhld2xLaVE5TWgxVjA1Qkd2U0tETGw1cTU1Z3lhOEMtOVQ4bU9NcDJ6X0MzbjZaVFpEQXN3?oc=5",
-      "take": "Stagwell Acquires 'Envy Create,' Bulks Up Experiential 12/09/2026 MediaPost",
+      "key": "https://news.google.com/rss/articles/cbmipafbvv95cuxnc0puouczdthxoezlumdmadhfwfnkzmtque1tuzvtsufusuvbaurerlzrrhdqr3b5b3fjtfpkmutibwjkrjzfy1k4bmdurk56dzbzn0vhtghub1jvrmxrx19zzhnoz1zpevkxenjsd2fxt0hpu1psm210sgxnzdnpnlgtm2dhwhk5wehntxduvkd2ce5vdjj4uetrq3vmsvnuywxybg",
+      "headline": "Stagwell (STGW) Acquires Envy Create, Expanding Its Experiential Marketing Capabilities",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc0puOUczdThXOEZLUmdMaDhfWFNKZmtqUE1tUzVtSUFuSUVBaURERlZrRHdqR3B5b3FjTFpKMUtibWJkRjZFY1k4bmduRk56dzBZN0VHTGhUb1JVRmxrX19ZZHNOZ1ZpeVkxenJsd2FXT0hpU1pSM210SGxnZDNPNlgtM2dHWHk5WEhnTXduVkd2cE5VdjJ4UEtrQ3VMSVNUYWxybg?oc=5",
+      "take": "Stagwell (STGW) Acquires Envy Create, Expanding Its Experiential Marketing Capabilities Yahoo Finance",
       "cat": "Experiential",
       "token": "experiential",
       "tier": "query",
       "geo": false,
-      "score": 0.44,
-      "published": "2026-12-09T13:11:56+00:00",
-      "added": "2026-12-10T03:48:49.164689+00:00"
-    },
-    {
-      "key": "https://www.theartnewspaper.com/2026/12/09/mark-leckey-to-represent-britain-at-2028-venice-biennale",
-      "headline": "Mark Leckey to represent Britain at the 2028 Venice Biennale",
-      "source": "The Art Newspaper",
-      "link": "https://www.theartnewspaper.com/2026/12/09/mark-leckey-to-represent-britain-at-2028-venice-biennale",
-      "take": "The UK artist, known for his video and installation work, hails from a working-class family in northwest England and won the Turner Prize in 2008",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "rotate",
-      "geo": false,
-      "score": 0.396,
-      "published": "2026-12-09T11:55:23+00:00",
-      "added": "2026-12-10T03:48:49.164689+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmitwfbvv95cuxqtkppsmexztywnfrouedfq2rztuvjd2dcrtz2buh6uhhyymtnmxr2q3h6d1fxadd6wwliedvkaha2z1nlmje5ymszovn4ujdrbfcxqlrwy3rmmlf6cgdkenfobu00vgo2wve3s2mtnkjumwppsxuxvlbmeku3vmm4tmrjzgpwwji4ddjtzlzwqke4b0tyawlwedhtdgg2qvf2m2qwzjdjmux5x3l1bnfxakthcml4q1u",
-      "headline": "Holiday pop-up in Taguig mall brings festive French charm",
-      "source": "GMA Network",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkppSmExZTYwNFROUEdfQ2RZTUVjd2dCRTZ2bUh6UHhYYmtNMXR2Q3h6d1FXaDd6WWlIeDVKaHA2Z1NlMjE5YmszOVN4UjdRbFcxQlRwY3RMMlF6cGdKenFobU00VGo2WVE3S2MtNkJuMWpPSXUxVlBMekU3VmM4TmRjZGpwWjI4dDJTZlZwQkE4b0tyaWlWeDhtdGg2QVF2M2QwZjdjMUx5X3l1bnFXakthcml4Q1U?oc=5",
-      "take": "Holiday pop-up in Taguig mall brings festive French charm GMA Network",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.362,
-      "published": "2026-12-09T02:36:31+00:00",
-      "added": "2026-12-11T06:16:14.876394+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiogfbvv95cuxqcgvpytlgnenmbjy4t0jkv09imlnfxzfyynlzx0jhbu5hs3c4evuwb0xhnkxgyk1jbepsr3p0eu1sztjpzzhhqkllemnoem9vcddcq2znevvyrurbt0fxs2fvzu56y2fhmwtfznpus041ttnkegv1vfhcv1btazfwevhxuvzfdvrcv3ffmtzszenjbmrhbghuwnu2elhitmdutee",
-      "headline": "Dynamic Projection Mapping on moving animatronic figures",
-      "source": "blooloop",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGVpYTlGNENMbjY4T0JKV09IMlNFXzFYYnlZX0JhbU5hS3c4eVUwb0xhNkxGYk1jbEpSR3p0eU1SZTJPZzhHQklLemNoem9vcDdCQ2ZneVVyRURBT0FXS2FVZU56Y2FHMWtFZnpUS041TTNKeGV1VFhCV1BtazFweVhxUVZFdVRCV3FFMTZsZENjbmRhbGhuWnU2elhiTmdUTEE?oc=5",
-      "take": "Dynamic Projection Mapping on moving animatronic figures blooloop",
-      "cat": "Interactive",
-      "token": "interactive",
-      "tier": "query",
-      "geo": false,
-      "score": 0.525,
-      "published": "2026-12-08T22:23:11+00:00",
-      "added": "2026-12-10T03:48:49.164689+00:00"
+      "score": 0.404,
+      "published": "2026-12-09T14:00:00+00:00",
+      "added": "2026-12-13T04:57:59.369352+00:00"
     }
   ]
 }
