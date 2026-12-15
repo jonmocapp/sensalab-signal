@@ -786,6 +786,24 @@ Summary: The news is not a new camera on set.
 Why it matters: It signals that projection-mapped storytelling is becoming a shooting discipline of its own, where resolution and framing serve a building's surface rather than a screen's edges.
 Takeaway: If you are mapping a building, plan the shoot around its geometry from day one. Capture wide and at high resolution so the facade, not a crop, sets the frame.
 
+### Meow Wolf dates its sixth permanent world, and the signal is permanence
+https://signal.sensalab.io/article-meow-wolf-space-oasis-los-angeles-opening-date.html
+Summary: The news is not another Los Angeles attraction.
+Why it matters: It signals that permanent, ticketed immersive worlds are becoming a category brands can model, not just a festival-season novelty.
+Takeaway: If you are scoping a long-run experience, start from the building envelope you already have and design for daily operation from day one.
+
+### An insurer turns a Mumbai promenade into a participatory out-of-home set
+https://signal.sensalab.io/article-generali-bada-socho-cube-interactive-ooh-mumbai.html
+Summary: The news is not a bigger billboard.
+Why it matters: It signals out-of-home shifting from a surface you look at to a staged activation you participate in, with the participation engineered to travel online.
+Takeaway: Design an out-of-home moment that asks the public to do something, and plan the capture and share loop before you build the structure.
+
+### A heritage facade becomes the screen as the Manila MET turns 95
+https://signal.sensalab.io/article-manila-metropolitan-theater-95th-anniversary-projection-mapping.html
+Summary: The news is not a gala.
+Why it matters: It signals heritage architecture being programmed as a public canvas, where the restoration and the projection content are two halves of the same cultural asset.
+Takeaway: When you map a landmark, treat the building's own history as the script and design the content to respect the architecture rather than cover it.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
