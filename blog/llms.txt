@@ -804,6 +804,24 @@ Summary: The news is not a gala.
 Why it matters: It signals heritage architecture being programmed as a public canvas, where the restoration and the projection content are two halves of the same cultural asset.
 Takeaway: When you map a landmark, treat the building's own history as the script and design the content to respect the architecture rather than cover it.
 
+### Sphere plans a second 18,000-seat venue beside Universal's Epic Universe
+https://signal.sensalab.io/article-sphere-plans-second-18000-seat-venue-beside-universal-epic.html
+Summary: The news is not another concert hall.
+Why it matters: It signals that the fully immersive LED venue is moving from a one-off landmark to a repeatable format docked to a destination, which changes how large-format shows get designed.
+Takeaway: Treat the room and the show as separate problems: design content for a seamless wraparound surface first, then adapt it to whatever immersive envelope you are handed.
+
+### Arte Museum opens its first California space inside a former cinema
+https://signal.sensalab.io/article-arte-museum-opens-first-california-space-in-former-cinema.html
+Summary: The news is not a gallery opening.
+Why it matters: It signals permanent, ticketed immersive media backfilling dead retail and cinema space, with projection, sound and scent treated as the core product rather than decoration.
+Takeaway: When immersive media becomes the anchor tenant, design for repeat throughput and dwell, not a one-night spectacle, and build scent and sound in as primary channels.
+
+### Samsung swaps guests' phones for foldables at a two-night Switch Island
+https://signal.sensalab.io/article-samsung-swaps-phones-for-foldables-at-switch-island.html
+Summary: The news is not a phone launch.
+Why it matters: It signals a product-trial activation built around a behavioral metaphor and a real device swap, where the hands-on trial, not the set, is the central mechanic.
+Takeaway: Build the trial into the guest journey as a mechanic, not a demo station: take the old behavior away, hand over the new device, and give the rooms something for it to do.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
