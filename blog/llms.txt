@@ -822,6 +822,18 @@ Summary: The news is not a phone launch.
 Why it matters: It signals a product-trial activation built around a behavioral metaphor and a real device swap, where the hands-on trial, not the set, is the central mechanic.
 Takeaway: Build the trial into the guest journey as a mechanic, not a demo station: take the old behavior away, hand over the new device, and give the rooms something for it to do.
 
+### Microsoft's Experience Center One rebuilds the briefing room as a permanent immersive space
+https://signal.sensalab.io/article-microsoft-experience-center-one-briefing-room-becomes-immersive.html
+Summary: The news is not another corporate showroom.
+Why it matters: It signals the enterprise briefing centre moving from a conference suite with a video wall to a permanent, sensor-driven immersive room with a content pipeline that has to hold up to daily use.
+Takeaway: Treat a briefing environment as owned media, not a set: design for the recurring executive visit, tie the real-time layer to something meaningful, and plan the content refresh cadence from day one.
+
+### A new Maryland LED volume signals virtual production spreading past the major hubs
+https://signal.sensalab.io/article-rvp-studios-laurel-maryland-regional-led-volume.html
+Summary: The news is not another wall.
+Why it matters: It signals virtual production spreading out of the established hubs into secondary regional markets as mid-size, locally owned infrastructure rather than a handful of landmark stages.
+Takeaway: When scoping a volume outside the major hubs, size the wall to the work you can actually win locally, and budget for the operating crew and content pipeline, not just the panels.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
