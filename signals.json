@@ -1,7 +1,63 @@
 {
-  "generated": "2026-12-18T17:55:57.415778+00:00",
+  "generated": "2026-12-19T17:23:53.626233+00:00",
   "count": 60,
   "signals": [
+    {
+      "key": "https://news.google.com/rss/articles/cbmirgfbvv95cuxpb045nmpvsnlfc1hosgw3enpbutblow5zvkncq1gtsfbdtgp5zvpvbnpwtgmyofrcetbrufhudhl4vfrkchbryvlws3jotlppeg5xtflhbgjjctlnlwpjanj6z1htzg5jvc1vwjmzuujym3rnnjznsm1lrzywveheqwvpwenqxzj2strkdta0uvj2a3jwm004nmk5z1zadzj1bxbhadbjvljvuuvsngc",
+      "headline": "TAFE NSW launches virtual production studio at St Leonards campus",
+      "source": "The Indian Sun",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb045NmpVSnlFc1hoSGw3enpBUTBlOW5zVkNCQ1gtSFBDTGp5ZVpvbnpwTGMyOFRCeTBrUFhudHl4VFRkcHBrYVlWS3JoTlppeG5xTFlhbGJJcTlNLWpjanJ6Z1htZG5JVC1VWjMzUUJYM3RnNjZNSm1lRzYwVEhEQWVPWENqXzJ2STRkdTA0UVJ2a3JWM004Nmk5Z1ZadzJ1bXBHaDBJVlJvUUVSNGc?oc=5",
+      "take": "TAFE NSW launches virtual production studio at St Leonards campus The Indian Sun",
+      "cat": "CGI & VFX",
+      "token": "cgi",
+      "tier": "query",
+      "geo": false,
+      "score": 0.459,
+      "published": "2026-12-19T04:00:47+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
+    },
+    {
+      "key": "https://www.eventmarketer.com/article/avengers-doomsday-experiential-marketing-campaign",
+      "headline": "How Disney Brought ‘Avengers: Doomsday’ to Life with Experiential",
+      "source": "Event Marketer",
+      "link": "https://www.eventmarketer.com/article/avengers-doomsday-experiential-marketing-campaign/",
+      "take": "Marvel fans have waited more than seven years to see the Avengers assemble once again on the big screen, and the hype around today’s release of “Avengers…",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "core",
+      "geo": false,
+      "score": 0.59,
+      "published": "2026-12-18T19:00:52+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmikgfbvv95cuxnalf3ru5ssdnaahcxeefrmuj6c0xmzi1qd1vsee1qrhbvbmptake2ajm3wmjcwmr1axpotgzinlzxm3vsyuruttztx2nsexhjr003rnz4ehv1b25owejxunleee9kvdvbsve3dudrsg9oy1vxwtrzcnbsthnhrmxxck5nwutrwdjjquzbzehpmxprdw",
+      "headline": "How Disney Brought ‘Avengers: Doomsday’ to Life with Experiential",
+      "source": "Event Marketer",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalF3RU5sSDNaaHcxeEFrMUJ6c0xmZi1qd1VseE1qRHBVbmpTakE2ajM3WmJCWmR1aXpoTGZINlZXM3VSYURUTTZTX2NSeXhJR003RnZ4eHV1b25OWEJXUnlEeE9kVDVBSVE3dUdrSG9oY1VxWTRZcnBSTHNHRmxXck5nWUtrWDJJQUZBZEhPMXprdw?oc=5",
+      "take": "How Disney Brought ‘Avengers: Doomsday’ to Life with Experiential Event Marketer",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.473,
+      "published": "2026-12-18T19:00:52+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmirwfbvv95cuxqvlm0uhvabgtlt3bsqy04mmrqvepabmdtugj1tgtyazfizedpuvfjrnbza2fzlxznd3byaku1tnj4qjbkn3ler0o4y3rpt2ddrnfesk5mewg5s0llz2votlvuwvlyvul4vtnknnjsotc2vlfvlxcwywg1tufxwkpscjlzn0potfj1qjhwtkdodtftajvlyvhiejltovzfyjytymyzr1fasu5ucnvns3rj0ghiaufvx3lxtfazexlsekllsjdon3vks1u0efnmmwvqa2zjefnpukhnou1eqji0z0tgumtoaelnmtlvzuh4m3hhsflddmlootngluhzm043expxumrfanhocmd4lxlfsznzcffqvmr0vwm2vxh5cvlunjbzbevvtkvsqzrjdffcqljkt2nwaddwykjfr3dtqllnbffmtk55ythkv2dtqwstodlzvlnnukfmnwnsqtl0ajfrswu2c2tjltitmwxrt01lotz1qnoxthrq",
+      "headline": "Massive Immersive Art Museum Opens At Santa Monica Place Ahead Of Christmas",
+      "source": "Patch",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVlM0UHVabGtlT3BsQy04MmRqVEpabmdtUGJ1TGtyazFIZEdpUVFjRnBZa2FzLXZNd3BYakU1TnJ4QjBKN3lER0o4Y3RPT2dDRnFESk5meWg5S0llZ2VOTlVuWVlYVUl4VTNKNnJsOTc2VlFVLXcwYWg1TUFxWkpscjlzN0poTFJ1QjhWTkdodTFTajVLYVhIejltOVZFYjYtYmYzR1FaSU5ucnVNS3Rj0gHIAUFVX3lxTFAzeXlSeklLSjdON3VKS1U0eFNmMWVQa2ZjeFNpUkhnOU1EQjI0Z0tGUmtoaElNMTlVZUh4M3hhSFlDdmlOOTNGLUhzM043eXpxUmRFanhocmd4LXlfSzNzcFFQVmR0VWM2VXh5cVlUNjBzbEVVTkVsQzRjdFFCQlJKT2NWaDdWYkJFR3dtQllnbFFmTk55YThkV2dtQWstODlzVlNNUkFMNWNsQTl0ajFRSWU2c2tjLTItMWxRT01lOTZ1QnoxTHRq?oc=5",
+      "take": "Massive Immersive Art Museum Opens At Santa Monica Place Ahead Of Christmas Patch",
+      "cat": "Interactive",
+      "token": "interactive",
+      "tier": "query",
+      "geo": false,
+      "score": 0.376,
+      "published": "2026-12-18T18:41:45+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
+    },
     {
       "key": "https://www.bizbash.com/event-production-planning/celebrating-dunesday-here-s-how-one-event-production-team-tackled-hollywood-s-biggest-double-feature",
       "headline": "Celebrating ‘Dunesday’? Here’s How One Event Production Team Tackled Hollywood’s Biggest Double Feature",
@@ -15,6 +71,20 @@
       "score": 0.456,
       "published": "2026-12-18T18:38:05+00:00",
       "added": "2026-12-18T17:55:57.415778+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmioafbvv95cuxpvezplwp1r1d1zfhzvgvdbxnjrs1srwhvngzoqlvjmxhfsf90ohfizupiy1c0nfronkz6oglmqtnozfnwqke2luj0a2izbhnfq2u5x256dm82bfy0cfjqytjkvmpotzzgduxpa25hynrux0owtuxbs1rmtwu1tmfrz1b4c3zxbkrqc2xise1my3bktgxwu2vwykhud3drznli",
+      "headline": "James Dolan to bring the Sphere to Orlando",
+      "source": "The Real Deal",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVEZpLWp1R1d1ZFhzVGVDbXNjRS1SRWhVNGZOQlVJMXhFSF90OHFIZUpIY1c0NFRONkZ6OGlmQTNoZFNWQkE2LUJ0a2IzbHNFQ2U5X256dm82bFY0cFJqYTJkVmpOTzZGdUxpa25hYnRuX0owTUxBS1RmTWU1TmFRZ1B4c3ZXbkRQc2xiSE1MY3BkTGxWU2VwYkhUd3dRZnlI?oc=5",
+      "take": "James Dolan to bring the Sphere to Orlando The Real Deal",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.526,
+      "published": "2026-12-18T17:30:00+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
     },
     {
       "key": "https://www.eventmarketer.com/article/20-merry-and-bright-holiday-activations",
@@ -101,6 +171,20 @@
       "added": "2026-12-18T17:55:57.415778+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmi1wfbvv95cuxqufriynzon1u0duxltxdxvkjiohzxu2lonktmcmdkegdfckdmv0fgx3exvxhum0v5dnlcvgxsys15nwnrnwq2lu9oxzlvr0yyalnjmnrxduvrzeldajfbmjnyulg5ufixbmd3ymdsd0ntbndxzhv2vtfkofizbzrubfjxzek5uf9tofnkwuozwjjivgh3anhmtmp5afk2vxjqyk9yulf5mk9uatvnrmrvwudhmfdlsg5sd0lqyxfsovi0nunfzlzkd0xobhzsve5ysedmnvzvcw",
+      "headline": "My Jewellery focuses on strong wholesale partnerships with brand experience at the core",
+      "source": "FashionUnited",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUFRIYnZON1U0dUxlTXdXVkJiOHZXU2lONktMcmdKeGdFckdmV0FGX3ExVXhuM0V5dnlCVGxsYS15NWNRNWQ2LU9OXzlVR0YyalNJMnRxdUVRZElDajFBMjNyUlg5UFIxbmd3Ymdsd0NTbndXZHV2VTFkOFIzbzRUbFJXZEk5UF9TOFNKWUozWjJIVGh3anhmTmp5aFk2VXJqYk9YUlF5Mk9UaTVNRmRvWUdHMFdlSG5Sd0lQYXFSOVI0NUNFZlZkd0xobHZsVE5YSEdmNVZvcw?oc=5",
+      "take": "My Jewellery focuses on strong wholesale partnerships with brand experience at the core FashionUnited",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.432,
+      "published": "2026-12-18T09:43:27+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmirwfbvv95cuxoohlidxvlugzla2zmyvbkv25stgfhsle3eup5egvmzmjzdc1qm3vqugizcgxwrgjiewhir2q0ckthczq4cli2ethoqmlcahjyx3vtwlhmyxfrzxnydxfhcvq4s3z4yw0yohbvtk80snkxs3b5ehjhrmgxblppr2rsmm5srhd0wgpzm0hyz0rot3hmqknpcgtwyvk4vfnzy3qzver6mezjdvjvwmdpzg1v",
       "headline": "Stop separating the experience from the sale",
       "source": "Campaign UK",
@@ -129,6 +213,20 @@
       "added": "2026-12-18T17:55:57.415778+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmiogfbvv95cuxquflosvnrmkhuotmtnwd0ujjtb0e3ce9uenv2t0y2swdbdfbibwxin01zvmhtquu2mvl0ouhuwtbwmwvpzwh5evjzczd5bnjrdmp2whrravfmszj2cev0vvlpdtramursa2xurhz5d2n1ahrfwunivetycs1qnwczverqvgg2evm0sljtq3jfafhmby1qcvr5vmvmswtvsc1pdke",
+      "headline": "Festival of Light \"TOKYO LIGHTS 2027\" Confirmed for May 2027 - Call for Entries Now Open for the International Projection Mapping Competition",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFloSVNrMkhuOTMtNWd0UjJtb0E3cE9UenV2T0Y2SWdBdFBIbWxiN01ZVmhtQUU2MVl0OUhUWTBWMWVpZWh5eVJZczd5bnJRdmp2WHRRaVFMSzJ2cEV0VVlpdTRaMURSa2xuRHZ5d2N1aHRfWUNIVEtYcS1qNWczVERqVGg2eVM0SlJTQ3JfaFhMby1QcVR5VmVmSWtvSC1PdkE?oc=5",
+      "take": "Festival of Light \"TOKYO LIGHTS 2027\" Confirmed for May 2027 - Call for Entries Now Open for the International Projection Mapping Competition Yahoo Finance",
+      "cat": "Interactive",
+      "token": "interactive",
+      "tier": "query",
+      "geo": false,
+      "score": 0.463,
+      "published": "2026-12-18T07:00:00+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmirafbvv95cuxptxu0of9nu3hnutlayuzdmdjiogzhmndisk5baxzyy2veahc5vdbwovfbqkwwtexemwnmv0vswjc0ajawulnmykxvmecyx3dqzfgzbjj6zvheunflmu5uwefzzdk1r01byzdfvvgythjdouxty1nsrgruajnfetzvzue3zhzzrehxrm5jnmttmwdemmf6rklibgm0bvitbnpdqkdlzklqtlrns19s",
       "headline": "Maryland Opens First Virtual Production Soundstage Of Its Kind In Mid-Atlantic",
       "source": "South Asian Herald",
@@ -155,6 +253,20 @@
       "score": 0.429,
       "published": "2026-12-17T23:56:28+00:00",
       "added": "2026-12-18T17:55:57.415778+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmiiafbvv95cuxnqjgxthdurwrqu2dwt1fuylnkz1pfnmjsavjzbwxnalfuvc1dbexjlvrxnnexd1nxa0rxukvisy1jvwvprmfrwkprzzrdrkizqzvdvtg0duv4cmc1qvfdzgr2nnnvzgtlzxvjodrxtelsz0xoetbtr2fflwxvas1ry0lqanjmnmdi",
+      "headline": "Glowing Reviews or “AI Slop”? San Francisco’s Holiday Light Festival Sparks Backlash",
+      "source": "The Pioneer",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjgxTHdURWRqU2dwT1FUYlNkZ1pFNmJSaVJzbWxNalFUVC1DbExJLVRXNnExd1NXa0RxUkViSy1jVWVPRmFRWkpRZzRDRkIzQzVDVTg0dUV4cmc1QVFDZGR2NnNvZGtlZXVjODRxTElsZ0xOeTBtR2FFLWxvaS1rY0lqanJmNmdI?oc=5",
+      "take": "Glowing Reviews or “AI Slop”? San Francisco’s Holiday Light Festival Sparks Backlash The Pioneer",
+      "cat": "AI",
+      "token": "ai",
+      "tier": "query",
+      "geo": false,
+      "score": 0.348,
+      "published": "2026-12-17T20:39:11+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmiwwfbvv95cuxpwljrady5yzlytfg0mhbpeepzm0lzctjochv0azdivnlfulr6qwnir01btw5swmk2ckpmzeddm0rhvkztrtl0z3jrze14n1zxzglhylv6nul3sur3uwhsykleog8zwdh5zvizywjyu2jqb2vnc1hwzwjhvdzjq2jxuuferklqznq4wkfbnvbpae5qmldnthloa0x3y0jbyv9muusxytdzvljvmwlsoe9rrwjormtfzddkrg5fow9xdkpvyle",
@@ -339,6 +451,20 @@
       "added": "2026-12-17T18:07:48.081268+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmi1wfbvv95cuxpcwtjavmzdvi4aww4mu5wrw5qm1ryvtdqcmdwlw12bu11z3bydldqwtvaqxu4met0zgz3chnpwdv0ss1zngfhamuwlwq0ug91afb0se5qtxfgakpozhn0nfrqz3ljdk9oynnwz1e5bwd0nnrimxb4axrst2tlqu45wgptuhzkvkhwdhbnexe1ctbpsgg1mjzlwxjfs1vulugwohcyvf9zbmstruhns2t3dlz2udlcz0zsahoxmkzvswzfvkhirlnuzklst3jlvhh1bmznz0g3yw",
+      "headline": "Eagles add 2027 Las Vegas shows at The Sphere as ticket prices drop",
+      "source": "USA Today",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcWtjaVMzdVI4aWw4MU5wRW5QM1RYVTdQcmdWLW12bU11Z3BydldqWTVaQXU4MEt0ZGZ3cHNPWDV0SS1ZNGFhamUwLWQ0UG91aFB0SE5QTXFGakpoZHN0NFRqZ3lJdk9OYnNWZ1E5bWd0NnRIMXB4aXRsT2tLQU45WGptUHZKVkhWdHBneXE1cTBPSGg1MjZLWXJfS1VULUgwOHcyVF9ZbmstRUhNS2t3dlZ2UDlCZ0ZSaHoxMkZVSWZFVkhIRlNuZklST3JlVHh1bmZNZ0g3Yw?oc=5",
+      "take": "Eagles add 2027 Las Vegas shows at The Sphere as ticket prices drop USA Today",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.511,
+      "published": "2026-12-17T11:53:00+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmiogfbvv95cuxovfywuxbtnu0zmje1ovljb1ncq3j3b0hadk9tuznmv0l2ce1kuzbnlxdosgvyzjnxow9pzvpdnlfnu0zjmde0wgnasfrgdzj3wl9ucgv3cflhz3z4d0lpcy14n0p6ctnkyunqu0dvqu9itlfis3hpd0lnwwppsu5ms1vitnm3ytu0rup5zlllnwf1y0lftnhlvedknwvqumjhv2c",
       "headline": "Immersive Arte Museum opens first California location Thursday in Santa Monica",
       "source": "Santa Monica Daily Press",
@@ -521,6 +647,20 @@
       "added": "2026-12-16T21:26:58.589162+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmizgfbvv95cuxplwq4yuy3rljxegdjrhrurnzsbju1ztzpy0fpcjh6c1ntsdqystzgnxbcbjlkblhqsglpzxqxufnktzduoe53odhtevjfyjh4vljrohz6mdatbg8xctrpmvjonfp3uullbujbtw9wsvjweezlcmfsx1vrzmc0m092rm9cvhrum0lure9tzuw3uuhubxbnr3jwdzrpehzinf9jqtg1bzhllwnfemxxn2joyutsntrzmxexrtdtwhjmuy1wyxvbrzfhzedssvqxdw",
+      "headline": "Artist Kat Perkins aims to disgust with her installation at Cheerleader Gallery",
+      "source": "Dallas Observer",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLWQ4YUY3RlJxeGdJRHRuRnZsbjU1ZTZpY0FPcjh6c1NTSDQySTZGNXBCbjlkblhqSGlPZXQxUFNKTzdUOE53ODhTeVJFYjh4VlJrOHZ6MDAtbG8xcTRpMVJONFp3UUlLbUJBTW9WSVJWeEZLcmFSX1VrZmc0M092Rm9CVHRUM0lURE9TZUw3UUhUbXBNR3JwdzRPeHZiNF9JQTg1bzhlLWNfemxxN2JOYUtSNTRzMXExRTdtWHJmUy1wYXVBRzFhZEdsSVQxdw?oc=5",
+      "take": "Artist Kat Perkins aims to disgust with her installation at Cheerleader Gallery Dallas Observer",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.351,
+      "published": "2026-12-16T16:40:28+00:00",
+      "added": "2026-12-19T17:23:53.626233+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmipwfbvv95cuxqsljtt3nanxzycge0wwlgn09oywq0oui4og9cx242mjvtczzkvlvzvxnonlv6rjnyaznlcxlpc0juneg5wfbun1riqtzvmhrluhrmwu0xcg1qntq1bdexvwn5mkxqwljar2zzrvjtvjn5tdvzvxnxufrlzejcyu9oaupuovblagvqlv9xdgppnnkyqujyse53uwjtzmv3q1vroe5xwup4aw",
       "headline": "A Second Sphere Could Be Coming to the US, and It’s Nowhere Near Las Vegas",
       "source": "American Songwriter",
@@ -701,146 +841,6 @@
       "score": 0.383,
       "published": "2026-12-16T12:37:28+00:00",
       "added": "2026-12-16T21:26:58.589162+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmivwfbvv95cuxoufvfqjjltujobm5mvwstyu5qx3rwunz4alptctvwm0dqnnfkcg1abdmtzfhlbzmxcvlyewvdsmztaxjqazrhbfrvddbdellrrlo3zdn5eefkc21fqnh4oen5vm1wr0pgd0pmu2v2skizcg04ehzhtdlhmtltrmvowfdxd3zxr1vpsdvkutzttezxduoza2rny0nsehztcg9rq0pxlxzzqjlbmjdoaek5yuk0txzjs2nmdvncqmlizw",
-      "headline": "Guests Switched Phones at This Immersive Samsung Experience",
-      "source": "BizBash",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUFVFQjJLTUJObm5MVWstYU5qX3RWUnZ4alptcTVWM0dqNnFkcG1abDMtZFhlbzMxcVlYeWVDSmZtaXJqazRhbFRvdDBDellrRlo3ZDN5eEFKc21FQnh4OEN5Vm1wR0pGd0pMU2V2SkIzcG04eHZhTDlhMTltRmVOWFdxd3ZxR1VPSDVkUTZtTEZxdUoza2RNY0NseHZtcG9rQ0pXLXZzQjlBMjdOaEk5YUk0TXZJS2NMdVNCQmlIZw?oc=5",
-      "take": "Guests Switched Phones at This Immersive Samsung Experience BizBash",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.527,
-      "published": "2026-12-16T09:23:50+00:00",
-      "added": "2026-12-16T21:26:58.589162+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmi6afbvv95cuxonlb4ckdmagm5wtbsow1cnk1ormtgd2h0rmxvyvdosur0dwftalm1ow5um3zsnnd2dkc3djhxrehwyudxrnlumuq3cm9tzmw1mmhfnwvbtgnwegv2cjdfu1fhluwwsnzmdkpdshhpnu9mvwntu3dqcwpicdnlq0vst05yzmfatw1boxmxanvjsnz1dtgwtznqyvjlblazqzluu2phn0y3b1d0tjrmx0jnwjvlmfoywhhss1atvm1ka0fwt1i4tndrs2drnnblsjbgvzvpauzkr2loqzhxck9iwevyues3mhpq",
-      "headline": "Real-time (Graphics and Video) Rendering Solutions Market Size to Reach USD 18.88 Billion by 2036",
-      "source": "EIN News",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONlB4ckdMaGM5WTBSOW1CNk1ORmtGd2h0RmxVYVdoSUR0dWFTalM1OW5uM3ZsNnd2dkc3djhXREhwYUdxRnlUMUQ3cm9TZmw1MmhFNWVBTGNWeGV2cjdfU1FHLUwwSnZMdkpDSHhpNU9MVWNtU3dqcWpIcDNlQ0VsT05yZmFaTW1BOXMxanVjSnZ1dTgwTzNqYVJLblAzQzluU2pHN0Y3b1d0TjRMX0JnWjVLMFoyWHhSS1AtVm1ka0FWT1I4TndRS2drNnBLSjBGVzVPaUZKR2loQzhXck9IWEVYUEs3MHpq?oc=5",
-      "take": "Real-time (Graphics and Video) Rendering Solutions Market Size to Reach USD 18.88 Billion by 2036 - Analysis by TMR EIN News",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.357,
-      "published": "2026-12-16T07:33:00+00:00",
-      "added": "2026-12-17T18:07:48.081268+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmi2wfbvv95cuxozjnrcxo1a3fnsjjgsg83dwrtqutdady0blnpahrizhdwswq4mvvmtwtusupxwgl6tdjhzwtvyxvqn1njnwqwefa2y202q0xpt1vawedwswnnnjryww9dmufkutrzbw9xbg9cd29kdknjzwvzcwitzwpswudbx1pledzknu1dnwjinzd3mfllewjcufvua1rcczbty2fntmdxctfitji2sja3suwyy1zprw0yefjddhq4alzzzy1ibhhrwm5juwzpm1r1bmjfrgnuyl9dmhbvznjbc2m",
-      "headline": "Kavita Chaturvedi announced Jury President for e4m Experiential Marketing Awards 2026",
-      "source": "Exchange4Media",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjNrcXo1a3FNSjJGSG83dWRTQUtDaDY0blNPaHRIZHdwSWQ4MVVMTWtuSUpxWGl6TDJHZWtvYXVqN1NJNWQweFA2Y202Q0xPT1VaWEdwSWNNNjRyWW9DMUFKUTRzbW9XbG9Cd29KdkNJZWVzcWItZWpsWUdBX1pleDZkNU1DNWJiNzd3MFlLeWJCUFVUa1RCczBtY2FnTmdxcTFITjI2SjA3SUwyY1ZpRW0yeFJDdHQ4alZzZy1IbHhrWm5jUWZPM1R1bmJFRGNUYl9DMHBVZnJBc2M?oc=5",
-      "take": "Kavita Chaturvedi announced Jury President for e4m Experiential Marketing Awards 2026 Exchange4Media",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.378,
-      "published": "2026-12-16T02:32:42+00:00",
-      "added": "2026-12-16T21:26:58.589162+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiy0fvx3lxte9qeuexywvdblztm3vsoeu5lwriyw93nevtnf85uk1oszlqtnhvm3fkexhzuzhmcwrsymjix0yyoglivxzwdmjevedosfzqlwwxlws4u2hnahjklvm0degzzmnqzw",
-      "headline": "A free winter festival with live music and an eight-foot-tall interactive art piece is coming to Calgary",
-      "source": "curiocity.com",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QeUExYWVDblZtM3VSOEU5LWRIYW93NEVTNF85Uk1oSzlQTnhVM3FkeXhZUzhMcWRsYmJiX0YyOGlIVXZWdmJEVEdoSFZqLWwxLWs4U2hNaHJkLVM0dEgzZmNQZw?oc=5",
-      "take": "A free winter festival with live music and an eight-foot-tall interactive art piece is coming to Calgary curiocity.com",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.324,
-      "published": "2026-12-16T01:32:12+00:00",
-      "added": "2026-12-17T18:07:48.081268+00:00"
-    },
-    {
-      "key": "https://www.bizbash.com/experiential-marketing/inside-mcdonalds-nostalgia-fueled-home-alone-pop-up",
-      "headline": "How McDonald’s Made Subtle Branding Work at Its ‘Home Alone’ Pop-Up",
-      "source": "BizBash",
-      "link": "https://www.bizbash.com/experiential-marketing/inside-mcdonalds-nostalgia-fueled-home-alone-pop-up",
-      "take": "The fast-food giant let the beloved holiday movie steal the show at an immersive Toronto pop-up, where clever design details encouraged guests to discover the…",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "core",
-      "geo": false,
-      "score": 0.599,
-      "published": "2026-12-15T22:48:58+00:00",
-      "added": "2026-12-16T06:12:07.122257+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmi6gfbvv95cuxnswxirthqaurfyvhou3p0ew0xa0szsmw4zc1aburibv9nyzfpn0dscenzu19tm2n6mlruuth1suv6sms3ovvma1hxbexrbv9ltxpkmxpraw9lclplanzbsmyyx1dfaejyt01iullwvkdjnhlbn1azb01kbhdzdfjrewy0bjzmwu1zzdi4x0vizhniog82mmltvlnlqmrkduddetdiwxzxbjrjzmk5y0nvrlzsb0lyt1c1slbiywzvtnowwetsm2xhdkzhake1smfbb2mtbe1um3btbvprvljreu84rwhlow1pdfe",
-      "headline": "Hovercraft Ventures Acquires Onepointfive, Expanding Its Global Creative And Experiential Platform Across Europe and the Middle East",
-      "source": "Roastbrief US",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSWxIRThQaURFYVhOU3p0eW0xa0szSmw4ZC1abURIbV9NYzFpN0dscENzU19tM2N6MlRUUTh1SUV6Sms3OVVma1hxbExrbV9lTXpKMXpraW9lclpLanZBSmYyX1dFaEJyT01IUllwVkdjNHlBN1Azb01KbHdzdFJreWY0bjZMWU1ZZDI4X0VIZHNiOG82MmlTVlNlQmRkdUdDeTdIWXZXbjRjZmk5Y0NVRlZsb0lYT1c1SlBIYWZVTnowWEtSM2xhdkZhakE1SmFBb2MtbE1uM3BTbVpRVlJreU84RWhlOW1pdFE?oc=5",
-      "take": "Hovercraft Ventures Acquires Onepointfive, Expanding Its Global Creative And Experiential Platform Across Europe and the Middle East Roastbrief US",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.382,
-      "published": "2026-12-15T18:09:54+00:00",
-      "added": "2026-12-16T06:12:07.122257+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmitwfbvv95cuxqmg5dnzdfugzizlnfbws0ogvpbfzisv9ez2i5qvbndhjbzxhauezxmth3t2nrdutqywlwmvb3uevuyva5qnflslhkrzfrwtvbvetym0l6qzrtalnivm9ncho0slvqdtjknnjouffuemrpsndit1zilv9tazdsaev0zufpzthtn0hhdffha1boc0o4tdgwnfnbrhhfmlpxoxlwt1cwatjjb21svglqcejycmnkag5tutq",
-      "headline": "How global and homegrown brands are bringing experiential marketing to life at Sole DXB 2026",
-      "source": "Campaign Middle East",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMG5DNzdfUGZiZlNfbWs0OGVpbFZiSV9EZ2I5QVBndHJBZXhaUEZXMTh3T2NRdUtqYWlwMVB3UEVuYVA5QnFlSlhKRzFRWTVBVEtyM0l6QzRtalNIVm9ncHo0SlVqdTJKNnJoUFFuemRpSndiT1ZiLV9TazdSaEV0ZUFpZThtN0hHdFFHa1BOc0o4TDgwNFNBRHhFMlpXOXlwT1cwaTJjb21sVGlqcEJycmNKaG5TUTQ?oc=5",
-      "take": "How global and homegrown brands are bringing experiential marketing to life at Sole DXB 2026 Campaign Middle East",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.411,
-      "published": "2026-12-15T17:01:50+00:00",
-      "added": "2026-12-16T06:12:07.122257+00:00"
-    },
-    {
-      "key": "https://www.adweek.com/agencies/devotion-million-investment-vmg",
-      "headline": "Creator Marketing Firm Devotion Lands $6M From VMG as ARR Passes $15M",
-      "source": "Adweek",
-      "link": "https://www.adweek.com/agencies/devotion-million-investment-vmg/",
-      "take": "The creator marketing startup, led by Parade founder Cami Tellez, raised additional seed funding from the CPG investor behind Kind and Spindrift.",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "rotate",
-      "geo": false,
-      "score": 0.353,
-      "published": "2026-12-15T09:00:00+00:00",
-      "added": "2026-12-16T06:12:07.122257+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmivgfbvv95cuxnr1pysvqwmhdks2jrq2vmwdjnqzbnyvfgwjiwnm5dutnzcjvyovowewe3ow4wotdyb1nqc3vxexu3ohc5bdrltkvunuwzx0frs2jxajrmnfzovutot1fqvny1mu55tv9slulnzelwddvznlf0ri0xqmnyvjbydjlys1z1ynrsu0nadnetanfytwl1x0turwxjmtm1lw9pql9ynv9unjbnmlpsx3f2qvhkbtlodg5pzfbqnfdqrhf3",
-      "headline": "Stagwell Acquires 'Envy Create,' Bulks Up Experiential 12/09/2026",
-      "source": "MediaPost",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR1pYSVQwMHdkS2JrQ2VmWDJNQzBnYVFGWjIwNm5DUTNzcjVYOVoweWE3OW4wOTdyb1Nqc3VxeXU3OHc5bDRlTkVUNUwzX0FRS2JXajRmNFZOVUtOT1FQVnY1MU55TV9sLUlnZElWdDVzNlF0Ri0xQmNyVjBydjlyS1Z1YnRSU0NadnEtanFyTWl1X0tURWxjMTM1LW9PQl9yNV9uNjBnMlpsX3F2QVhkbTlOdG5PZFBQNFdqRHF3?oc=5",
-      "take": "Stagwell Acquires 'Envy Create,' Bulks Up Experiential 12/09/2026 MediaPost",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.388,
-      "published": "2026-12-15T07:01:25+00:00",
-      "added": "2026-12-17T18:07:48.081268+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiwgfbvv95cuxodmllsmttnxnvwuj0uzbsd3nimtrzb1fmsxuxdui2murtuefoau9aswpbdlvsveprcde2b19zdjyzotnmnv84c002uwnvngr0wlvpmlj0m19frkhsngrdymxnzhhst0vlclnewjewrvuywtblsllktmnszxjlbtfvvc1ts1h5tde2amvhtfzutufwa2q1vg10be5logr6bxroq0fquxbxeeewm3bfme1ddwzqavd1rnrsumlrnflwlxp3qq",
-      "headline": "Buying Advice: Spending the sustainability savings – LED’s efficiency paradox",
-      "source": "AV Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdmllSmtTNXNvWUJ0UzBSd3NiMTRzb1FmSXUxdUI2MURtUEFOaU9aSWpBdlVsVEprcDE2b19ZdjYzOTNMNV84c002UWNvNGR0WlVPMlJ0M19fRkhSNGRDYmxnZHhsT0VlclNEWjEwRVUyWTBLSllKTmNsZXJlbTFvVC1TS1h5TDE2amVhTFZuTUFwa2Q1VG10bE5LOGR6bXRoQ0FqUXBXeEEwM3BFME1DdWZQaVd1RnRsUmlrNFlwLXp3QQ?oc=5",
-      "take": "Buying Advice: Spending the sustainability savings – LED’s efficiency paradox AV Magazine",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.372,
-      "published": "2026-12-15T06:16:32+00:00",
-      "added": "2026-12-16T06:12:07.122257+00:00"
     }
   ]
 }
