@@ -1,7 +1,49 @@
 {
-  "generated": "2026-12-19T17:23:53.626233+00:00",
+  "generated": "2026-12-20T17:32:59.856303+00:00",
   "count": 60,
   "signals": [
+    {
+      "key": "https://news.google.com/rss/articles/cbmiywfbvv95cuxpczvgefrivg5qrzq3cw9wytdvuxnvlxngeeg5uldhwxflbg1pzervmvfcr1rmofnoznncb2dzwke0rkv3wgqyczrizk9syuu5rmtqenywqmp4vvrkv1k3ugrkqvpoexzume9hsw5oedvjmfrjqzcwue1ldkj1a2pruuhiyxkxmmthdejucgdfqvj5b3lyn1hyqznizk5ubwz1de1usncwrdk1bdftuvzjegjnxzg2bvpwdkc4yzdcau9kqthuawrcdlbhtq",
+      "headline": "Edinburgh’s Hogmanay announces new Castle Rock projection mapping for Midnight Moment as part of Innovate Funding",
+      "source": "North Edinburgh News",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPczVGeFRiVG5QRzQ3cW9WYTdvUXNVLXNGeEg5UldhWXFlbG1pZERvMVFCR1RMOFNOZnNCb2dzWkE0RkV3WGQyczRiZk9SYUU5RmtQenYwQmp4VVRKV1k3UGRkQVpoeXZUME9hSW5oeDVJMFRjQzcwUE1ldkJ1a2prUUhIYXkxMmtHdEJucGdFQVJ5b3lyN1hYQzNIZk5ubWZ1dE1uSncwRDk1bDFtUVZJeGJNXzg2bVpwdkc4YzdCaU9KQThUaWRCdlBhTQ?oc=5",
+      "take": "Edinburgh’s Hogmanay announces new Castle Rock projection mapping for Midnight Moment as part of Innovate Funding North Edinburgh News",
+      "cat": "Interactive",
+      "token": "interactive",
+      "tier": "query",
+      "geo": false,
+      "score": 0.538,
+      "published": "2026-12-20T13:00:00+00:00",
+      "added": "2026-12-20T17:32:59.856303+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmibkfvx3lxte14q09wrtz0uvlmr0rbtva3slnlsexvbfjuve5fbtdqrghqrzawr1leewqzag94re14d1vucxpmckhwbwxirk9ntw1iaezmoeq3q2swu2ppqu9irunevwk0bdnbazbuvnlinxdsdlr3",
+      "headline": "Maryland’s First Virtual Production Stage Opens",
+      "source": "TechnoSports Media Group",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Q09wRTZ0UVlMR0RBTVA3SlNLSExVbFJuVE5fbTdqRGhqRzAwR1lEeWQzaG94RE14d1VUcXpMckhwbWxiRk9NTW1iaEZMOEQ3Q2swU2pPQU9IRUNEVWk0bDNBazBUVnlINXdsdlR3?oc=5",
+      "take": "Maryland’s First Virtual Production Stage Opens TechnoSports Media Group",
+      "cat": "CGI & VFX",
+      "token": "cgi",
+      "tier": "query",
+      "geo": false,
+      "score": 0.5,
+      "published": "2026-12-20T10:13:05+00:00",
+      "added": "2026-12-20T17:32:59.856303+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmifefvx3lxte5pqjhdv21tbmhzetbtyjlmdhhpvjjybtvzrhvcm01pttz2mndnumqtdgjrsm9oclbxvxzlzvl6mldmrllun2rxtejfrxlubxdlrvngnxdqugx2wfbedth5dgpjrfhlu1fxavpgqvdqwl8yvmpvx2zzrutan3u",
+      "headline": "P!NK Announces Nine-Show Sphere Residency in Las Vegas for 2027",
+      "source": "TicketNews",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PQjhDV21TbmhZeTBTYjlmdHhpVjJYbTVZRHVCM01pTTZ2MndnUmQtdGJrSm9oclBXVXZlZVl6MldMRllUN2RXTEJfRXlubXdlRVNGNXdQUGx2WFBEdTh5dGpJRFhlU1FxaVpGQVdqWl8yVmpVX2ZZRUtaN3U?oc=5",
+      "take": "P!NK Announces Nine-Show Sphere Residency in Las Vegas for 2027 TicketNews",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.4,
+      "published": "2026-12-19T19:16:16+00:00",
+      "added": "2026-12-20T17:32:59.856303+00:00"
+    },
     {
       "key": "https://news.google.com/rss/articles/cbmirgfbvv95cuxpb045nmpvsnlfc1hosgw3enpbutblow5zvkncq1gtsfbdtgp5zvpvbnpwtgmyofrcetbrufhudhl4vfrkchbryvlws3jotlppeg5xtflhbgjjctlnlwpjanj6z1htzg5jvc1vwjmzuujym3rnnjznsm1lrzywveheqwvpwenqxzj2strkdta0uvj2a3jwm004nmk5z1zadzj1bxbhadbjvljvuuvsngc",
       "headline": "TAFE NSW launches virtual production studio at St Leonards campus",
@@ -409,6 +451,20 @@
       "added": "2026-12-18T17:55:57.415778+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmiowfbvv95cuxqmdvqn3jzzgp0zk1wy091q1lcqzgycjdzykp3senhqngxu2z0qvhkwgjbwmftuzh0qnrodc13tfawzgjfag5zejvjejvjnm1yoeduunnkykrqdwhan0dirmzwyu8zcnqyzmrimglnc0xtdy0ynziztlb1u1v0ufzyrlbzxzvvaeo4uez0tmnwnvazlunfswriwfhhyxatwlntam1z",
+      "headline": "Top Celebrity-Led Brands That Made Headlines in 2026",
+      "source": "Indian Retailer",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMDVqN3JzZGp0Zk1wY091Q1lCQzgycjdZYkp3SENhQngxU2Z0QVhkWGJBWmFTUzh0QnROdC13TFAwZGJFaG5ZejVjejVJNm1YOEduUnNkYkRqdWhaN0dIRmZWYU8zcnQyZmRIMGlNc0xTdy0yNzIzTlB1U1V0UFZYRlBZXzVVaEo4UEZ0TmNWNVAzLUNfSWRIWFhhYXAtWlNtam1Z?oc=5",
+      "take": "Top Celebrity-Led Brands That Made Headlines in 2026 Indian Retailer",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.31,
+      "published": "2026-12-17T12:57:08+00:00",
+      "added": "2026-12-20T17:32:59.856303+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmicefvx3lxte1vc1b6wwtwrtruutjyqk5drwztt0didmlmrgh0ejutlxk5ohffshjxtlhiwvphvgzwtzncmv9tt2pdy0zrc0hovmpjalr2zhhyqlhjsuwyr2psejdrc3jxegppsghtrux0rvnuovbxoek",
       "headline": "Innovation in immersive experience at the Festival of Innovation",
       "source": "Blooloop",
@@ -435,6 +491,20 @@
       "score": 0.385,
       "published": "2026-12-17T12:40:46+00:00",
       "added": "2026-12-17T18:07:48.081268+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmisafbvv95cuxqakhblvpsq1buav9vn21izfzqchzkb0f4bvrdm0pgduvunnu4nkxaag9hek5bnwlnlte2wgjinl8ynu5tclyxowtluhf0c2fhz2l1cxezb0y4qwv4c1blze1pugzhztcysjvhd3fex2prekzfwg1vy29irtbsdu9fcehtve9gnk1fdnjxcwfwohluttrjywjqymlgmu9xnjfqcvfnmjrkykt5rdzmyu9zzw",
+      "headline": "US-based Hovercraft Ventures acquires London and Dubai experiential agency onepointfive",
+      "source": "Campaign Middle East",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQakhBLVpsQ1BUaV9vN21iZFZQcHZKb0F4bVRDM0pGdUVuNnU4NkxaaG9Hek5BNWlNLTE2WGJINl8yNU5tclYxOWtLUHF0c2FHZ2l1cXEzb0Y4QWV4c1BlZE1PUGZhZTcySjVhd3FEX2pRekZFWG1vY29iRTBsdU9FcEhTVE9GNk1FdnJXcWFwOHlUTTRjYWJQYmlGMU9XNjFqcVFNMjRkYkt5RDZMYU9ZZw?oc=5",
+      "take": "US-based Hovercraft Ventures acquires London and Dubai experiential agency onepointfive Campaign Middle East",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.411,
+      "published": "2026-12-17T12:19:18+00:00",
+      "added": "2026-12-20T17:32:59.856303+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmiogfbvv95cuxqdgxnvmzhvfz2s2prbwfimtfavxvuwhnryxh0avnbmlnvmek1a1roovbzvvnkaw4wdva5mmzpngsydefsqtdqu1dhvc1rvg9lt19qmwvpwm5nznr5al9jr2vwvfz3tjvtwe5uv3q4z0xdem5oagjuyww4t0xbazk3aljmn3e4umh6ofnbmwnzaflvemxlsljsmtrweklzy1y5wke",
@@ -491,6 +561,20 @@
       "score": 0.4,
       "published": "2026-12-17T11:00:00+00:00",
       "added": "2026-12-17T18:07:48.081268+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmiskfvx3lxte1ycfrvnvj5vdntwddks19jbmd6ynv0amm1evh3mg1pdxfndjf2nmiyzldozgdycy1stk16yxlunxzhvenzz1jfmfrn",
+      "headline": "Japan’s Immersive Hokusai Exhibition Makes International Debut at Mercer Labs in New York City on December 10",
+      "source": "Cinema Daily US",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YcFRVNVJ5VDNTWDdKS19jbmd6YnV0amM1eVh3MG1PdXFndjF2NmIyZldOZGdycy1STk16YXlUNXZhVENzZ1JFMFRn?oc=5",
+      "take": "Japan’s Immersive Hokusai Exhibition Makes International Debut at Mercer Labs in New York City on December 10 Cinema Daily US",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.418,
+      "published": "2026-12-17T10:39:58+00:00",
+      "added": "2026-12-20T17:32:59.856303+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmikwfbvv95cuxqtfu5dmv2cuvqmjrcbev3c1nfcm81ttbhvf93wk1xdnrtd0vkz1hpqkftbgthslplx25jytlitgnsnvfmbkqtme1xdeluympommjdm0dou1ztm2pomlpybljrvmg4vc1drdzmcjdrnzdys01ramk4ylzxoffdwdlat3vcefj5v0tsbeqtvgvzrl9jmvu",
@@ -756,90 +840,6 @@
       "geo": false,
       "score": 0.408,
       "published": "2026-12-16T15:20:00+00:00",
-      "added": "2026-12-16T21:26:58.589162+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiywfbvv95cuxqbwphoe5pcnztenj3ady1r2tktgp1anl2rtf5t2homulkejbirznlchlvngu3c0dndw1oejzqvlb2vmtswwhfdmhkrzg1nkjqugduwddvnthtdzvzyjv5ytlnsxdfttvbq3vnywjqekc0ofnsmne1bdvuyvpleeg2s0yzmxpuze5ztuz2c01oavlbm0x4dhkyafpstevpqwo2ugp1befhalvrq3zrsnzoegj6rzviclf3c0fdtvhttgraafzjnewtvfflna",
-      "headline": "Sphere sets its sights on Universal Epic Universe with plans for Orlando venue",
-      "source": "WKMG",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbWphOE5pcnZtenJ3aDY1R2tKTGp1anl2RTF5T2hoMUlkejBiRzNLcHlvNGU3c0dndW1OejZQVlB2VmtsWWhfdmhKRzg1NkJqUGdUWDdVNThTdzVzYjV5YTlNSXdFTTVBQ3VnYWJqekc0OFNSMnE1bDVUYVpleEg2S0YzMXpuZE5zTUZ2c01oaVlBM0x4dHkyaFpSTEVPQWo2UGp1bEFHalVRQ3ZrSnZOeGJ6RzViclF3c0FDTVhtTGRaaFZjNEwtVFFlNA?oc=5",
-      "take": "Sphere sets its sights on Universal Epic Universe with plans for Orlando venue WKMG",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.459,
-      "published": "2026-12-16T15:03:03+00:00",
-      "added": "2026-12-16T21:26:58.589162+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiuwfbvv95cuxpsjgzc2n2se5ucduzaju2yw5xwfluczlyuzftvwyyc0trlxdiwxa5wjvietffdha5n2zbbudwww5hbzjsmvbhzxpktxzlejnowwlzogstrf9wt21ja1lhmexwltzwae52ckl5bwdjufjxvfv4ruvjagjyddatcwjrql9kqwjweldvqlzgufkzmdhkogjewxh6t0pjogjsdnryx3v3oxvodhhrted3cm9funzptxrjunbuuhj3",
-      "headline": "Orlando getting its own version of Las Vegas' Sphere near Epic Universe",
-      "source": "Florida Today",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSjgzc2N2SE5UcDUzajU2YW5XWFluczlYUzFtVWYyc0trLXdiWXA5WjVieTFfdHA5N2ZBbUdWWW5hbzJSMVBHZXpkTXZLejNOWWlZOGstRF9wT21Ja1lHMExWLTZWaE52ckl5bWdJUFJxVFV4RUVJaGJydDAtcWJrQl9kQWJWeldvQlZGUFkzMDhKOGJEWXh6T0pjOGJsdnRYX3V3OXVodHhrTEd3cm9FUnZPTXRjUnBuUHJ3?oc=5",
-      "take": "Orlando getting its own version of Las Vegas' Sphere near Epic Universe Florida Today",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.407,
-      "published": "2026-12-16T14:23:00+00:00",
-      "added": "2026-12-16T21:26:58.589162+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmimafbvv95cuxpwjrjuhbhtvmzqny4bungzha2rvptzex1x1l3q2zqr0dxuek1evutuzz5rlp2twrzs2ctykztufzfsunubjntzexcbjc2rklhm0g5zghga3q0sfvzcfppb19idg1usg9fbkjwrlzzz0fqatlrx25rqvvpovrtywpuae5otnrir2vqavuzuxi0ae9veehvz1neyq",
-      "headline": "New Version of Las Vegas Sphere Will Come to Orlando",
-      "source": "TODAY.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjRJUHBHTVMzQnY4bUNGZHA2RVpTZEx1X1l3Q2ZqR0dXUEk1eVUtUzZ5Rlp2TWRZS2ctYkZtUFZfSUNubjNTZExCbjc2RklhM0g5ZGhGa3Q0SFVzcFppb19idG1uSG9FbkJwRlZZZ0FqaTlRX25RQVVpOVRtYWpuaE5OTnRiR2VqaVUzUXI0aE9VeEhVZ1NEYQ?oc=5",
-      "take": "New Version of Las Vegas Sphere Will Come to Orlando TODAY.com",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.434,
-      "published": "2026-12-16T13:52:07+00:00",
-      "added": "2026-12-16T21:26:58.589162+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmitwfbvv95cuxnngxud0tyu1fcdmw5ymlpmuroakxbruhoy3vkcu5srthnv3c3egpkrmres1jjmtnlm0fqeew4zffzr0vnbmftbglfumhwee1ncnitngdacgxntwjscdnnrhnirjnzcu9mnjv3vhz3ouvttjkzdmzbd2k0qme1ykjcmhbddefczwu2u0lsewnna2nls05oevnnekt5merwmkrsti15tvhfx3fszu9qx2jjn0izwwhnn2s",
-      "headline": "Las Vegas Sphere to be joined by twin venue in Florida’s tourism capital",
-      "source": "Las Vegas Review-Journal",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGxUd0tyU1FCdmw5YmlPMURoakxBRUhOY3VKcU5sRThNV3c3eGpkRmRES1JJMTNlM0FQeEw4ZFFzR0VNbmFtbGlfUmhweE1ncnItNGdacGxNTWJScDNNRHNiRjNzcU9mNjV3VHZ3OUVTTjkzdmZBd2k0QmE1YkJCMHBDdEFCZWU2U0lseWNNa2NlS05oeVNnekt5MERWMkRSTi15TVhFX3FsZU9QX2JJN0IzWWhNN2s?oc=5",
-      "take": "Las Vegas Sphere to be joined by twin venue in Florida’s tourism capital Las Vegas Review-Journal",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.464,
-      "published": "2026-12-16T13:00:45+00:00",
-      "added": "2026-12-16T21:26:58.589162+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmingfbvv95cuxqvfl3vjdud001m2rpqmpsynrumnjlsuy2wku5dtjfcfphwdqwohztqxjiwnryqvrknnfyn0i3cdvxr0s0z3phnkxxdly4bhzpqtzjbvnlrgpqwgvzmjzfv1farudhvxcwvwe5sjfkek8xedz4bdbtm1zicnnzay1rnmzrv1vvalvqstf6vlhut1bonutfahpsmufrcfhuqq",
-      "headline": "Universal and Las Vegas Sphere group proposes new venue near Epic Universe",
-      "source": "The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFl3Vjdud001M2RpQmpSYnRUMnJlSUY2WkU5dTJfcFphWDQwOHZtQXJIWnRyQVRKNnFYN0I3cDVxR0s0Z3phNkxxdlY4bHZPQTZjbVNLRGpqWGVzMjZfV1FaRUdHVXcwVWE5SjFKek8xeDZ4bDBTM1ZIcnNzay1rNmZrV1VvalVQSTF6VlhUT1BoNUtfaHpSMUFrcFhUQQ?oc=5",
-      "take": "Universal and Las Vegas Sphere group proposes new venue near Epic Universe The Business Journals",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.475,
-      "published": "2026-12-16T13:00:00+00:00",
-      "added": "2026-12-17T18:07:48.081268+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiowfbvv95cuxqn2rylxpaz2hqlwlfmw5vsjhpekuwdvg2nkvqx2nws19rv2fsqxbzdelhrfgxdzhzx1fmelp6ujb0nlb1yxhommc4re9hqu5ybhn2cw5fuvf5x0rxa1v6dvrpne50u0jomxrnyuxuewr3utltdv83m1fkqlhyu1bczuxetwj6t2jtout5unryohi4qzjlmvdrum5snxlasfc2nevr",
-      "headline": "It’s Been (Another) Good Year for… Experiential Marketing — LBB",
-      "source": "LBB - Little Black Book",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN2RYLXpaZ2hqLWlfMW5vSjhpekUwdVg2NkVqX2NWS19rV2FsQXBZdElhRFgxdzhzX1FMelp6UjB0NlB1YXhoMmc4RE9HQU5YbHN2cW5FUVF5X0RXa1V6dVRpNE50U0JoMXRnYUxueWR3UTltdV83M1FKQlhyU1BCZUxETWJ6T2JtOUt5UnRyOHI4QzJLMVdrUm5sNXlaSFc2NEVr?oc=5",
-      "take": "It’s Been (Another) Good Year for… Experiential Marketing — LBB LBB - Little Black Book",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.383,
-      "published": "2026-12-16T12:37:28+00:00",
       "added": "2026-12-16T21:26:58.589162+00:00"
     }
   ]
