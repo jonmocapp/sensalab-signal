@@ -822,6 +822,24 @@ Summary: The news is not a phone launch.
 Why it matters: It signals a product-trial activation built around a behavioral metaphor and a real device swap, where the hands-on trial, not the set, is the central mechanic.
 Takeaway: Build the trial into the guest journey as a mechanic, not a demo station: take the old behavior away, hand over the new device, and give the rooms something for it to do.
 
+### One team producing two world premieres in a day signals in-house fabrication as the hedge
+https://signal.sensalab.io/article-two-world-premieres-in-a-day-signals-in-house-fabrication.html
+Summary: The news is not the double booking.
+Why it matters: It signals that control of in-house design and fabrication, not crew headcount, is what lets a producer run concurrent, high-stakes events without one failure cascading into the other.
+Takeaway: Plan concurrent events as one resource pool - one fabrication calendar, one inventory, one crew roster - and keep enough building in-house that a postponement is a reschedule, not a renegotiation.
+
+### Disney turning film partners into buildable worlds signals IP as an experiential surface
+https://signal.sensalab.io/article-avengers-doomsday-partners-signal-ip-as-experiential-surface.html
+Summary: The news is not the size of the roster.
+Why it matters: It signals IP partnerships shifting from co-branded logos to buildable worlds, where the reusable asset is a reconstructable fragment of the fiction a fan can enter.
+Takeaway: Scope an IP deal around the buildable fragment it unlocks - a character, location, prop or material - and design the touchpoint so the fan is inside the fiction, not beside its logo.
+
+### Nourry embedding new work into a museum's own pedestals signals the collection as set
+https://signal.sensalab.io/article-nourry-embedding-into-museum-pedestals-signals-collection-as-set.html
+Summary: The news is not the trompe l'oeil.
+Why it matters: It signals venue-native curation, where an existing collection and its architecture are treated as the set and a light-touch intervention reframes what is already there.
+Takeaway: Treat an existing venue and its contents as material: find the smallest repeated intervention that reframes the space rather than shipping in a set that ignores it.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
