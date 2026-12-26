@@ -1,7 +1,35 @@
 {
-  "generated": "2026-12-25T19:06:46.458379+00:00",
+  "generated": "2026-12-26T17:52:45.641819+00:00",
   "count": 60,
   "signals": [
+    {
+      "key": "https://news.google.com/rss/articles/cbmi9wfbvv95cuxoudi0amx2wegydktfmhhcav9kus0yavvfakpnz3ritjfmcu1qlxnawwvlsl9msnpfz081ogg1tjjvsxrutfvgqu5xv1rtqunhowfqcmc5awr1vjfieln0v0lbrmhwsep0m2r5t3lackdevfjyythlqja3v2lxsw1kcfk1owjrbze2udmybdb3texsqv9tvzvpukdrrxlkr2ftzw5czvy3x1hwbunlbfrttlbxnmtsshfoywuttklnmflrr3rvtjznd2hyq2zevvjfqtfjmuhlwxpzy1bxvdbanjjvlvu4ztbkwkdtuwrvvtrsb2vrdedj0gh8aufvx3lxte82qwriawjmcfm2txlwzhpvtwmtoxpqc3jtovhpy1cys0vwnjlnody1a3y1cxfsyzkwv09wylpprm1kqvraqkrhmxqybmvqb2rfou05lw02rwdhcvbdd053n0vxvmvbvxdawtjbzfjwtnfstuxdclfweddiz294dku2x2zftglammzkclbtndzfnwrolw95vkwzvkrjcdr4nxb3we1nqllzvfzqykxwb2jacdlxt2vaeerxsvcyzmjgy01nltzrznvczjnrq0nway1ss3ndv01uwla4cgrnneuztmv5vdzuahljtnvxvny2mujtbgjmuv9szw9vyq",
+      "headline": "Weekly planner: Festive treats, immersive art installations and a play on the life of Sahir Ludhianvi",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUDI0amx2WEgydktfMHhCaV9KUS0yaVVFakpNZ3RITjFMcU1qLXNaWWVlSl9MSnpfZ081OGg1TjJvSXRUTFVGQU5XV1RtQUNHOWFqcmc5aWR1VjFIelN0V0lBRmhWSEp0M2R5T3lackdEVFJYYThLQjA3V2lXSW1kcFk1OWJRbzE2UDMybDB3TExsQV9TVzVpUkdrRXlKR2FtZW5CZVY3X1hwbUNlbFRTTlBxNmtSSHFOYWUtTklnMFlrR3RVTjZnd2hYQ2ZEVVJFQTFjMUhLWXpzY1BXVDBaNjJvLVU4ZTBkWkdTUWRvVTRSb2VRdEdJ0gH8AUFVX3lxTE82QWRiaWJMcFM2TXlWZHpvTWMtOXpQc3JtOVhpY1cyS0VwNjlnODY1a3Y1cXFsYzkwV09wYlpPRm1KQVRaQkRHMXQybmVqb2RfOU05LW02RWdHcVBDd053N0VxVmVBVXdaWTJBZFJwTnFSTUxDclFweDdiZ294dkU2X2ZFTGlaMmZKclBTNDZfNWROLW95VkwzVkRJcDR4NXB3WE1nQllzVFZQYkxwb2JacDlXT2VaeERxSVcyZmJGY01NLTZRZnVCZjNRQ0NWay1sS3NDV01UWlA4cGRnNEUzTmV5VDZuaHljTnVxVnY2MUJtbGJmUV9SZW9vYQ?oc=5",
+      "take": "Weekly planner: Festive treats, immersive art installations and a play on the life of Sahir Ludhianvi Livemint",
+      "cat": "Interactive",
+      "token": "interactive",
+      "tier": "query",
+      "geo": false,
+      "score": 0.421,
+      "published": "2026-12-26T05:30:05+00:00",
+      "added": "2026-12-26T17:52:45.641819+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmitwfbvv95cuxqoetgbed6se9iwkp5ogp6v082bhoxyjn4zm1ou1dvbf9md1pyr3jprjhyci04emfjvk1kofhhrwzwb0trm1ixaexlef9xtvjmvuvfrzdkukp5rxdioxvnttjgcklwzlvhcmzec0niluhdses2zmhpbtbzx2rodlpoqmdgb184ce9lnv9yb1czznrnttk5u3r1elp2cthooutbt09kvnrstmkxdtfsodrwz2rrafjswvk",
+      "headline": "I really want to go see the new Sphere in Orlando once it is up and running",
+      "source": "Orlando-News.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOEtGbEd6SE9iWkp5OGp6V082bHoxYjN4Zm1OU1dvbF9md1pyR3JpRjhyci04emFJVk1KOFhHRWZwb0trM1IxaExLeF9XTVJmVUVfRzdKUkp5RXdIOXVnTTJGcklWZlVHcmZEc0NiLUhDSEs2ZmhPbTBZX2ROdlpOQmdGb184cE9lNV9yb1czZnRnTTk5U3R1elp2cThoOUtBT09kVnRSTmkxdTFsODRWZ2RraFJsWVk?oc=5",
+      "take": "I really want to go see the new Sphere in Orlando once it is up and running Orlando-News.com",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.402,
+      "published": "2026-12-25T22:55:00+00:00",
+      "added": "2026-12-26T17:52:45.641819+00:00"
+    },
     {
       "key": "https://www.theartnewspaper.com/2026/12/24/digital-art-2026-six-superlatives",
       "headline": "Digital art in 2026 in six superlatives",
@@ -99,6 +127,34 @@
       "score": 0.563,
       "published": "2026-12-24T05:50:11+00:00",
       "added": "2026-12-24T19:18:51.659059+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmiogfbvv95cuxob1nedjbruddunnvluvppcznfems1yvpoqjf2rwnsqlpuvjjgwlheogrkntf5wfrzlwy0eej2cwpwrw5swgnubzj0czbfofnrqzvftffuv05mtehfzmfunucyrddwywzac2mtdwtjywxqrzd5q1p3swnazupmbnhrzvc5n0trthzoclf0rxpvdfmxzvy5dmg3sg81akfjd29lcgc",
+      "headline": "Sphere Revenue Jumps as ‘Wizard of Oz’ Ticket Sales Near 3 Million",
+      "source": "TicketNews",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1NEdjBRUDdUNnVLUVpPczNFems1YVpOQjF2RWNsQlpUVjJGWlhEOGRkNTF5WFRzLWY0eEJ2cWpwRW5sWGNubzJ0czBFOFNrQzVFTFFuV05MTEhFZmFuNUcyRDdwYWZac2MtdWtjYWxQRzd5Q1p3SWNaZUpmbnhrZVc5N0trTHZOclF0RXpvdFMxZVY5dmg3SG81akFJd29lcGc?oc=5",
+      "take": "Sphere Revenue Jumps as ‘Wizard of Oz’ Ticket Sales Near 3 Million TicketNews",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.353,
+      "published": "2026-12-24T04:38:43+00:00",
+      "added": "2026-12-26T17:52:45.641819+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmifefvx3lxte5pqjhdv21tbmhzetbtyjlmdhhpvjjybtvzrhvcm01pttz2mndnumqtdgjrsm9oclbxvxzlzvl6mldmrllun2rxtejfrxlubxdlrvngnxdqugx2wfbedth5dgpjrfhlu1fxavpgqvdqwl8yvmpvx2zzrutan3u",
+      "headline": "P!NK Announces Nine-Show Sphere Residency in Las Vegas for 2027",
+      "source": "TicketNews",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PQjhDV21TbmhZeTBTYjlmdHhpVjJYbTVZRHVCM01pTTZ2MndnUmQtdGJrSm9oclBXVXZlZVl6MldMRllUN2RXTEJfRXlubXdlRVNGNXdQUGx2WFBEdTh5dGpJRFhlU1FxaVpGQVdqWl8yVmpVX2ZZRUtaN3U?oc=5",
+      "take": "P!NK Announces Nine-Show Sphere Residency in Las Vegas for 2027 TicketNews",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.379,
+      "published": "2026-12-24T02:43:12+00:00",
+      "added": "2026-12-26T17:52:45.641819+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmidefvx3lxte1wtjhqzk9lsvlubg1vqmc3quyyne1mnmpuytbzdki1snb0sfdfbndtd04tekxzr2qzqktfsxlvb29gmja5tzjftxpjstdfsk5vzg1hvs1umnzjoxp5blhpt0ldvjzqmnjttjb4ykrtyu05v0xa",
@@ -784,62 +840,6 @@
       "geo": false,
       "score": 0.348,
       "published": "2026-12-20T13:28:19+00:00",
-      "added": "2026-12-25T19:06:46.458379+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiywfbvv95cuxpczvgefrivg5qrzq3cw9wytdvuxnvlxngeeg5uldhwxflbg1pzervmvfcr1rmofnoznncb2dzwke0rkv3wgqyczrizk9syuu5rmtqenywqmp4vvrkv1k3ugrkqvpoexzume9hsw5oedvjmfrjqzcwue1ldkj1a2pruuhiyxkxmmthdejucgdfqvj5b3lyn1hyqznizk5ubwz1de1usncwrdk1bdftuvzjegjnxzg2bvpwdkc4yzdcau9kqthuawrcdlbhtq",
-      "headline": "Edinburgh’s Hogmanay announces new Castle Rock projection mapping for Midnight Moment as part of Innovate Funding",
-      "source": "North Edinburgh News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPczVGeFRiVG5QRzQ3cW9WYTdvUXNVLXNGeEg5UldhWXFlbG1pZERvMVFCR1RMOFNOZnNCb2dzWkE0RkV3WGQyczRiZk9SYUU5RmtQenYwQmp4VVRKV1k3UGRkQVpoeXZUME9hSW5oeDVJMFRjQzcwUE1ldkJ1a2prUUhIYXkxMmtHdEJucGdFQVJ5b3lyN1hYQzNIZk5ubWZ1dE1uSncwRDk1bDFtUVZJeGJNXzg2bVpwdkc4YzdCaU9KQThUaWRCdlBhTQ?oc=5",
-      "take": "Edinburgh’s Hogmanay announces new Castle Rock projection mapping for Midnight Moment as part of Innovate Funding North Edinburgh News",
-      "cat": "Interactive",
-      "token": "interactive",
-      "tier": "query",
-      "geo": false,
-      "score": 0.538,
-      "published": "2026-12-20T13:00:00+00:00",
-      "added": "2026-12-20T17:32:59.856303+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmibkfvx3lxte14q09wrtz0uvlmr0rbtva3slnlsexvbfjuve5fbtdqrghqrzawr1leewqzag94re14d1vucxpmckhwbwxirk9ntw1iaezmoeq3q2swu2ppqu9irunevwk0bdnbazbuvnlinxdsdlr3",
-      "headline": "Maryland’s First Virtual Production Stage Opens",
-      "source": "TechnoSports Media Group",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Q09wRTZ0UVlMR0RBTVA3SlNLSExVbFJuVE5fbTdqRGhqRzAwR1lEeWQzaG94RE14d1VUcXpMckhwbWxiRk9NTW1iaEZMOEQ3Q2swU2pPQU9IRUNEVWk0bDNBazBUVnlINXdsdlR3?oc=5",
-      "take": "Maryland’s First Virtual Production Stage Opens TechnoSports Media Group",
-      "cat": "CGI & VFX",
-      "token": "cgi",
-      "tier": "query",
-      "geo": false,
-      "score": 0.5,
-      "published": "2026-12-20T10:13:05+00:00",
-      "added": "2026-12-20T17:32:59.856303+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmisgfbvv95cuxqr2toul9azw9zylvflu1gehhtbjuzsevwlwrnmgnkteg5sxvwyuvmwdyzv1u0vgvuaevurjjtcgj2r3e2ne9gejv6v3ktcg5zde5fcnfwwufhz2xoekfedjlxmvfzvxpqxzjtqjhoaljsz19jmkpcudi2delrcjzgdnjvmznpm0o2nevzcdbbuexta21rouvbrwlbtup6otnpbnvmz2f4afvxwks4azfmm2rb",
-      "headline": "New Live Action Projection Mapping Film Captured with URSA Cine 12K LF",
-      "source": "FilmInk",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2toUl9aZW9ZYlVfLU1GeHhTbjUzSEVWLWRnMGNKTEg5SXVWYUVmWDYzV1U0VGVUaEVURjJtcGJ2R3E2NE9GejV6V3ktcG5zdE5FcnFWWUFHZ2xoekFEdjlxMVFZVXpqXzJTQjhOalJsZ19JMkpCUDI2dElrcjZGdnJvMzNpM0o2NEVzcDBBUExta21ROUVBRWlBTUp6OTNpbnVMZ2F4aFVXWks4azFMM2RB?oc=5",
-      "take": "New Live Action Projection Mapping Film Captured with URSA Cine 12K LF FilmInk",
-      "cat": "Interactive",
-      "token": "interactive",
-      "tier": "query",
-      "geo": false,
-      "score": 0.529,
-      "published": "2026-12-20T09:33:10+00:00",
-      "added": "2026-12-23T19:23:50.746587+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiqwfbvv95cuxqakvjrurps2jmbgv2afa4efven1vyqmtzslvyx3hfb0w4zwtkshmzatlvevphztzfuuv0zdjoaw0wmny0anf4z0frrwh3wwdqcthax0vuq21fy3c3v3jjvedonml4a29howlcatjjy2x5wffymfbetenxmujccfhnwdbou1dymgvkewlnnelnvwv5dxpwwkzncuvduviywfznwnawnzj3r0puqxm",
-      "headline": "Where Will the Orlando Sphere Be Built Near Epic Universe?",
-      "source": "Orlando ParkStop",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQakVjRURPS2JMbGV2aFA4eFVEN1VYQmtzSlVyX3hFb0w4ZWtkSHMzaTlveVphZTZfUUV0ZDJOaW0wMnY0anF4Z0FrRWh3WWdQcThaX0VUQ21FY3c3V3JjVEdONml4a29hOWlCaTJJY2x5WFFyMFBETENXMUJCcFhnWDBoU1dYMGVkeWlNNElnVWV5dXpwWkZncUVDUVIyWFZNWnAwNzJ3R0puQXM?oc=5",
-      "take": "",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.34,
-      "published": "2026-12-19T21:07:23+00:00",
       "added": "2026-12-25T19:06:46.458379+00:00"
     }
   ]
