@@ -1,7 +1,49 @@
 {
-  "generated": "2026-12-26T17:52:45.641819+00:00",
+  "generated": "2026-12-27T18:17:42.723441+00:00",
   "count": 60,
   "signals": [
+    {
+      "key": "https://news.google.com/rss/articles/cbmijgfbvv95cuxnd0lpugjrbde3sjc1vnixcjbsvl9tn3roykrjsfdib2lez016tfi3blvlsejxeksxn0xgq3y5wvrqqlllntdyb3bvwe1qnwlyzjvxstd2sudwrjbzaxlxsxftthlvvhzhadnjbkllrw1jak1tzml0y1ptnxmythvzem5nunziuldkqtzmvmtr",
+      "headline": "Nikon Patent Describes One Camera Recording Several LED Wall Scenes at Once",
+      "source": "CineD",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0lPUGJrbDE3Sjc1VnIxcjBSVl9tN3RoYkRjSFdIb2lEZ016TFI3blVlSEJxeksxN0xGQ3Y5WVRQQllLNTdYb3BVWE1QNWlyZjVXSTd2SUdWRjBzaXlXSXFTTHlvVHZHaDNJbkllRW1jak1tZml0Y1pTNXMyTHVzem5nUnZiUldkQTZmVmtR?oc=5",
+      "take": "Nikon Patent Describes One Camera Recording Several LED Wall Scenes at Once CineD",
+      "cat": "CGI & VFX",
+      "token": "cgi",
+      "tier": "query",
+      "geo": false,
+      "score": 0.447,
+      "published": "2026-12-27T12:16:58+00:00",
+      "added": "2026-12-27T18:17:42.723441+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmiygfbvv95cuxnrgnsmgdms3zuzwtjq1oxbdvmqxbdmwtpnvlrqzbqrvvcrxu2runet2pmt0dbcerilvzscxltelu5x2iwn3but0xhnzdrdtlsrlriuzjrmulium1paunroen6ug5bsk9is3u2b05tekprsghsug1mdfrhsnu0zjltuxrwmfpvd2znv01eal9vwgutx1z3mldschz1s1yzui14uwhwvlkydxbrlvblcnuyala5tzfernvqmxjjawhir2rhb1zsovd2wvjn",
+      "headline": "‘This is not Las Vegas’: Proposed Orlando Sphere draws criticism from neighbors, activists",
+      "source": "Orlando Sentinel",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGNsMGdmS3ZuZWtjQ1oxbDVmQXBDMWtPNVlrQzBqRVVCRXU2RUNET2pMT0dBcERILVZscXltelU5X2IwN3BUT0xHNzdRdTlSRlRiUzJrMUlIUm1paUNROEN6UG5BSk9IS3U2b05tekprSGhsUG1mdFRhSnU0ZjltUXRwMFpVd2ZnV01Eal9VWGUtX1Z3MldScHZ1S1YzUi14UWhWVlkydXBRLVBLcnUyalA5TzFERnVQMXJJaWhIR2Rhb1ZSOVd2WVJn?oc=5",
+      "take": "‘This is not Las Vegas’: Proposed Orlando Sphere draws criticism from neighbors, activists Orlando Sentinel",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.408,
+      "published": "2026-12-27T12:00:56+00:00",
+      "added": "2026-12-27T18:17:42.723441+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbminwfbvv95cuxpttdmemdpm2g4ukjvvhznqtgyqmv4xzbjovvnegljmlmzc1joskoxttc3ahk5wthpm19megretez1r3rhujnwvjzfnxhmyxbzngx4zjz1nk9rte5mmny0nlhibmtsv05tbkj1qxpgwuzpukfswlfsbkfjr1d4merwetnbzfpmz1rxsvnautrnzjnxtxdpq3jjduixsvrnotq",
+      "headline": "LED walls in cinema: five misconceptions weighing on budgets",
+      "source": "Nukoe",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTdMemdPM2g4UkJvVHZNQTgyQmV4XzBJOVVNeGlJMlMzc1JOSkoxTTc3aHk5WThPM19meGRETEZ1R3RHUjNwVjZfNXhMYXBzNGx4ZjZ1Nk9RTE5MMnY0NlhIbmtSV05tbkJ1QXpGWUZpUkFSWlFSbkFJR1d4MERWeTNBZFpMZ1RXSVNaUTRNZjNxTXdPQ3JJdUIxSVRNOTQ?oc=5",
+      "take": "LED walls in cinema: five misconceptions weighing on budgets Nukoe",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.447,
+      "published": "2026-12-27T11:15:13+00:00",
+      "added": "2026-12-27T18:17:42.723441+00:00"
+    },
     {
       "key": "https://news.google.com/rss/articles/cbmi9wfbvv95cuxoudi0amx2wegydktfmhhcav9kus0yavvfakpnz3ritjfmcu1qlxnawwvlsl9msnpfz081ogg1tjjvsxrutfvgqu5xv1rtqunhowfqcmc5awr1vjfieln0v0lbrmhwsep0m2r5t3lackdevfjyythlqja3v2lxsw1kcfk1owjrbze2udmybdb3texsqv9tvzvpukdrrxlkr2ftzw5czvy3x1hwbunlbfrttlbxnmtsshfoywuttklnmflrr3rvtjznd2hyq2zevvjfqtfjmuhlwxpzy1bxvdbanjjvlvu4ztbkwkdtuwrvvtrsb2vrdedj0gh8aufvx3lxte82qwriawjmcfm2txlwzhpvtwmtoxpqc3jtovhpy1cys0vwnjlnody1a3y1cxfsyzkwv09wylpprm1kqvraqkrhmxqybmvqb2rfou05lw02rwdhcvbdd053n0vxvmvbvxdawtjbzfjwtnfstuxdclfweddiz294dku2x2zftglammzkclbtndzfnwrolw95vkwzvkrjcdr4nxb3we1nqllzvfzqykxwb2jacdlxt2vaeerxsvcyzmjgy01nltzrznvczjnrq0nway1ss3ndv01uwla4cgrnneuztmv5vdzuahljtnvxvny2mujtbgjmuv9szw9vyq",
       "headline": "Weekly planner: Festive treats, immersive art installations and a play on the life of Sahir Ludhianvi",
@@ -29,6 +71,20 @@
       "score": 0.402,
       "published": "2026-12-25T22:55:00+00:00",
       "added": "2026-12-26T17:52:45.641819+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmitwfbvv95cuxonmhyvmd0yxhqatlza0jmrmuxyk9uump5t1dntmfeohlsqld5rxpszgfsyunfoc1wsdiwrutsxzjmmtmzmxhtvlhnltfoznfhwdriclrienc4wv9ldxf0n1vsqtd4uni3nutvr0pvtkt5c3v2txbkcvu2tfbjy0hqc0pmd0x2egzzwez0bk5tvxnnz0zsuui1vxpvs253ruprc1nzrgrunvbmvdbuafleumtla2p1bmm",
+      "headline": "Video: Projection maps toxic fallout from Iowa detonation by US Army",
+      "source": "Daily Mail",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmhYVmd0YXhqaTlZa0JmRmUxYk9UUmp5T1dnTmFEOHlsQld5RXpSZGFsYUNFOC1wSDIwRUtSXzJmMTMzMXhTVlhNLTFoZnFhWDRiclRIenc4WV9LdXF0N1VSQTd4UnI3NUtVR0pVTkt5c3V2TXBkcVU2TFBJY0hqc0pmd0x2eGZZWEZ0bk5tVXNnZ0ZsUUI1VXpvS253RUpRc1NzRGRUNVBMVDBUaFlEUmtla2p1bmM?oc=5",
+      "take": "Video: Projection maps toxic fallout from Iowa detonation by US Army Daily Mail",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.32,
+      "published": "2026-12-25T18:20:47+00:00",
+      "added": "2026-12-27T18:17:42.723441+00:00"
     },
     {
       "key": "https://www.theartnewspaper.com/2026/12/24/digital-art-2026-six-superlatives",
@@ -87,6 +143,20 @@
       "added": "2026-12-25T19:06:46.458379+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmiggfbvv95cuxpsvzkskfzs2jxdxvouvywzvjoc3c3owxyb21cr0lyowlsbhlay1rtzfj5nkjvbuvctkzrbgqywu5taklgttdtznlxyw0wmg9unmyxy0u1djutszj2odlgufprszhjvmrqetbhnevkexgtafrorue3zjjuv0jpdxnrtudr",
+      "headline": "Pink Las Vegas tickets on sale at Sphere",
+      "source": "TicketNews",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSVZKSkFZS2JXdXVoUVYwZVJOc3c3OWxYb21CR0lYOWlSbHlaY1RtZFJ5NkJvbUVCTkZRbGQyWU5taklGTTdtZnlxYW0wMG9uNmYxY0U1djUtSzJ2ODlGUFprSzhJVmRqeTBhNEVKeXgtaFRoRUE3ZjJuV0JpdXNrTUdR?oc=5",
+      "take": "Pink Las Vegas tickets on sale at Sphere TicketNews",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.37,
+      "published": "2026-12-24T08:13:41+00:00",
+      "added": "2026-12-27T18:17:42.723441+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmid0fvx3lxte1ec0ffzffrcdv5q01ymu5gruz4bk9mmmvauerbckfev1fsmwm1vewwthvyd2lwrnjmt3oyn3fovvutaenmrzrsq012yzm4u3lyzesybfnbcxdhdwt4vu5wtnlfzxbougnpa3vutwe1wgvubuswt0vv",
       "headline": "Proactiv Entertainment brings The Little Prince to life in immersive experience",
       "source": "Blooloop",
@@ -99,6 +169,20 @@
       "score": 0.412,
       "published": "2026-12-24T08:12:56+00:00",
       "added": "2026-12-24T19:18:51.659059+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmidefvx3lxte1iem5zr05ermfgnf9neejgnwxfs3vsnex2au1fy1e1lu8ymljlefpkowo5r2dxes1jtut1wva4zl9qmhnkb2nultlynvzbatzymxeymgrxoug4vwlku2lbr1ffn2y1qwv6yzh1cw14thc3u0jz",
+      "headline": "Tokyo Beach Reflections Projection Mapping in Odaiba",
+      "source": "Metropolis Japan",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Iem5zR05ERmFGNF9NeEJGNWxFS3VSNEx2aU1FY1E1LU8yMlJleFpKOWo5R2dXeS1JTUt1WVA4Zl9qMHNKb2NULTlYNVZBaTZYMXEyMGRXOUg4VWlkU2lBR1FFN2Y1QWV6Yzh1cW14THc3U0JZ?oc=5",
+      "take": "Tokyo Beach Reflections Projection Mapping in Odaiba Metropolis Japan",
+      "cat": "Interactive",
+      "token": "interactive",
+      "tier": "query",
+      "geo": false,
+      "score": 0.529,
+      "published": "2026-12-24T08:00:00+00:00",
+      "added": "2026-12-27T18:17:42.723441+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmijwfbvv95cuxnmvvlsjh0buleltlfynvotei0cwvjswfetxlpmzjbtjbwc3a0yvpbdhfxv1zxm0ztrelpaenocmzxu2dkd1z0am1fy2rkuxbbuwrglwxmew9yvgffnzfgbllemmlnbfbwy3lgtwxxdfb0b1jgevv5cetav05yvlzpdv9lwuktzklwu2rjmvbhoa",
@@ -675,6 +759,20 @@
       "added": "2026-12-21T21:21:40.750446+00:00"
     },
     {
+      "key": "https://news.google.com/rss/articles/cbmiuwfbvv95cuxqvwdoakzfcjjawgtjewppuurjdgvibnlyn0rpymtlmtzqreq1sxhonjz0ruf4wvrzvfrseuz5vi1owmfjmjdcngezamq0ei1wwta1sewtvujusvbfqlnyuvrdnuvss1npnzz4wkfcymfpvulmdje5m183q0nmwesxu3r0oupucmi3quvbqjllrtvxn1oztzrymkrjcfzlzg1md1pjv01fqzita1zycnjjcxvdbnhxlw1zenr3",
+      "headline": "Geddy Lee reveals reality of playing the state-of-the-art Las Vegas Sphere",
+      "source": "Female First",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWdOakZFcjJaWGtjeWppUURjdGVIbnlyN0RpYmtlMTZqREQ1SXhONjZ0RUF4WVRZVFRseUZ5Vi1OWmFJMjdCNGEzamQ0ei1wWTA1SEwtVUJUSVBFQlNYUVRDNUVSS1NpNzZ4WkFCYmFpVUlmdjE5M183Q0NMWEsxU3R0OUpucmI3QUVBQjllRTVXN1ozTzRYMkRJcFZlZG1md1pjV01fQzIta1ZYcnJjcXVDbnhxLW1ZenR3?oc=5",
+      "take": "Geddy Lee reveals reality of playing the state-of-the-art Las Vegas Sphere Female First",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.363,
+      "published": "2026-12-21T12:51:56+00:00",
+      "added": "2026-12-27T18:17:42.723441+00:00"
+    },
+    {
       "key": "https://news.google.com/rss/articles/cbmixwfbvv95cuxobun0edbazm5cti1adfr6cjbwzzzsbuvlt0hpbtjbbwp1cvdnylbemc1zn1hhx21vyu9kogrzdc1hrta2eklkm2qzr0stelf3nzjxvwvtdjhlyzvwd0pdbdk2cjmtntb0tzrvekn3m3bzmxvfszffbzjhvxc0ywpmuvotdllqrkptze50tw9rnxnanti2vjjoq1liulv0vmviyu43c20yv1pmc2ndq1k0yxfxcdbqqzvmaw9rmwxrczi2qmhkudvn",
       "headline": "The Week in Pictures: Immersive art show in US, BTS at a hawker centre in Singapore",
       "source": "The Straits Times",
@@ -743,104 +841,6 @@
       "score": 0.382,
       "published": "2026-12-21T10:38:09+00:00",
       "added": "2026-12-21T21:21:40.750446+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmitgfbvv95cuxqmg96nlp6n0x2eglvz2nkdwzrbehfbjhyqzrazxrkajlrzkl2bfiwtvq2lvnyaxnlcutqq2jtnzvdzku0tjc4skpdqkfov1vqx18yltjkbfj3owrfsm5jahk5yjfmuktwckxod0sxt3bknkvndgjyvjd5mgtiadyxrxp6m3e0ohqxztdwauk5ym9wbzjkyke1vg9olxnlrk5etdfgd1hoaknrzmhctehzlw9uoel2dw",
-      "headline": "JCB unites \"Avengers: Doomsday\" tie-up advert, projection mapping and cinema perks in Japan",
-      "source": "marketech apac",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMG96Nlp6N0x2eGlvZ2NKdWZrbEhFbjhyQzRaZXRkajlRZkl2bFIwTVQ2LVNyaXNLcUtqQ2JTNzVDZkU0Tjc4SkpDQkFoV1VqX18yLTJKbFJ3OWRFSm5jaHk5YjFMUktWckxod0sxT3BkNkVNdGJyVjd5MGtiaDYxRXp6M3E0OHQxZTdwaUk5Ym9wbzJkYkE1VG9oLXNlRk5ETDFGd1hoakNrZmhCTEhzLW9UOEl2dw?oc=5",
-      "take": "JCB unites \"Avengers: Doomsday\" tie-up advert, projection mapping and cinema perks in Japan marketech apac",
-      "cat": "Interactive",
-      "token": "interactive",
-      "tier": "query",
-      "geo": false,
-      "score": 0.485,
-      "published": "2026-12-21T10:21:09+00:00",
-      "added": "2026-12-21T21:21:40.750446+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiswfbvv95cuxnylv5utjpukd0m1hqtflwt09tnhb5m3rsruo5xzk2r3zcc1k2qllwzi1ec3nqstrtlthlemdoujhivuvieulxmfz4vznwnm83n0exs19zsxvrcvbmb3ploffttwjuq3petvztsgxltg1kakg1rlczmunqty1abs1radhecvm0sxnjzu1icjuwu0rydhzhvjg4tgo0wxnwa20ycwdmuzbvn1vksnljcvplewt6qq",
-      "headline": "Why Experiential Marketing Needs A Bigger Place In Brand Strategy",
-      "source": "BW Marketing World",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYlV5UTJpUkd0M1hQTFlWT09TNHB5M3RsRUo5Xzk2R3ZCc1k2QllwZi1Ec3NQSTRtLThlemdoUjhiVUVieUlXMFZ4VzNWNm83N0ExS19ZSXVRcVBMb3plOFFTTWJuQ3pETVZTSGxlTG1Kakg1RlczMUNqTy1abS1raDhEcVM0SXNjZU1icjUwU0RYdHZHVjg4TGo0WXNWa20ycWdmUzBvN1VkSnljcVpleWt6QQ?oc=5",
-      "take": "Why Experiential Marketing Needs A Bigger Place In Brand Strategy BW Marketing World",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.411,
-      "published": "2026-12-21T08:49:31+00:00",
-      "added": "2026-12-21T21:21:40.750446+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmilgfbvv95cuxnnvbinex6dnhxrm03m1cyluk4vfhmtew5enler3ctv3buoc1kmjnndjkyb1vsdvfvdjaxcdm3muvlqurpee1jodkywmrccdhlvulitjbuwhzwrkzlq1ltyuxzs1ntwuv6amhdbdzdahzounbvmmrxngddsjr4rhjvqxrqyuplclroczmtzs1muuo3zkhucve",
-      "headline": "Top 10 Best Virtual Production Studios In India In 2027",
-      "source": "Inventiva",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVBINEx6dnhxRm03M1cyLUk4VFhmTEw5enlER3ctV3BUOC1kMjNndjkyb1VSdVFVdjAxcDM3MUVLQURpeE1jODkyWmRCcDhlVUliTjBuWHZwRkZLQ1ltYUxZS1NTWUV6amhDbDZDaHZoUnBVMmRXNGdDSjR4RHJVQXRQYUpLclROczMtZS1MUUo3ZkhUcVE?oc=5",
-      "take": "Top 10 Best Virtual Production Studios In India In 2027 Inventiva",
-      "cat": "CGI & VFX",
-      "token": "cgi",
-      "tier": "query",
-      "geo": false,
-      "score": 0.527,
-      "published": "2026-12-21T07:59:34+00:00",
-      "added": "2026-12-21T21:21:40.750446+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmizgfbvv95cuxovkntltayuerpze92aepurvbdr2lwstvwvxlovzbvnfpnt0prnwc3c01dvgrumhbiczjsrhdny3rou0j5szrxy1jknwxoqw00ewexnmjpds1mlxzuwku0exvuslfurzzglvdyvhlhyja3rf9gn2o4rvnubleyunlrczj6q2nbv1zjuw40c2xvvxlsyuvyms1qwhfnzexmyme3lwnlx1fsazytzkdccjktd0fddtfdde13yw5tuwqwbc0xaepfn3f0qm83owxpdw",
-      "headline": "Capital Group Elevates Ajith Krishnankutty To Director – Experiential Marketing",
-      "source": "IMPACT Magazine",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVkNtLTAyUERpZE92aEpURVBDR2lWSTVwVXlOVzBVNFpNT0pRNWc3c01DVGRuMHBiczJSRHdNY3RoU0J5SzRXY1JKNWxoQW00eWExNmJpdS1MLXZuWkU0eXVUSlFuRzZGLVdyVHlhYjA3RF9GN2o4RVNublEyUnlRczJ6Q2NBV1ZjUW40c2xvVXlsYUVYMS1qWHFnZExMYmE3LWNlX1FsazYtZkdCcjktd0FDdTFDdE13YW5TUWQwbC0xaEpFN3F0Qm83OWxPdw?oc=5",
-      "take": "Capital Group Elevates Ajith Krishnankutty To Director – Experiential Marketing IMPACT Magazine",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.41,
-      "published": "2026-12-21T06:48:25+00:00",
-      "added": "2026-12-21T21:21:40.750446+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmi4wfbvv95cuxqbndgoeitc293bfatuzfsrlhta3zrqvzjbjhovwjnvy0wc29qennxbkvwtg45cndllup0oc1pm1hxogy1uunhvuliahuxu21xbjzmmjbteudvelz6si1rzjb6vxv4m1lwluhlumvpc256avvowxpfzxfyv3vyc1rqrhnkr0nczkcxbvpwwkjtx3hkd2rbq1jlekromellq21cuzn6mwc1bk1lyzc0ogthrfjatlm5ntiynvplmu5lsm1qwue2z0pyum80cxz5egfwx01ceudhd010x0nnsvezefz6yw",
-      "headline": "Ajith Krishnankutty takes on role of Director",
-      "source": "Exchange4Media",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbndGOEItc293bFAtUzFSRlhTa3ZRQVZJbjhoVWJnVy0wc29QenNxbkVwTG45cndLLUp0OC1PM1hXOGY1UUNhVUlIaHUxU21XbjZmMjBteUdvelZ6Si1rZjB6VXV4M1lWLUhlUmVpc256aVVoWXpfZXFYV3Vyc1RQRHNkR0NCZkcxbVpwWkJTX3hKd2RBQ1JlekROMElLQ21CUzN6MWc1bk1lYzc0OGtHRFJaTlM5NTIyNVpLMU5lSm1QWUE2Z0pyUm80cXZ5eGFwX01CeUdhd010X0NNSVEzeFZ6Yw?oc=5",
-      "take": "Ajith Krishnankutty takes on role of Director - Experiential Marketing at Capital Group Exchange4Media",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.379,
-      "published": "2026-12-21T04:46:20+00:00",
-      "added": "2026-12-21T21:21:40.750446+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmihwfbvv95cuxqrjlyukvtx3nkqzfzrnbqvg5sakhtuep0blbdylj6dduybgxrbvdiq0lmx0uzbkrscfnnu2dnmhbkv2lsenlvrkt2ay1oztktq0l1qxjpuud2t01sseu2be92z0cxs2vwrvzpewq1y3fsqup2nvyxq0hox0xxrtc5wdcxsmfjvke",
-      "headline": "Geddy Lee Says ‘18 Companies' Are Working on 'Huge Production' for Rush's 2027 Sphere Shows",
-      "source": "Loudwire",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjlYUkVtX3NKQzFZRnBQVG5SakhTUEp0blBDYlJ6dDUybGxrbVdiQ0lmX0UzbkRscFNNU2dNMHBKV2lSenlvRkt2ay1OZTktQ0l1QXJPUUd2T01sSEU2bE92Z0cxS2VWRVZpeWQ1Y3FSQUp2NVYxQ0hoX0xXRTc5WDcxSmFjVkE?oc=5",
-      "take": "Geddy Lee Says ‘18 Companies' Are Working on 'Huge Production' for Rush's 2027 Sphere Shows Loudwire",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.379,
-      "published": "2026-12-20T15:02:48+00:00",
-      "added": "2026-12-25T19:06:46.458379+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiykfvx3lxte1aqtfwsve2vm9ytvltwmhiqnzxtzvirki0mm1rt3kzrwwtamtfbnbxnmp5ng9nwhnqwtvumwrdbwxdrk5jze44s3pkafm5sknhrxa1sghtunn5mxlhyxezbktr",
-      "headline": "How Rush Is Preparing for Their Upcoming Sphere Residency",
-      "source": "Ultimate Classic Rock",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aQTFWSVE2Vm9yTVltWmhiQnZXTzVIRkI0Mm1rT3kzRWwtamtfbnBxNmp5NG9NWHNqWTVuMWRDbWxDRk5jZE44S3pKaFM5SkNHRXA1SGhtUnN5MXlHYXEzbktR?oc=5",
-      "take": "How Rush Is Preparing for Their Upcoming Sphere Residency Ultimate Classic Rock",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.348,
-      "published": "2026-12-20T13:28:19+00:00",
-      "added": "2026-12-25T19:06:46.458379+00:00"
     }
   ]
 }
