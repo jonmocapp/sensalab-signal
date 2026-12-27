@@ -840,6 +840,24 @@ Summary: The news is not the trompe l'oeil.
 Why it matters: It signals venue-native curation, where an existing collection and its architecture are treated as the set and a light-touch intervention reframes what is already there.
 Takeaway: Treat an existing venue and its contents as material: find the smallest repeated intervention that reframes the space rather than shipping in a set that ignores it.
 
+### A summit mapping its whole room signals projection as narrative, not decor
+https://signal.sensalab.io/article-paid-summit-projection-mapping-signals-the-set-as-narrative.html
+Summary: The news is not that a conference used projection.
+Why it matters: It signals projection mapping used as the narrative layer of an event, where the room's surfaces carry the story and can be rewritten through the day instead of being rebuilt.
+Takeaway: Budget for content and surfaces, not just structures: a mappable room can tell several stories in a day without a physical reset, which changes how you allocate a production budget.
+
+### A gala staging silhouettes that echo the crowd signals the audience as set
+https://signal.sensalab.io/article-nfx-gala-silhouettes-echo-the-crowd-signals-the-audience-as-set.html
+Summary: The news is not a fishing-net ceiling.
+Why it matters: It signals a room designed around light, perspective and performer response rather than built scenery, where the audience's own movement becomes part of the staging.
+Takeaway: Design the response, not just the set: a simple material and performers who react to the crowd can make a room feel bespoke without a heavy build.
+
+### Two museums acquiring a 90-minute stop-motion opera signals moving image as collection
+https://signal.sensalab.io/article-da-corte-the-party-stop-motion-opera-signals-moving-image-as-collection.html
+Summary: The news is not a long film.
+Why it matters: It signals long-form moving image being collected and staged like a permanent artwork, co-owned by museums and shown on its own terms rather than screened and gone.
+Takeaway: Decide early whether a film is a clip or a work: a work earns a room, real duration and travel between venues, and the exhibition around it deserves as much budget as the film.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
