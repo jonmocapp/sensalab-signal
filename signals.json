@@ -1,7 +1,49 @@
 {
-  "generated": "2026-12-29T20:32:14.215569+00:00",
+  "generated": "2026-12-30T19:58:43.529793+00:00",
   "count": 60,
   "signals": [
+    {
+      "key": "https://news.google.com/rss/articles/cbmioafbvv95cuxovzewx3d0qjf0uvu5n082wnf2yjjlz01wmlczretlefyyvxhsrui4qwf0yvzftdjzrw44evpebzv0se1eb2hrnxz6of9texnleexpqmk5btljnxhpunrzdlhxyi14vfazaepvqvdscnnjwutbvzbac282ctdurjv3vwz6rgkxuwfzck43ejlrqmzhoephmgnyx0rhog83tzzr",
+      "headline": "Great Event. Lovely Photos. Now Show Me The Numbers",
+      "source": "Everything Experiential",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVzEwX3d0QjF0UVU5N082WnF2YjJlZ01WMlczREtLeFYyVXhsRUI4QWF0YVZfTDJzRW44eVpEbzV0SE1Eb2hrNXZ6OF9teXNLeExpQmk5bTlJNXhpUnRZdlhxYi14VFAzaEpVQVdScnNJWUtBVzBac282cTdURjV3VWZ6RGkxUWFZck43ejlRQmZhOEphMGNyX0RHOG83TzZR?oc=5",
+      "take": "Great Event. Lovely Photos. Now Show Me The Numbers Everything Experiential",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.413,
+      "published": "2026-12-30T11:07:54+00:00",
+      "added": "2026-12-30T19:58:43.529793+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmibkfvx3lxte1omejfwkz5d05foe01dglinujzowvjdjrkt1phwenhujcxs0qychzhyjbqsuw0agxfmmxnbgfcr2xku01fbvdzskdmnwnuburtmvg1celfwtyzowg5a3nlluy2dernvdrcd3vmwk53",
+      "headline": "Interactive Typography Installation Fugue In Los Angeles",
+      "source": "freeyork",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oMEJfWkZ5d05fOE01dGliNUJzOWVjdjRkT1pHWENhUjcxS0QycHZhYjBqSUw0aGxfMmxNbGFCR2xkU01FbVdzSkdMNWNUbURTMVg1cElFWTYzOWg5a3NlLUY2dERNVDRCd3VMWk53?oc=5",
+      "take": "Interactive Typography Installation Fugue In Los Angeles freeyork",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.467,
+      "published": "2026-12-30T09:41:50+00:00",
+      "added": "2026-12-30T19:58:43.529793+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmilgfbvv95cuxqvfnocwfoc2vrsmfsyvy2ewx1repmclrozkjysgjbnmdtx0jfd2pkrudrdnzhbzvfweezq29unjhec0hjbthptzzucui5d3zkmjfqceixouluwnrtbvzjexiwqxnqr1u1r1zdbxpvmtnqttiwdxdlqvk2ytjkmxnmbjnqy3hey3bpqle4uwfvduxccwg0t1e",
+      "headline": "P!nk Las Vegas tickets on sale for three Sphere concerts",
+      "source": "TicketNews",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVFNocWFOc2VRSmFsYVY2eWx1REpMclRoZkJYSGJBNmdtX0JFd2pkRUdrdnZhbzVfWEEzQ29uNjhEc0hjbThPTzZUcUI5d3ZKMjFQcEIxOUlUWnRtbVZJeXIwQXNQR1U1R1ZDbXpVMTNqTTIwdXdLQVk2YTJKMXNmbjNQY3hEY3BPQlE4UWFvdUxCcWg0T1E?oc=5",
+      "take": "P!nk Las Vegas tickets on sale for three Sphere concerts TicketNews",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.401,
+      "published": "2026-12-30T00:14:23+00:00",
+      "added": "2026-12-30T19:58:43.529793+00:00"
+    },
     {
       "key": "https://news.google.com/rss/articles/cbmioafbvv95cuxoynatoffwzep2efzmev8tnm5vtgfdrzjidlc0v3b5cgllbdjyx0tpm3l2x2d1yu9pnwvxmud4rnfpru00ajnfxy1lmlhqwmhzug56ukrltzzqsndkzmjiade1y0nkm0rueuz0tjzlwkrsavbmzxbnu3jkvxc5zkiyaldju3pzmnz0tnu1befpymzpvmncoetktu16n1fjtuvq",
       "headline": "Orlando Sphere could be a 'game changer,' but where will it be built?",
@@ -57,6 +99,20 @@
       "score": 0.471,
       "published": "2026-12-29T15:41:12+00:00",
       "added": "2026-12-29T20:32:14.215569+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmirgfbvv95cuxpbv9uyjfkcuktehotbg9helnvdhdsy3k5ctvjre9qwwxiwhb0ynzmb3rmv3c1d0nmbmrnzzvsywp4afbuznlumdrqqvfhlxlndjd1ddz5swvhytk2cjzqbu04x1juvevybhhutxd5rze2q19zaufta1ztuxdgmkrdrhvisddpquzuqu5gewzhwg0wywnbym1qexc3nklrmwfyce5ttvmxdtlxukvpehc",
+      "headline": "Brand Activations in NYC: Lessons From Film Tie-Ins",
+      "source": "Cinapse.co",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbV9UYjFKcUkteHotbG9HelNVdHdsY3k5cTVJRE9QWWxiWHB0YnZmb3RMV3c1d0NmbmRNZzVsYWp4aFBuZnlUMDRqQVFHLXlndjd1dDZ5SWVHYTk2cjZqbU04X1JuVEVybHhUTXd5RzE2Q19zaUFTa1ZtUXdGMkRDRHViSDdpQUZUQU5GeWZhWG0wYWNBYm1QeXc3NklrMWFycE5TTVMxdTlXUkVPeHc?oc=5",
+      "take": "Brand Activations in NYC: Lessons From Film Tie-Ins Cinapse.co",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.303,
+      "published": "2026-12-29T15:20:12+00:00",
+      "added": "2026-12-30T19:58:43.529793+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmizafbvv95cuxpwvl3v0prbud6awzkzf9mtgdeb3jrclo1rnlxmgjqqvfvn1l6admyy3p5wwfgmzmtam9ormfstmjtuf8wznffzjhlnhbmqml3bgznx0xwekexywvyy2rhav9uulltmuz0bzdjchq5zkt2my1muhnjsu00vhfxu2f0uxo4ymz1ame2tuc1buzsv01rwtnuv3veltd0wjfetxdhyliyn1dhc3bsdy1drunjcedirw9qcle0vkrpauxewwluy01oa3frejj6mf8",
@@ -295,6 +351,34 @@
       "score": 0.552,
       "published": "2026-12-27T08:00:00+00:00",
       "added": "2026-12-28T23:05:41.374588+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmiekfvx3lxtfbdazjqbupimkc5d092smzbru1qcllsr3e5mgkztll2cdbmtxhlzwnhr1rheelsogw2x0hnu3nwdkvhdk5mbut1ahhdazh4n0tklxppz2rvvke3dtfccvvzr2fznw91tvyychdxdxpyumxidk9qzzjbrkr3",
+      "headline": "What 2027 Really Holds for Brand Experience — LBB",
+      "source": "LBB - Little Black Book",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDazJQbUpiMkc5d092SmZBRU1qcllsR3E5MGkzTll2cDBmTXhLZWNhR1RheElsOGw2X0hnU3NwdkVHdk5mbUt1aHhDazh4N0tkLXpPZ2RVVkE3dTFCcVVZR2FzNW91TVYycHdxdXpyUmxIdk9QZzJBRkR3?oc=5",
+      "take": "What 2027 Really Holds for Brand Experience — LBB LBB - Little Black Book",
+      "cat": "Experiential",
+      "token": "experiential",
+      "tier": "query",
+      "geo": false,
+      "score": 0.406,
+      "published": "2026-12-27T08:00:00+00:00",
+      "added": "2026-12-30T19:58:43.529793+00:00"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/cbmimgfbvv95cuxnque1cxvfs0lpzgxjyvpactfynlluwvvnrlvuwfy0uc1lrfnjztlhswfsq19uodhqslbdbk92ukj0rgdqzjh4uxjpmljfrhktt3rdb2ret0tvmehaazlmug9psxbkq0xati1qcxdeqmzra01ftnltyvlqb2fqdnlay0h2rwxxrzlirhrxak5vruvib2tic2djn1fn",
+      "headline": "10 Bands That Absolutely Need To Play The Sphere In Las Vegas",
+      "source": "Metal Injection",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUE1cXVfS0lpZGxjYVpacTFyNllUWVVnRlVUWFY0UC1LRFNJZTlhSWFSQ19UODhqSlBDbk92UkJ0RGdQZjh4UXJpMlJfRHktT3RDb2RET0tVMEhaazlmUG9PSXBkQ0xaTi1qcXdEQmZRa01FTnlTYVlqb2FqdnlaY0h2RWxXRzlIRHRXak5VRUVIb2tIc2djN1Fn?oc=5",
+      "take": "10 Bands That Absolutely Need To Play The Sphere In Las Vegas Metal Injection",
+      "cat": "Concert visuals",
+      "token": "concerts",
+      "tier": "query",
+      "geo": false,
+      "score": 0.489,
+      "published": "2026-12-26T17:12:54+00:00",
+      "added": "2026-12-30T19:58:43.529793+00:00"
     },
     {
       "key": "https://news.google.com/rss/articles/cbmi9wfbvv95cuxoudi0amx2wegydktfmhhcav9kus0yavvfakpnz3ritjfmcu1qlxnawwvlsl9msnpfz081ogg1tjjvsxrutfvgqu5xv1rtqunhowfqcmc5awr1vjfieln0v0lbrmhwsep0m2r5t3lackdevfjyythlqja3v2lxsw1kcfk1owjrbze2udmybdb3texsqv9tvzvpukdrrxlkr2ftzw5czvy3x1hwbunlbfrttlbxnmtsshfoywuttklnmflrr3rvtjznd2hyq2zevvjfqtfjmuhlwxpzy1bxvdbanjjvlvu4ztbkwkdtuwrvvtrsb2vrdedj0gh8aufvx3lxte82qwriawjmcfm2txlwzhpvtwmtoxpqc3jtovhpy1cys0vwnjlnody1a3y1cxfsyzkwv09wylpprm1kqvraqkrhmxqybmvqb2rfou05lw02rwdhcvbdd053n0vxvmvbvxdawtjbzfjwtnfstuxdclfweddiz294dku2x2zftglammzkclbtndzfnwrolw95vkwzvkrjcdr4nxb3we1nqllzvfzqykxwb2jacdlxt2vaeerxsvcyzmjgy01nltzrznvczjnrq0nway1ss3ndv01uwla4cgrnneuztmv5vdzuahljtnvxvny2mujtbgjmuv9szw9vyq",
@@ -757,90 +841,6 @@
       "score": 0.52,
       "published": "2026-12-23T00:27:00+00:00",
       "added": "2026-12-24T19:18:51.659059+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmitwfbvv95cuxoulrisxzicwlymy1qbtizzv9gm2oytwjwrmvvcnlevnp6lu5yalzfcetrnhz1tmt4euhfaxpfshntqllseghptdrasxy4whlmbhzebwlcd1lwqkzmbee0azrarkswqzvtvut0nmj4eu1rvmtdzufszndlm055lxmyb2zmuvrrdvhzefvilw04cfjweu1it2jvqtvfnlpfoertmwfway1ur0tfm3vcs0g1vjjllvbrrkk",
-      "headline": "How experiential marketing is creating new engagement opportunities for pharma brands",
-      "source": "Digiday",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUlRiSXZIcWlYMy1QbTIzZV9GM2oyTWJWRmVvcnlEVnp6LU5yalZFcEtRNHZ1Tmt4eUhFaXpfSHNTQllseGhPTDRaSXY4WHlmbHZEbWlCd1lwQkZMbEE0azRaRkswQzVTVUt0NmJ4eU1rVmtDZUFSZndlM055LXMyb2ZMUVRRdVhZeFViLW04cFJWeU1iT2JvQTVFNlpfOERtMWFway1uR0tfM3VCS0g1VjJLLVBRRkk?oc=5",
-      "take": "How experiential marketing is creating new engagement opportunities for pharma brands Digiday",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.388,
-      "published": "2026-12-22T19:39:48+00:00",
-      "added": "2026-12-22T19:45:03.150533+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmihgfbvv95cuxnti1km3f2cxfwqmzyn19zb0fzzm1rcfhardjjvwhiahrseufuwtlxvmvomnjxehprq3zibfk1rmryv0mxzlhxcll1wk1xs0vmagnva2rnmfpymluxsjv6ynzfmjn0afpethjzudd4vhewanq4v1zyzjjvdjzunuzvve5acnzeqq",
-      "headline": "The Best Beauty Pop-Ups of 2026: Experiential Marketing That Delivered Results",
-      "source": "BeautyMatter",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTi1kM3F2cXFWQmZYN19zb0FZZm1RcFhaRDJJVWhiaHRseUFUWTlxVmVOMnJxeHprQ3ZIbFk1RmRYV0MxZlhXcll1Wk1xS0VmaGNVa2RnMFpYMlUxSjV6YnZfMjN0aFpETHJzUDd4VHEwanQ4V1ZYZjJvdjZUNUZvVE5acnZEQQ?oc=5",
-      "take": "The Best Beauty Pop-Ups of 2026: Experiential Marketing That Delivered Results BeautyMatter",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.387,
-      "published": "2026-12-22T19:25:56+00:00",
-      "added": "2026-12-22T19:45:03.150533+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmickfvx3lxte5xwwzevutss1uwrc05yw9ft3jxmw1ylwxrbvqwx3rna0r0q0nlejlttglqskuya0rxymhxcmk2avdmxy00tvkybkvxv3ptzlfozgftsljlckv3vvb5ynhnckj0vs15x2o4s1rfztzizgtyuq",
-      "headline": "Why experiential marketing is set to take off in 2027",
-      "source": "New Zealand Marketing magazine",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XWWZEVUtSS1UwRC05YW9FT3JxMW1YLWxRbVQwX3RNa0R0Q0NlejltTGlqSkUya0RxYmhxcmk2aVdMXy00TVkybkVXV3ptZlFoZGFTSlJlckV3VVB5YnhNckJ0VS15X2o4S1RfZTZIZGtyUQ?oc=5",
-      "take": "Why experiential marketing is set to take off in 2027 New Zealand Marketing magazine",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.376,
-      "published": "2026-12-22T19:19:00+00:00",
-      "added": "2026-12-23T19:23:50.746587+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmipgfbvv95cuxnumk5dfywvwzaoutqwhv0muldmlbetufgtmg5wknwcdvarkjxrer6zlz1bfzwnmlyn1nysefrak80ukhgdmplyvbeyjktmvd2sthzr2f6tfjhzhc3uwr2vvzowtq0q3betjdqvwveutu5nlc4mv9crldosuzrzhvxwwnzexpkc0zmy0zyswl4cuhpejbudjrxc2jhwtzdcxhjvzjssvfr",
-      "headline": "John Mayer expands Las Vegas Sphere residency with more dates in 2027",
-      "source": "101.5 CIL-FM",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmk5dFYwVWZaOUtQWHV0MUlDMlBETUFGTmg5WkNWcDVaRkJxRER6ZlZ1bFZwNmlYN1NySEFRak80UkhGdmpLYVBEYjktMVd2SThZR2F6TFJhZHc3UWR2VVZoWTQ0Q3BETjdqVWVEUTU5Nlc4MV9CRldOSUZrZHVxWWNzeXpkc0ZmY0ZySWl4cUhPejBudjRxc2JHWTZDcXhJVzJsSVFR?oc=5",
-      "take": "John Mayer expands Las Vegas Sphere residency with more dates in 2027 101.5 CIL-FM",
-      "cat": "Concert visuals",
-      "token": "concerts",
-      "tier": "query",
-      "geo": false,
-      "score": 0.364,
-      "published": "2026-12-22T18:44:46+00:00",
-      "added": "2026-12-28T23:05:41.374588+00:00"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/cbmiuwfbvv95cuxqddrpnjlxajnxuld4ukrxrffoa0frqvrctfm3njjrt1pyluxgvvj3lu1jskjiy0s5amnyugq0rg5iaederthjwxg1anm5v2jxb1dfxzm0dc03cue0dwjubuh3bznfwhp3yvrkwhjimkeywezfs2fvbm4xd0ltznr6mfhrdhiywndfze9uewv4bgjrtvrmwnvnvnrirudobhnqtxlemljtrjctce9pbfdpvulnq2duskjov2jb",
-      "headline": "Immersive experience spatialises 3,500 audio tracks",
-      "source": "AV Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdDRPNjlXajNxUld4UkRXRFFoa0FrQVRCTFM3NjJRT1pYLUxGVVJ3LU1jSkJIY0s5amNYUGQ0RG5iaEdERThJWXg1anM5V2JXb1dFXzM0dC03cUE0dWJUbUh3bzNfWHp3YVRkWHJIMkEyWEZfS2Fvbm4xd0lTZnR6MFhRdHIyWndFZE9UeWV4bGJRTVRmWnVnVnRIRUdObHNqTXlEMlJtRjctcE9PbFdPVUlnQ2duSkJoV2JB?oc=5",
-      "take": "Immersive experience spatialises 3,500 audio tracks AV Magazine",
-      "cat": "Experiential",
-      "token": "experiential",
-      "tier": "query",
-      "geo": false,
-      "score": 0.343,
-      "published": "2026-12-22T17:54:44+00:00",
-      "added": "2026-12-28T23:05:41.374588+00:00"
-    },
-    {
-      "key": "https://www.bizbash.com/event-tech/how-paid-creator-marketing-summit-used-projection-mapping-to-tell-an-immersive-story",
-      "headline": "How #paid Creator Marketing Summit Used Projection Mapping to Tell an Immersive Story",
-      "source": "BizBash",
-      "link": "https://www.bizbash.com/event-tech/how-paid-creator-marketing-summit-used-projection-mapping-to-tell-an-immersive-story",
-      "take": "At the creator marketing tech company’s annual flagship event, custom digital visuals transported attendees through decades of media history.",
-      "cat": "Interactive",
-      "token": "interactive",
-      "tier": "core",
-      "geo": false,
-      "score": 0.772,
-      "published": "2026-12-22T17:51:17+00:00",
-      "added": "2026-12-22T19:45:03.150533+00:00"
     }
   ]
 }
