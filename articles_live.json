@@ -6707,6 +6707,159 @@
           "text": "SensaLab builds real-time and screen-based work, and the spaces that hold it, for agencies and cultural clients under their own name. When a film is meant to be visited rather than scrolled, we are a careful place to design the work and its room together."
         }
       ]
+    },
+    {
+      "slug": "nikon-patent-multi-scene-led-wall-recording-signals-faster-volumes",
+      "cat": "CGI & VFX",
+      "tokens": "cgi",
+      "edition": 21,
+      "source_name": "CineD",
+      "source_url": "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/",
+      "date": "2026-12-31",
+      "image_url": "",
+      "headline": "Nikon's patent for recording several LED wall scenes in one take signals faster volumes",
+      "dek": "The news is not a new camera. It is a granted patent for capturing day, night and green-screen passes from a single LED-wall take, each on its own track.",
+      "focus_keyword": "nikon led wall patent virtual production",
+      "read_minutes": 3,
+      "meta_description": "Nikon's US patent 12,841,324 B2 describes recording several LED wall scenes, such as day, night and green screen, in one take, each saved as a separate track.",
+      "why": "It signals that in-camera LED-volume work is moving toward capturing several lighting states in a single pass, which compresses setups and reshoots rather than adding post.",
+      "takeaway": "Treat the LED wall as a timed instrument, not a static backdrop: if your volume and camera can sync to alternating scenes, plan day, night and keyable variants into one shoot block instead of separate call sheets.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Nikon has been granted a United States patent, number 12,841,324 B2 and titled 'Digital Video Virtual Production Systems and Methods', that describes recording several LED wall scenes in a single take, as CineD reports. In the patent's main example a volume cycles through a daytime scene, a night scene and a green screen, and the camera stays in sync so each one is saved as its own track. Each scene is given its own time slot of 1/72 of a second, exposure can be set per track, and the lighting can change with each scene, so the day pass gets day light and the night pass gets night light. The scene the crew watches on the wall stays visible far longer than the others, by a factor the patent puts at anywhere from two to one hundred times."
+        },
+        {
+          "type": "para",
+          "text": "The real signal is not that a camera maker filed another patent. It is that in-camera virtual production is being pushed toward capturing several lighting states in one pass rather than resetting the volume between them. RED already offers a two-track version of the idea for LED volumes, and CineD notes that several of the patent's inventors have RED backgrounds. Nikon is staking out ground on a technique that turns the wall from a fixed backdrop into a timed source the camera reads frame by frame."
+        },
+        {
+          "type": "subhead",
+          "text": "The wall becomes a timed instrument"
+        },
+        {
+          "type": "para",
+          "text": "That reframing changes how a volume shoot is scheduled. If one take can hold a day version, a night version and a clean green-screen pass, the expensive part of the day, lighting the set and resetting the background, collapses into a single block. The constraint moves from how many setups fit in a day to how precisely the wall and the camera can be synchronised, and how much the visible scene has to dominate the cycle so performers and crew can still read the space. CineD points out the patent does not spell out the trade-offs, and whether this arrives as new hardware or as firmware is not yet clear."
+        },
+        {
+          "type": "para",
+          "text": "What a producer can do now is stop treating LED-volume variants as separate shoots. If a brand film needs the same action in two lighting states, or a plate plus a keyable pass, ask the virtual-production supervisor whether the volume and camera can alternate scenes in one take rather than booking the stage twice. Even where this exact patent is not in your pipeline, the planning move is the same: budget the shot list around lighting states captured together, not around reshoots that rebuild the set each time."
+        },
+        {
+          "type": "subhead",
+          "text": "Why it belongs in an experiential toolkit"
+        },
+        {
+          "type": "para",
+          "text": "For agency and brand teams, the reusable idea is that a screen can do more than display a background; it can carry timed information that the capture reads. The same logic that lets a volume hold several scenes at once applies to live work, where a wall can switch states on cue for different audiences or moments. If you are scoping a project on an [LED volume or large-format show](/kits/shows), plan the content as timed states from the start, so the wall earns its cost across several uses rather than one."
+        },
+        {
+          "type": "para",
+          "text": "SensaLab builds real-time and virtual-production work, and the stages that hold it, for agencies and studios under their own name. When a shoot or a show needs a screen that does more than sit behind the talent, we are a steady place to plan the capture and the content together."
+        }
+      ]
+    },
+    {
+      "slug": "licensed-little-prince-light-trail-signals-ip-as-place",
+      "cat": "Experiential",
+      "tokens": "experiential",
+      "edition": 21,
+      "source_name": "Blooloop",
+      "source_url": "https://blooloop.com/proactiv-entertainment-little-prince-immersive/",
+      "date": "2026-12-31",
+      "image_url": "",
+      "headline": "A licensed Little Prince light trail selling past 160,000 tickets signals IP built as place",
+      "dek": "The news is not another projection show. It is an officially licensed Little Prince built as a walkable light trail, with handcrafted sculptures and projection mapping, that the producer reports has sold past 160,000 tickets.",
+      "focus_keyword": "little prince immersive light experience barcelona",
+      "read_minutes": 3,
+      "meta_description": "Proactiv Entertainment and DEAG built an officially licensed The Little Prince light trail in Barcelona with 19 installations and 91 handcrafted sculptures; the producer reports more than 160,000 tickets sold since its November premiere.",
+      "why": "It signals that licensed IP is being built as a walkable, craft-led place rather than a projected slideshow, and that the physical build, not the footage, is doing the drawing.",
+      "takeaway": "When you license a story for an experience, decide whether it is a screen or a trail: a trail needs handcrafted objects, a route and a reason to walk it, and that build is where the budget and the dwell time go.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Proactiv Entertainment, working with the live-entertainment group DEAG, has built an officially licensed immersive experience based on Antoine de Saint-Exupery's The Little Prince, as Blooloop reports. The experience is a story-led light trail of 19 light installations and 91 individually handcrafted, hand-painted illuminated sculptures, with projection mapping along the way. It premiered on 19 November at the Sant Pau Modernist Complex in Barcelona, and the producer reports it has sold more than 160,000 tickets since that opening. Blooloop describes it as the sixth edition of the event, reworked into a location-based experience with interactive elements, and notes that Proactiv rebranded in the spring under the banner 'Feel it Live'."
+        },
+        {
+          "type": "para",
+          "text": "The real signal is not that a beloved book became an attraction. It is that an officially licensed property is being built as a walkable, object-heavy place rather than a projected slideshow. Ninety-one hand-painted sculptures and a trail you move through put the craft and the route at the centre; the projection mapping supports the walk rather than being the whole show. The draw is the build, not the footage."
+        },
+        {
+          "type": "subhead",
+          "text": "Licensed IP as a place, not a screen"
+        },
+        {
+          "type": "para",
+          "text": "That distinction matters because licensed stories are easy to turn into a dark room with moving images and a soundtrack, and audiences increasingly know the difference. A trail with physical, handcrafted objects gives people something to walk toward, photograph and remember in a way a wall of projection does not. It also sets the venue up for repeat editions, as the Barcelona run being a sixth edition suggests, because the physical language can be rebuilt and extended rather than re-rendered from scratch each year."
+        },
+        {
+          "type": "para",
+          "text": "What a producer can do now, when a brand or cultural client brings a licensed property, is to decide early whether it is a screen or a trail. A screen is faster and cheaper and lives or dies on the footage; a trail needs a route, handcrafted objects and a reason to keep walking, and that build is where the money and the dwell time go. The 160,000-ticket figure is the producer's own, so treat it as a claim, but the structural lesson holds: the physical craft is what gives a licensed story a second and third edition."
+        },
+        {
+          "type": "subhead",
+          "text": "Why it belongs in an experiential toolkit"
+        },
+        {
+          "type": "para",
+          "text": "For agency and brand teams, the reusable idea is that a licensed story earns more as a place people enter than as content they scroll past. Objects, a route and lighting that rewards walking give a property dwell time and a reason to return. If you are shaping a ticketed [brand activation or walkable experience](/kits/activations), treat the physical build as the lead and the screens as support, and plan for the thing to be rebuilt for a second season rather than struck after one."
+        },
+        {
+          "type": "para",
+          "text": "SensaLab designs immersive activations and the real-time and projection work inside them, for agencies and licensors under their own name. When a licensed story should be a place rather than a screening, we are a careful partner to build the route and the craft that hold people in it."
+        }
+      ]
+    },
+    {
+      "slug": "touring-minecraft-experience-theme-park-venue-signals-ip-that-travels",
+      "cat": "Interactive",
+      "tokens": "interactive",
+      "edition": 21,
+      "source_name": "Australasian Leisure Management",
+      "source_url": "https://ausleisure.com.au/news/luna-park-sydney-brings-minecraft-to-life-with-australian-first-immersive-experience",
+      "date": "2026-12-31",
+      "image_url": "",
+      "headline": "A touring Minecraft experience booking a theme-park venue until April signals IP that travels",
+      "dek": "The news is not a new ride. It is a touring Minecraft experience that has drawn more than a million visitors across cities now booking a theme park's screen venue for four months.",
+      "focus_keyword": "minecraft experience villager rescue luna park",
+      "read_minutes": 3,
+      "meta_description": "Minecraft Experience: Villager Rescue opened at Luna Park Sydney's Big Top on 18 December 2026 and runs to 25 April 2027; the touring show has drawn over a million visitors across London, Toronto, Chicago and Singapore.",
+      "why": "It signals that packaged, touring IP experiences are becoming anchor tenants for permanent immersive venues, filling an expensive room between a venue's own productions.",
+      "takeaway": "If you have built a fixed immersive venue, think like a venue booker: a proven touring experience can fill the room for a season, so design the space to host incoming shows, not only your own.",
+      "body": [
+        {
+          "type": "para",
+          "text": "Minecraft Experience: Villager Rescue opened at Luna Park Sydney's Immersive Big Top on 18 December 2026 and runs until 25 April 2027, as Australasian Leisure Management reports. It is billed as the attraction's Australian and Southern Hemisphere debut. The show is presented by TEG Experiences, with Jaecoo as presenting partner, and tickets start at 49 Australian dollars through Ticketek, with family and group packages. The touring production has drawn more than a million visitors worldwide across earlier runs in cities including London, Toronto, Chicago and Singapore. The Big Top itself is a roughly 3,000-square-metre space that Luna Park turned into an immersive venue in a reported 15-million-dollar transformation, where the Dream Circus experience opened in December 2023."
+        },
+        {
+          "type": "para",
+          "text": "The real signal is not that Minecraft has a live experience. It is that a packaged, touring immersive show is being booked into a permanent immersive venue as an anchor tenant for a four-month season. The venue did not build this; it hosted it. A room that cost around 15 million dollars to fit out needs programming between a venue's own productions, and a proven travelling experience with more than a million visitors behind it is a lower-risk way to fill that gap than commissioning something new each time."
+        },
+        {
+          "type": "subhead",
+          "text": "Touring IP as an anchor tenant"
+        },
+        {
+          "type": "para",
+          "text": "That split, between the venue and the show that fills it, is becoming its own market. On one side are operators who build and maintain large immersive rooms; on the other are producers like TEG who package licensed IP into experiences that travel between those rooms. The run dates make the logic plain: four months of a known draw, with a named presenting partner carrying part of the cost, keeps an expensive space earning without the venue betting on an untested original."
+        },
+        {
+          "type": "para",
+          "text": "What a producer can do now, whether you build venues or shows, is design for that two-sided market. If you operate a fixed immersive space, plan it to host incoming productions, with the power, rigging, projection and access a touring show needs, not only your own content. If you make experiences, build them to tour, so the set, the technology and the staffing can be struck and rebuilt in a new room. The sponsorship angle matters too: a presenting partner like Jaecoo is easier to sell against a proven format than an unproven one."
+        },
+        {
+          "type": "subhead",
+          "text": "Why it belongs in an experiential toolkit"
+        },
+        {
+          "type": "para",
+          "text": "For agency and brand teams, the reusable idea is that immersive IP now behaves like touring entertainment, with venues, seasons and presenting partners. A brand can enter as a sponsor of a proven format rather than funding an original from zero. If you are scoping an [interactive show or ticketed experience](/kits/shows), decide early whether you are building a venue, a touring production or a sponsorship around one, because each carries a different cost and a different risk."
+        },
+        {
+          "type": "para",
+          "text": "SensaLab builds interactive and real-time experiences, and the rooms that hold them, for agencies, operators and brands under their own name. When the plan is a show that tours or a venue that hosts one, we are a steady place to design for both the space and the production that moves through it."
+        }
+      ]
     }
   ]
 }

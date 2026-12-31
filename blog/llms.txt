@@ -858,6 +858,24 @@ Summary: The news is not a long film.
 Why it matters: It signals long-form moving image being collected and staged like a permanent artwork, co-owned by museums and shown on its own terms rather than screened and gone.
 Takeaway: Decide early whether a film is a clip or a work: a work earns a room, real duration and travel between venues, and the exhibition around it deserves as much budget as the film.
 
+### Nikon's patent for recording several LED wall scenes in one take signals faster volumes
+https://signal.sensalab.io/article-nikon-patent-multi-scene-led-wall-recording-signals-faster-volumes.html
+Summary: The news is not a new camera.
+Why it matters: It signals that in-camera LED-volume work is moving toward capturing several lighting states in a single pass, which compresses setups and reshoots rather than adding post.
+Takeaway: Treat the LED wall as a timed instrument, not a static backdrop: if your volume and camera can sync to alternating scenes, plan day, night and keyable variants into one shoot block instead of separate call sheets.
+
+### A licensed Little Prince light trail selling past 160,000 tickets signals IP built as place
+https://signal.sensalab.io/article-licensed-little-prince-light-trail-signals-ip-as-place.html
+Summary: The news is not another projection show.
+Why it matters: It signals that licensed IP is being built as a walkable, craft-led place rather than a projected slideshow, and that the physical build, not the footage, is doing the drawing.
+Takeaway: When you license a story for an experience, decide whether it is a screen or a trail: a trail needs handcrafted objects, a route and a reason to walk it, and that build is where the budget and the dwell time go.
+
+### A touring Minecraft experience booking a theme-park venue until April signals IP that travels
+https://signal.sensalab.io/article-touring-minecraft-experience-theme-park-venue-signals-ip-that-travels.html
+Summary: The news is not a new ride.
+Why it matters: It signals that packaged, touring IP experiences are becoming anchor tenants for permanent immersive venues, filling an expensive room between a venue's own productions.
+Takeaway: If you have built a fixed immersive venue, think like a venue booker: a proven touring experience can fill the room for a season, so design the space to host incoming shows, not only your own.
+
 ## Free idea kits
 
 - 10 ideas for retail: Turn a store into a reason to visit, not just a place to buy.. https://signal.sensalab.io/kit-retail.html
